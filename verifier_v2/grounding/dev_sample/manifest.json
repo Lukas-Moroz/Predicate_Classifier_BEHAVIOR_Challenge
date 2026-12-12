@@ -1,0 +1,131 @@
+{
+ "seed": 0,
+ "pool": "split in {train,val} and label != -1",
+ "datasets": {
+  "open_hard": {
+   "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet",
+   "samples_sha256": "9fef69e4b599e89256345f590bc2cd389524e19da204ce9c15c48adb2637164f",
+   "strata": [
+    [
+     "cabinet",
+     "distractor"
+    ],
+    [
+     "cabinet",
+     "target"
+    ],
+    [
+     "fridge",
+     "distractor"
+    ],
+    [
+     "fridge",
+     "target"
+    ],
+    [
+     "microwave",
+     "distractor"
+    ],
+    [
+     "microwave",
+     "target"
+    ]
+   ],
+   "frames_per_stratum": 20,
+   "frames": 120,
+   "rows": 246,
+   "rows_by_category": {
+    "cabinet": 105,
+    "fridge": 84,
+    "microwave": 57
+   },
+   "rows_by_role": {
+    "target": 124,
+    "distractor": 122
+   },
+   "rows_by_split": {
+    "train": 209,
+    "val": 37
+   },
+   "tasks": [
+    "boxing_food_after_dinner",
+    "clearing_food_from_table_into_fridge",
+    "putting_away_Halloween_decorations",
+    "rearranging_kitchen_furniture",
+    "thawing_frozen_food"
+   ]
+  },
+  "inside_v2": {
+   "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/inside_v2/samples.parquet",
+   "samples_sha256": "c35f132610185082cacd3d6ce17ec7e9eb60b890889b992d0c5b0a6be6bed444",
+   "strata": [
+    "carving_knife,sink",
+    "mango,fridge",
+    "plate,fridge",
+    "plate,microwave",
+    "pomegranate,fridge",
+    "toy_figure,toy_box",
+    "tupperware,cabinet",
+    "tupperware,fridge"
+   ],
+   "frames_per_stratum": 13,
+   "frames": 100,
+   "rows": 232,
+   "rows_by_category": {
+    "mango,fridge": 56,
+    "pomegranate,fridge": 47,
+    "plate,fridge": 31,
+    "plate,microwave": 25,
+    "toy_figure,toy_box": 21,
+    "tupperware,cabinet": 20,
+    "tupperware,fridge": 19,
+    "carving_knife,sink": 13
+   },
+   "rows_by_role": {
+    "target": 183,
+    "distractor": 49
+   },
+   "rows_by_split": {
+    "train": 203,
+    "val": 29
+   },
+   "tasks": [
+    "boxing_food_after_dinner",
+    "freeze_fruit",
+    "halve_an_egg",
+    "putting_away_toys",
+    "store_produce",
+    "thawing_frozen_food"
+   ]
+  },
+  "toggled_v1": {
+   "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/toggled_v1/samples.parquet",
+   "samples_sha256": "6ef453ca3378100345f6c7af9f3ff8b0ae3fc3abaa8790d9fefe85885c58fb60",
+   "strata": [
+    "microwave",
+    "modem",
+    "radio"
+   ],
+   "frames_per_stratum": 27,
+   "frames": 80,
+   "rows": 80,
+   "rows_by_category": {
+    "microwave": 27,
+    "modem": 27,
+    "radio": 26
+   },
+   "rows_by_role": {
+    "target": 80
+   },
+   "rows_by_split": {
+    "train": 63,
+    "val": 17
+   },
+   "tasks": [
+    "installing_a_modem",
+    "thawing_frozen_food",
+    "turning_on_radio"
+   ]
+  }
+ }
+}

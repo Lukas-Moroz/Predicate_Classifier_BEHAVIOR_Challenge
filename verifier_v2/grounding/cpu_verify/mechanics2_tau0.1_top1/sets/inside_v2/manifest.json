@@ -1,0 +1,48 @@
+{
+ "source_samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/inside_v2/samples.parquet",
+ "source_sha256": "c35f132610185082cacd3d6ce17ec7e9eb60b890889b992d0c5b0a6be6bed444",
+ "rows_filter": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/cpu_verify/rows/rows_inside_v2.parquet",
+ "cache": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/cpu_verify/attempt1_failed_flags_attr_bug/cache/inside_v2",
+ "cache_config": {
+  "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "prompts": [
+   "bowl",
+   "cabinet",
+   "carving knife",
+   "fridge",
+   "mango",
+   "microwave",
+   "plate",
+   "pomegranate",
+   "sink",
+   "toy box",
+   "toy figure",
+   "tupperware"
+  ],
+  "frames_sha256": "a6d84328bb9356e00e6d9a080f81afe09cddacdfe5417d87951e5918fdb7439d",
+  "n_frames": 14,
+  "chunk_frames": 8,
+  "score_floor": 0.01,
+  "top_k": 10,
+  "nms_iou": 0.5,
+  "owl_template": "a photo of a {}",
+  "fp16": false,
+  "samples": {
+   "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/inside_v2/samples.parquet": "c35f132610185082cacd3d6ce17ec7e9eb60b890889b992d0c5b0a6be6bed444"
+  },
+  "rows": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/cpu_verify/rows/rows_inside_v2.parquet"
+ },
+ "tau": 0.1,
+ "pair_rule": "top1",
+ "selection_file": null,
+ "n_rows": 20,
+ "n_no_detection": 7,
+ "n_no_detection_full": 0,
+ "n_detector_missing": 0,
+ "flag_separator": ",",
+ "output_sha256": {
+  "detector_extra.parquet": "7ce75190de5d8bf71b8e17613a26b00dd4dae0b45a511a943143b351a907e6de",
+  "samples.parquet": "88750cf5e2cc516eac1c07447a39148c5afec97c73d80926a3a47db3ee0e831b"
+ }
+}

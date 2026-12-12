@@ -1,0 +1,88 @@
+{
+  "config_id": "A_mlp256_do0.2_wd0.01_ep20",
+  "folds_used": [
+    0,
+    2,
+    3,
+    8,
+    12,
+    14,
+    17,
+    24,
+    25,
+    30,
+    40,
+    41,
+    43,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    54,
+    62,
+    64,
+    66,
+    67,
+    70,
+    72,
+    77,
+    80,
+    91,
+    92,
+    95
+  ],
+  "per_predicate": {
+    "frozen": {
+      "pooled_oof_bacc": 0.5000210402289177,
+      "positives": 6825,
+      "rows": 54353,
+      "threshold_logit": -28.881689071655273
+    },
+    "inside": {
+      "pooled_oof_bacc": 0.732859441357592,
+      "positives": 4975,
+      "rows": 26619,
+      "threshold_logit": -0.9311097860336304
+    },
+    "nextto": {
+      "pooled_oof_bacc": 0.7850769573689707,
+      "positives": 13693,
+      "rows": 18142,
+      "threshold_logit": -2.946653366088867
+    },
+    "ontop": {
+      "pooled_oof_bacc": 0.5885131497132543,
+      "positives": 7418,
+      "rows": 18142,
+      "threshold_logit": -4.86549711227417
+    },
+    "open": {
+      "pooled_oof_bacc": 0.878987320453892,
+      "positives": 240292,
+      "rows": 893351,
+      "threshold_logit": -1.6435385942459106
+    },
+    "toggled_on": {
+      "pooled_oof_bacc": 0.6105917465352872,
+      "positives": 29404,
+      "rows": 77144,
+      "threshold_logit": 4.092378616333008
+    },
+    "touching": {
+      "pooled_oof_bacc": 0.581212983363565,
+      "positives": 7583,
+      "rows": 18142,
+      "threshold_logit": -3.9481074810028076
+    },
+    "under": {
+      "pooled_oof_bacc": 0.5450354998350154,
+      "positives": 163,
+      "rows": 18142,
+      "threshold_logit": -10.059266090393066
+    }
+  },
+  "rule": "pooled out-of-fold demo predictions, max balanced accuracy"
+}

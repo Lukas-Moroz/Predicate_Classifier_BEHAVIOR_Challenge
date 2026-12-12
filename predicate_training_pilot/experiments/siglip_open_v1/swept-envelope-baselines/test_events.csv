@@ -1,0 +1,7 @@
+episode_index,raw_episode_id,target,raw_row,timestamp,direction,within_rgb_span,visible_bracket,majority_matched_time_seconds,elapsed_time_matched_time_seconds,task_phase_matched_time_seconds,cnn_cpu_matched_time_seconds
+1602,80030,cabinet,1196,39.93333333333333,opening,True,True,,,,
+1602,80030,cabinet,8638,288.0,closing,True,True,,,,
+1607,80080,cabinet,951,31.766666666666666,opening,True,True,,,,
+1607,80080,cabinet,10076,335.93333333333334,closing,True,True,,,,
+1608,80090,cabinet,1070,35.733333333333334,opening,True,True,,,,
+1608,80090,cabinet,9751,325.1,closing,True,True,,,,

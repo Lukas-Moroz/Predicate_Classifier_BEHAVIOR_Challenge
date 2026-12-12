@@ -1,0 +1,49 @@
+    76	        }
+    77	    ),
+    78	    "R1Pro": OrderedDict(
+    79	        {
+    80	            "joint_qpos": np.s_[
+    81	                0:28
+    82	            ],  # Full robot joint positions, the first 6 are base joints, which is NOT allowed in standard track
+    83	            "joint_qpos_sin": np.s_[
+    84	                28:56
+    85	            ],  # Full robot joint positions, the first 6 are base joints, which is NOT allowed in standard track
+    86	            "joint_qpos_cos": np.s_[
+    87	                56:84
+    88	            ],  # Full robot joint positions, the first 6 are base joints, which is NOT allowed in standard track
+    89	            "joint_qvel": np.s_[84:112],
+    90	            "joint_qeffort": np.s_[112:140],
+    91	            "robot_pos": np.s_[140:143],  # Global pos, this is NOT allowed in standard track
+    92	            "robot_ori_cos": np.s_[143:146],  # Global ori, this is NOT allowed in standard track
+    93	            "robot_ori_sin": np.s_[146:149],  # Global ori, this is NOT allowed in standard track
+    94	            "robot_2d_ori": np.s_[149:150],  # 2D global ori, this is NOT allowed in standard track
+    95	            "robot_2d_ori_cos": np.s_[150:151],  # 2D global ori, this is NOT allowed in standard track
+    96	            "robot_2d_ori_sin": np.s_[151:152],  # 2D global ori, this is NOT allowed in standard track
+    97	            "robot_lin_vel": np.s_[152:155],
+    98	            "robot_ang_vel": np.s_[155:158],
+    99	            "arm_left_qpos": np.s_[158:165],
+   100	            "arm_left_qpos_sin": np.s_[165:172],
+   101	            "arm_left_qpos_cos": np.s_[172:179],
+   102	            "arm_left_qvel": np.s_[179:186],
+   103	            "eef_left_pos": np.s_[186:189],
+   104	            "eef_left_quat": np.s_[189:193],
+   105	            "gripper_left_qpos": np.s_[193:195],
+   106	            "gripper_left_qvel": np.s_[195:197],
+   107	            "arm_right_qpos": np.s_[197:204],
+   108	            "arm_right_qpos_sin": np.s_[204:211],
+   109	            "arm_right_qpos_cos": np.s_[211:218],
+   110	            "arm_right_qvel": np.s_[218:225],
+   111	            "eef_right_pos": np.s_[225:228],
+   112	            "eef_right_quat": np.s_[228:232],
+   113	            "gripper_right_qpos": np.s_[232:234],
+   114	            "gripper_right_qvel": np.s_[234:236],
+   115	            "trunk_qpos": np.s_[236:240],
+   116	            "trunk_qvel": np.s_[240:244],
+   117	            "base_qpos": np.s_[244:247],  # Base joint position, this is NOT allowed in standard track
+   118	            "base_qpos_sin": np.s_[247:250],  # Base joint position, this is NOT allowed in standard track
+   119	            "base_qpos_cos": np.s_[250:253],  # Base joint position, this is NOT allowed in standard track
+   120	            "base_qvel": np.s_[253:256],
+   121	        }
+   122	    ),
+   123	}
+   124	

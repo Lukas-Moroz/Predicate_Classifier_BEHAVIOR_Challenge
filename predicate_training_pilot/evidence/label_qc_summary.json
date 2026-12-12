@@ -1,0 +1,44 @@
+{
+ "offset_visual": -2,
+ "offset_proprio": -1,
+ "transition_window": 3,
+ "by_split": {
+  "train": {
+   "episodes": [
+    1600,
+    1601,
+    1603,
+    1605,
+    1606,
+    1609
+   ],
+   "frames": 20914,
+   "open": 18488,
+   "closed": 2426,
+   "flag_any": 91,
+   "not_in_view": 7072
+  },
+  "val": {
+   "episodes": [
+    1604
+   ],
+   "frames": 3470,
+   "open": 2918,
+   "closed": 552,
+   "flag_any": 27,
+   "not_in_view": 1220
+  },
+  "test": {
+   "episodes": [
+    1602,
+    1607,
+    1608
+   ],
+   "frames": 9732,
+   "open": 8415,
+   "closed": 1317,
+   "flag_any": 28,
+   "not_in_view": 3364
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "device": "cpu",
+  "deterministic_algorithms": true,
+  "optimizer_updates": 1,
+  "parameter_changed": true,
+  "loss": 0.6866868734359741
+}

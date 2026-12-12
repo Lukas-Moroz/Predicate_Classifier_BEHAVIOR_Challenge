@@ -1,0 +1,549 @@
+{
+ "dszchb": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_link_0",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 2.09439523555125,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "639d8934cd3562cc230c5f7e2229403c",
+   "3.7.2rc1": "331de568f7667b8d899cecb1c147a9cd"
+  }
+ },
+ "petcxr": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_left_door",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 2.3561920933473637,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_right_door",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 2.3561958217728898,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "523e3b2ee648e0126df72661e98cd40b",
+   "3.7.2rc1": "5e1cd8d29a9aa4fbcad48c7ca50f7156"
+  }
+ },
+ "rkgjer": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_doorleft1",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707963267948966,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_doorleft2",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707964599529511,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_doorright1",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707957941626787,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_doorright2",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707955278465695,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "2b8f24c9f8208a9f76b154571067867d",
+   "3.7.2rc1": "36ed66dd3b255b87c4cfb58f06b1a377"
+  }
+ },
+ "gjeoer": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_doorleft1",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707965931110055,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_doorleft2",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707964599529511,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_doorright1",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707965931110055,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_doorright2",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.57079672626906,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "eb21d0c8c96cfa3d0c99f2ffa44a09b0",
+   "3.7.2rc1": "bcdd35ce48584944f86447e302bab44c"
+  }
+ },
+ "lkxmne": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_leftdoor",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 2.094395501867359,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_rightdoor",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 2.09439523555125,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "cc1f6ab344765293d129e90c8838667d",
+   "3.7.2rc1": "c73b2ce2e84e4048d35ce8cb21bdcfc6"
+  }
+ },
+ "tynnnw": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_leftdoor",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.9198616445615444,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_rightdoor",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.919862842984035,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": false,
+  "md5": {
+   "3.9.0": "ea5de46bf30857489eed3bdf68f80b1d",
+   "3.7.2rc1": null
+  }
+ },
+ "abzvij": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_link_0",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.9198613782454355,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "43fbcb19c9d5cae5cbd3437f62b607df",
+   "3.7.2rc1": "02dfe84ae3434ccf091c2098c2b5f1cc"
+  }
+ },
+ "hjjxmi": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_link_0",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707963267948966,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "d45704f4bdcc7db19293fc279a1ef646",
+   "3.7.2rc1": "5c2589635156d13380562f613e84785f"
+  }
+ },
+ "rhdbzv": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_left_drawer",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.29728907346725464,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_right_drawer",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.29728710651397705,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "6c79dc9ae8aaccc466d2683d4f6f004e",
+   "3.7.2rc1": "b9e6a1bd26653b9bc401dccf0ee98d28"
+  }
+ },
+ "fancyy": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_door1",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.919862576667926,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_door2",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.9198619108776536,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_door3",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.919862044035708,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": false,
+  "md5": {
+   "3.9.0": "47e1ad281d2b02dc6f291412ea585f95",
+   "3.7.2rc1": null
+  }
+ },
+ "ynrhuk": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_link_0",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.2989727854728699,
+    "relevant": false
+   },
+   {
+    "axis_idx": null,
+    "name": "j_link_1",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.335832417011261,
+    "relevant": false
+   },
+   {
+    "axis_idx": null,
+    "name": "j_link_2",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707963267948966,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": false,
+  "md5": {
+   "3.9.0": "cb5fb3bff82b3ed6615ffb032ce287b7",
+   "3.7.2rc1": null
+  }
+ },
+ "ffitak": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_door",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707964599529511,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_rack1",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.18564637005329132,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_rack2",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.18564637005329132,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": false,
+  "md5": {
+   "3.9.0": "0ce40a8d65e88d0ba15abb1440da6437",
+   "3.7.2rc1": null
+  }
+ },
+ "bamfsz": {
+  "joints": [
+   {
+    "axis_idx": 0,
+    "name": "j_link_1",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.3603561222553253,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_2",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.3603561222553253,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_3",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.36035609245300293,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_4",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.3603561222553253,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "062a2c0ebc0c7c75ed9168a00c33fd7a",
+   "3.7.2rc1": "02765e90080f1dab38c45516de600b0b"
+  }
+ },
+ "jhymlr": {
+  "joints": [
+   {
+    "axis_idx": 0,
+    "name": "j_link_0",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.20061302185058594,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_1",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.20061302185058594,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_2",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.20061302185058594,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_3",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.20061302185058594,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_4",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.20061302185058594,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_5",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.20061302185058594,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "88cc1c6a55d330cd43e2af45fda456ee",
+   "3.7.2rc1": "a1378d8ac18da3c7b29219573b8c898e"
+  }
+ },
+ "slgzfc": {
+  "joints": [
+   {
+    "axis_idx": 0,
+    "name": "j_link_1",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.3903714418411255,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_2",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.3903714418411255,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_3",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.3903714418411255,
+    "relevant": true
+   },
+   {
+    "axis_idx": 0,
+    "name": "j_link_4",
+    "revolute": false,
+    "lo": 0.0,
+    "hi": 0.3903714418411255,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "a4e83c82e596ecd5899d93f665d90883",
+   "3.7.2rc1": "a9e98662ebc23f620c1ca7ff433e67eb"
+  }
+ },
+ "xyejdx": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_link_0",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707957941626787,
+    "relevant": true
+   },
+   {
+    "axis_idx": null,
+    "name": "j_link_1",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.570796992585169,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "ec91cf117b86a744a970c635fb881b10",
+   "3.7.2rc1": "505321a20fca3a18c712085274d37436"
+  }
+ },
+ "jtqazu": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_link_0",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 2.9670597283903604,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "500f0ca66adc4444af6644b4d8e18969",
+   "3.7.2rc1": "80fa07f4668360113ee3948e6b358015"
+  }
+ },
+ "fqhdne": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_link_0",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5833713739880872,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "c96a4fc88cc5b5dd39e8f6b9b276fa25",
+   "3.7.2rc1": "4d7d2e3d675252826342ac5b035ba27f"
+  }
+ },
+ "lsyzkh": {
+  "joints": [
+   {
+    "axis_idx": null,
+    "name": "j_link_1",
+    "revolute": true,
+    "lo": 0.0,
+    "hi": 1.5707917994210434,
+    "relevant": true
+   }
+  ],
+  "crosschecked_3.7.2rc1": true,
+  "md5": {
+   "3.9.0": "e324c933bb1ed83e61a304fcec67b863",
+   "3.7.2rc1": "13b54e1087529565ecf3522267c1b13c"
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+  "raw": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/coverage/raw_scan/rawdata/task-0090/episode_00900010.hdf5",
+  "group": "demo_1",
+  "steps": 3425,
+  "names": [
+    [
+      "inside",
+      "half_banana_68",
+      "trash_can_66"
+    ],
+    [
+      "inside",
+      "half_pomegranate_67",
+      "trash_can_66"
+    ]
+  ],
+  "additional_names": [],
+  "value_callbacks": {
+    "inside": [
+      "before",
+      "after"
+    ],
+    "ontop": [
+      "after"
+    ],
+    "nextto": [
+      "after"
+    ],
+    "touching": [
+      "after"
+    ],
+    "under": [
+      "after"
+    ]
+  },
+  "recording_versions": {
+    "omnigibson": {
+      "version": "3.8.0",
+      "git_hash": null
+    },
+    "bddl": {
+      "version": "3.7.0"
+    },
+    "behavior-1k-assets": {
+      "version": "3.9.0rc9"
+    },
+    "omnigibson-robot-assets": {
+      "version": "3.8.2"
+    }
+  },
+  "objects": {
+    "half_banana_68": {
+      "name": "half_banana_68",
+      "category": "half_banana",
+      "model": "xytkre",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "kitchen_0",
+        "living_room_0"
+      ],
+      "expected_file_hash": "6053111232a77bb56606e07216658f61"
+    },
+    "trash_can_66": {
+      "name": "trash_can_66",
+      "category": "trash_can",
+      "model": "ifzxzj",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "kitchen_0"
+      ],
+      "expected_file_hash": "ae1e233b93f1e4673531ab1c5a542810"
+    },
+    "half_pomegranate_67": {
+      "name": "half_pomegranate_67",
+      "category": "half_pomegranate",
+      "model": "vqybii",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "kitchen_0",
+        "living_room_0"
+      ],
+      "expected_file_hash": "87425dbb1e3cd885d27b0e396df6bb14"
+    }
+  },
+  "task": 90
+}

@@ -1,0 +1,38 @@
+{
+ "source": "f15b93a9e3b5769845332f8e8203c29bcedfe53e:challenge_experiments/phase_done/results/SUMMARY.txt",
+ "note": "aggregate counts only; validation split of 784 single-phase follower rollouts",
+ "phase_done_model": {
+  "successful_attempts": {
+   "n": 381,
+   "switch_on_time_-1..+5s": 278,
+   "switch_early": 43,
+   "switch_late": 31,
+   "never_switched": 29,
+   "on_time_rate": 0.7297,
+   "median_delay_s": 1.0
+  },
+  "stuck_attempts": {
+   "n": 403,
+   "switched_anyway": 138,
+   "held": 265,
+   "wrong_switch_rate": 0.3424
+  }
+ },
+ "hold_rule_replayed": {
+  "successful_attempts": {
+   "n": 381,
+   "switch_on_time_-1..+5s": 91,
+   "switch_early": 60,
+   "switch_late": 110,
+   "never_switched": 120,
+   "on_time_rate": 0.2388,
+   "median_delay_s": 3.5
+  },
+  "stuck_attempts": {
+   "n": 403,
+   "switched_anyway": 256,
+   "held": 147,
+   "wrong_switch_rate": 0.6352
+  }
+ }
+}

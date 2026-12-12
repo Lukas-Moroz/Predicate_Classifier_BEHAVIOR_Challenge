@@ -1,0 +1,78 @@
+% ============================================================================================
+% EXPERIMENTS AND EVALUATION  (brief: 04_section_briefs/D_experiments_and_evaluation.md)
+% Rubric: the experiments, benchmarks, metrics, and evaluation method.
+% ============================================================================================
+\section{Experiments and Evaluation}
+\label{sec:exp}
+
+\paragraph{Benchmark and policy.} We use BEHAVIOR-1K~\citep{li2022behavior1k} in OmniGibson with the challenge
+evaluation harness, and the openpi-comet $\pi_{0.5}$ checkpoint
+\texttt{pi05-b1kpt50-cs32}~\citep{intelligence2025pi05,bai2025openpicomet}, which replans every 32 steps. Attempts at
+a scene are independent runs from the same initial scene instance (public\_test instances 301--320). A single
+attempt takes up to a few hours of simulation (2--2.5 hours for one toys attempt), which is why $K$ and the number of
+scenes per task are small.
+
+\paragraph{Tasks.} \Cref{tab:data} lists the tasks. Lunch box, toys, trash and radio formed the initial study.
+Sorting vegetables and collecting children's toys were added later: we piloted ten further tasks with an \pred{inside}
+goal and kept the two on which the policy made any progress. All six tasks appear in the classifier's training
+demonstrations; the scenes and the policy's attempts are new. Lunch box and trash have a fourth attempt per scene,
+used only for the $K$-curve.
+
+\begin{table}[t]
+\centering\small
+\input{tables/data.tex}
+\caption{Tasks. Goal atoms per option; options are the ground ways to meet the goal. Episodes include the fourth
+attempts of lunch box and trash and four extra radio attempts. Success and mean $q$ are over the three primary
+attempts per scene.}
+\label{tab:data}
+\end{table}
+
+\paragraph{Arms and metrics.} \emph{Random} is the mean $q$ of the $K$ attempts (the expected value of submitting one
+at random); \emph{Classifier} is the $q$ of the attempt with the highest estimated $q$, ties split evenly;
+\emph{Perfect} is the highest $q$ among the attempts. The primary metric is Classifier$-$Random; we also report the
+\emph{gap closed}, $(\text{Classifier}-\text{Random})/(\text{Perfect}-\text{Random})$, and the \emph{best-pick rate},
+the share of scenes where the pick has the highest true $q$. We use $q$ rather than binary success because the policy
+almost never succeeds (\cref{tab:data}): success rates are zero on three of the six tasks, so success alone cannot
+separate the arms. The gap closed normalizes the gain by how much there was to gain at each task. Secondary: accuracy,
+recall and specificity of end-of-episode atom calls against simulator truth. In some scenes all three attempts have
+the same true $q$ (\LunchTies{} of 20 scenes for lunch box, \ToysTies{} for toys, \TrashTies{} for trash, \SortTies{} of 10 for sorting and
+\CollTies{} for collecting, and \RadioTies{} of 20 for radio); no selector can do better than Random there, but these scenes stay in the averages.
+
+\paragraph{Experiments.} \Cref{tab:experiments} lists the five experiments, the question each answers and its status.
+All share the same primary attempts and differ only in what the selector sees.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lp{0.2\linewidth}p{0.46\linewidth}p{0.17\linewidth}@{}}
+\toprule
+ & Experiment & Question and comparison & Status \\
+\midrule
+E1 & Best of 3, simulator crops & Does selection beat Random? Classifier vs Random vs Perfect on the five
+\pred{inside} tasks and radio. & primary \\
+E2 & $K$-curve & Does the gain grow with $K$? Arms averaged over every $K$-subset of a scene's attempts, $K=1$--4
+(lunch box, trash) or 1--3. & secondary \\
+E3 & Controls & Where does the gain come from? On identical frames: visibility only, 2D box geometry, the
+\texttt{base} encoder, and the pre-registered end rule. & secondary \\
+E4 & Atom accuracy & Why does selection work or fail? End-of-episode calls against simulator truth. & secondary \\
+E5 & Detector crops & Does it work without simulator poses? OWLv2 at $\tau=0.01$; then $\tau\in\{0.1,0.2,0.3\}$
+and two classifier-free detector controls. & primary at $\tau=0.01$; post hoc otherwise \\
+\bottomrule
+\end{tabular}
+\caption{Experiments. All use the three primary attempts per scene, the \texttt{so400m} encoder and the proposed end
+rule unless stated otherwise.}
+\label{tab:experiments}
+\end{table}
+
+The two image-free controls of E3 replace the classifier's call on each frame and keep everything else fixed.
+\emph{Visibility only} calls an atom satisfied whenever its objects are visible. \emph{2D box geometry} calls
+\pred{inside(item, container)} satisfied when at least half of the item's projected box lies within the container's
+projected box. The detector controls of E5 are their counterparts on detector output: \emph{both detected} calls an
+atom satisfied whenever both of its nouns are detected, and \emph{detector-box geometry} applies the 50\% rule to the
+detector's boxes.
+
+\paragraph{Statistics.} We use the first three attempts per scene by start time. Confidence intervals are 95\%
+percentile bootstrap intervals over scenes (10{,}000 resamples, seed 0); attempts at a scene are not independent, so
+the scene is the resampling unit, and the difference Classifier$-$Random is paired within scenes. Pre-specified
+before any rollout was scored: the \texttt{so400m} encoder as primary and \texttt{base} as secondary, the
+pre-registered end rule, and the detector threshold $\tau=0.01$. Chosen after seeing data: the proposed end rule and
+the stricter detector thresholds. We label post hoc results as such wherever they appear.

@@ -1,0 +1,51 @@
+{
+ "args": {
+  "out": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/toys_new_20261208",
+  "n": "10",
+  "only": "['picking_up_toys_311_', 'picking_up_toys_312_', 'picking_up_toys_313_', 'picking_up_toys_314_', 'picking_up_toys_315_', 'picking_up_toys_316_', 'picking_up_toys_317_', 'picking_up_toys_318_', 'picking_up_toys_319_', 'picking_up_toys_320_']",
+  "procs": "16"
+ },
+ "n_rows": 4603,
+ "n_visible_rows": 1843,
+ "n_episodes": 30,
+ "by_task": {
+  "picking_up_toys": 30
+ },
+ "episodes": [
+  "picking_up_toys_att1/picking_up_toys_311_0",
+  "picking_up_toys_att1/picking_up_toys_312_0",
+  "picking_up_toys_att1/picking_up_toys_313_0",
+  "picking_up_toys_att1/picking_up_toys_314_0",
+  "picking_up_toys_att1/picking_up_toys_315_0",
+  "picking_up_toys_att1/picking_up_toys_316_0",
+  "picking_up_toys_att1/picking_up_toys_317_0",
+  "picking_up_toys_att1/picking_up_toys_318_0",
+  "picking_up_toys_att1/picking_up_toys_319_0",
+  "picking_up_toys_att1/picking_up_toys_320_0",
+  "picking_up_toys_att2/picking_up_toys_311_0",
+  "picking_up_toys_att2/picking_up_toys_312_0",
+  "picking_up_toys_att2/picking_up_toys_313_0",
+  "picking_up_toys_att2/picking_up_toys_314_0",
+  "picking_up_toys_att2/picking_up_toys_315_0",
+  "picking_up_toys_att2/picking_up_toys_316_0",
+  "picking_up_toys_att2/picking_up_toys_317_0",
+  "picking_up_toys_att2/picking_up_toys_318_0",
+  "picking_up_toys_att2/picking_up_toys_319_0",
+  "picking_up_toys_att2/picking_up_toys_320_0",
+  "picking_up_toys_att3/picking_up_toys_311_0",
+  "picking_up_toys_att3/picking_up_toys_312_0",
+  "picking_up_toys_att3/picking_up_toys_313_0",
+  "picking_up_toys_att3/picking_up_toys_314_0",
+  "picking_up_toys_att3/picking_up_toys_315_0",
+  "picking_up_toys_att3/picking_up_toys_316_0",
+  "picking_up_toys_att3/picking_up_toys_317_0",
+  "picking_up_toys_att3/picking_up_toys_318_0",
+  "picking_up_toys_att3/picking_up_toys_319_0",
+  "picking_up_toys_att3/picking_up_toys_320_0"
+ ],
+ "sha256": {
+  "samples.parquet": "be437806427ba27547f30831df4a1c91994ef5aceccc1603cc5a1027ac977119",
+  "samples_extra.parquet": "51de2cd5f7b0e5e52756694a798ad61644615fd54de385441e507c16e99ed0bb",
+  "episodes.parquet": "33608889e2c82584e32196f1e312d243c028ea0310fa60f4c9e19ddf0aac8e37"
+ }
+}

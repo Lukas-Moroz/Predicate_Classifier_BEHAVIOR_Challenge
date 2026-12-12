@@ -1,0 +1,14 @@
+{
+ "source": {
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data/samples.parquet": "5f29bf01025100141d96492e15449d4375b527a7137e688a5f154146c7d15a73",
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data/samples_extra.parquet": "d7ba981076991b9216e072e445e60fda0c5c8cf9c88259de8cf00c2900b4ad05"
+ },
+ "output": {
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet": "9fef69e4b599e89256345f590bc2cd389524e19da204ce9c15c48adb2637164f"
+ },
+ "rows": 94753,
+ "relabeled_hard": 591,
+ "relabeled_true": 379,
+ "relabeled_false": 212,
+ "rule": "label = open_frac > 0.05 (verified to equal every existing label)"
+}

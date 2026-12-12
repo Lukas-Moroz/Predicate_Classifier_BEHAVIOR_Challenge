@@ -1,0 +1,40 @@
+{
+ "table": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/tables/oracle_v2",
+ "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/spatial_so400m/features/fa0407dc184cf8ff_vis_sub24",
+ "head": {
+  "head": "spatial_so400m/gc_head.py:score_v2"
+ },
+ "thresholds_logit": {
+  "inside": 0.6843385696411133,
+  "open": -3.4891583919525146,
+  "toggled_on": -5.112520694732666
+ },
+ "thresholds_logit_old": {
+  "inside": 0.6843385696411133,
+  "open": -3.4891583919525146,
+  "toggled_on": -5.112520694732666
+ },
+ "threshold_rule": "v1",
+ "latches_k_delta": [
+  [
+   3,
+   0.5
+  ],
+  [
+   1,
+   0.0
+  ],
+  [
+   5,
+   0.5
+  ]
+ ],
+ "visually_verified_per_v3_joint_selection": {
+  "inside": false,
+  "open": false,
+  "toggled_on": false
+ },
+ "rows_in_table": 296394,
+ "rows_with_feature": 24,
+ "EXPLORATORY": true
+}

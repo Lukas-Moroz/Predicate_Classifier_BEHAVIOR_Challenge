@@ -1,0 +1,30 @@
+{
+ "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "prompts": [
+  "bowl",
+  "cabinet",
+  "carving knife",
+  "fridge",
+  "mango",
+  "microwave",
+  "plate",
+  "pomegranate",
+  "sink",
+  "toy box",
+  "toy figure",
+  "tupperware"
+ ],
+ "frames_sha256": "9ef3f0ebfffd700d514e546f8baf9e7ef3ad14a9449b0b4e94e419c8cbb17073",
+ "n_frames": 100,
+ "chunk_frames": 20,
+ "score_floor": 0.01,
+ "top_k": 10,
+ "nms_iou": 0.5,
+ "owl_template": "a photo of a {}",
+ "fp16": false,
+ "samples": {
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/inside_v2/samples.parquet": "c35f132610185082cacd3d6ce17ec7e9eb60b890889b992d0c5b0a6be6bed444"
+ },
+ "rows": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/dev_sample/rows_inside_v2.parquet"
+}

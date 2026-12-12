@@ -1,0 +1,118 @@
+{
+  "raw": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data/raw/rawdata/task-0067/episode_00670010.hdf5",
+  "group": "demo_1",
+  "steps": 7196,
+  "names": [
+    [
+      "inside",
+      "tupperware_231",
+      "fridge_dszchb_0"
+    ],
+    [
+      "ontop",
+      "plate_233",
+      "drop_in_sink_awvzkn_0"
+    ],
+    [
+      "ontop",
+      "plate_232",
+      "drop_in_sink_awvzkn_0"
+    ]
+  ],
+  "recording_versions": {
+    "omnigibson": {
+      "version": "3.8.0",
+      "git_hash": null
+    },
+    "bddl": {
+      "version": "3.7.0"
+    },
+    "behavior-1k-assets": {
+      "version": "3.7.2rc1"
+    },
+    "omnigibson-robot-assets": {
+      "version": "3.8.2"
+    }
+  },
+  "objects": {
+    "tupperware_231": {
+      "name": "tupperware_231",
+      "category": "tupperware",
+      "model": "mkstwr",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "kitchen_0"
+      ],
+      "expected_file_hash": "d1e5ba8506e58ebfbe87bcde74ed5fae"
+    },
+    "fridge_dszchb_0": {
+      "name": "fridge_dszchb_0",
+      "category": "fridge",
+      "model": "dszchb",
+      "scale": [
+        1.0291646718978882,
+        0.9616702198982239,
+        1.021162748336792
+      ],
+      "fixed_base": true,
+      "visual_only": false,
+      "in_rooms": [
+        "kitchen_0"
+      ],
+      "expected_file_hash": "331de568f7667b8d899cecb1c147a9cd",
+      "bddl_object_scope": null
+    },
+    "plate_233": {
+      "name": "plate_233",
+      "category": "plate",
+      "model": "amhlqh",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "kitchen_0"
+      ],
+      "expected_file_hash": "6712ff3f48022e5b16883e5be22de65d"
+    },
+    "drop_in_sink_awvzkn_0": {
+      "name": "drop_in_sink_awvzkn_0",
+      "category": "drop_in_sink",
+      "model": "awvzkn",
+      "scale": [
+        1.0000107288360596,
+        1.0000001192092896,
+        0.9999061226844788
+      ],
+      "fixed_base": true,
+      "visual_only": false,
+      "in_rooms": [
+        "kitchen_0"
+      ],
+      "expected_file_hash": "d33223d4bf04dcd35d0fc9e75c01a8f8",
+      "bddl_object_scope": null
+    },
+    "plate_232": {
+      "name": "plate_232",
+      "category": "plate",
+      "model": "amhlqh",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "kitchen_0"
+      ],
+      "expected_file_hash": "6712ff3f48022e5b16883e5be22de65d"
+    }
+  }
+}

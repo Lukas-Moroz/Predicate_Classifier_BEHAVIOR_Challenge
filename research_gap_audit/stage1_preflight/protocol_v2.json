@@ -1,0 +1,21 @@
+{
+  "version": "stage1-review-v2",
+  "task": "boxing_food_after_dinner",
+  "task_id": 67,
+  "arms": ["A", "C", "D"],
+  "control_hz": 30,
+  "warmup_ticks": 2,
+  "phase_caps": {"18": 1581, "19": 802, "20": 531},
+  "total_cap_ticks": 2914,
+  "hold_ticks": {"18": 691, "19": 317},
+  "median_source_seconds": {"18": "23.033333333333335", "19": "10.566666666666666"},
+  "median_source": "shipped demo-duration prior; successful outcome-specific validation pending",
+  "phase19_release_dwell_ticks": 60,
+  "unknown_nominal_rate_max": 0.10,
+  "minimum_expected_paired_holds_per_phase": 4,
+  "minimum_distinct_calibration_hold_snapshots_per_phase": 2,
+  "phase_clock": "fresh attempt at tick 1, including two warm-up requests",
+  "calibration_starts": 8,
+  "paired_starts": 16,
+  "repeat_seeds_per_start": 2
+}

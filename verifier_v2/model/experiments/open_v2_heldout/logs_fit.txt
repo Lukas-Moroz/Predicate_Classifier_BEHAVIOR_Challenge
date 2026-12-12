@@ -1,0 +1,6 @@
+[2026-12-02 08:10:05] refit C_mlp256_do0.5_wd0.01_ep20 on 248011 pool rows in 357.9s
+[2026-12-02 08:10:26] wrote fit/head.pt, thresholds.json, fit_meta.json
+
+real	7m10.441s
+user	16m13.394s
+sys	0m21.391s

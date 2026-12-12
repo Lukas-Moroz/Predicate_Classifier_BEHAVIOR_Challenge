@@ -1,0 +1,102 @@
+{
+  "batch_size_probe": 8,
+  "checks": {
+    "bitwise_repeatable": true,
+    "cell_means_consistent_maxabs": "skipped: 27x27 patches not divisible by 4 (adaptive bins overlap)",
+    "counterparts": {
+      "the cabinet is open": [
+        "the cabinet is closed",
+        "the cabinet is closed"
+      ],
+      "the fridge is open": [
+        "the fridge is closed",
+        "the fridge is closed"
+      ]
+    },
+    "fp16_cast_finite": true,
+    "fp16_cast_max_rel_err": 0.0003583609068300575,
+    "grid_absmax": {
+      "grid2x2": 40.024627685546875,
+      "grid4x4": 52.10262680053711
+    },
+    "grid_shapes": {
+      "grid2x2": [
+        8,
+        4,
+        1152
+      ],
+      "grid4x4": [
+        8,
+        16,
+        1152
+      ]
+    },
+    "grids_finite": true,
+    "head_attn_cells_grid2": {
+      "grads_finite": true,
+      "loss": 0.6931393146514893,
+      "seeded_step_bitwise_repeatable": true
+    },
+    "head_attn_cells_grid4": {
+      "grads_finite": true,
+      "loss": 0.6927922964096069,
+      "seeded_step_bitwise_repeatable": true
+    },
+    "head_linear_concat_grid2": {
+      "grads_finite": true,
+      "loss": 0.8015764951705933,
+      "seeded_step_bitwise_repeatable": true
+    },
+    "head_linear_concat_grid4": {
+      "grads_finite": true,
+      "loss": 0.6421738862991333,
+      "seeded_step_bitwise_repeatable": true
+    },
+    "patch_tokens_shape": [
+      8,
+      729,
+      1152
+    ],
+    "pooled_finite": true,
+    "pooled_vs_get_image_features_maxabs": 0.0,
+    "probe_ru_maxrss_gib": 3.526336669921875,
+    "probe_seconds": 107.57173299789429,
+    "text_finite": true
+  },
+  "determinism": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "deterministic_algorithms": true,
+    "seed": 0,
+    "tf32": false,
+    "warn_only": false
+  },
+  "determinism_warnings": [],
+  "device": "cpu",
+  "encoder": {
+    "logit_bias": -16.54642105102539,
+    "logit_scale": 4.721466541290283,
+    "model_id": "google/siglip-so400m-patch14-384",
+    "revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3"
+  },
+  "failures": [],
+  "n_samples": 8,
+  "runtime": {
+    "PIL": "11.3.0",
+    "av": "15.1.0",
+    "cuda_available": false,
+    "hostname": "cn-03-33-01",
+    "huggingface_hub": "0.34.4",
+    "numpy": "1.26.0",
+    "pandas": "2.3.3",
+    "platform": "Linux-5.14.0-741.22.1.el9_9.0.1.x86_64-x86_64-with-glibc2.39",
+    "pyarrow": "25.0.1",
+    "python": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+    "safetensors": "0.8.0",
+    "sentencepiece": "0.2.0",
+    "tokenizers": "0.21.1",
+    "torch": "2.7.0+cu128",
+    "torch_cuda_build": "12.8",
+    "transformers": "4.53.2"
+  },
+  "seconds": 659.8316860198975
+}

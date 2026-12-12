@@ -1,0 +1,101 @@
+task,task_id,scene,family,n_demo_episodes,goal_predicates,label_classes,open_skill_targets,n_open_targets,labelled,notes
+0,turning_on_radio,house_double_floor_lower,device_toggle,200,toggled_on,A_joint_state,,0,toggled_on=toggled_v1:6ep:test_episode/train/val,
+1,picking_up_trash,house_double_floor_lower,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+2,putting_away_Halloween_decorations,house_double_floor_lower,rearrangement_with_articulation,200,inside|open|nextto,A_joint_state|B_pose_geometry_offline|B_pose_geometry_offline?,bottom_cabinet_rhdbzv_0,1,open=open_v2:8ep:test_episode/train/val,
+3,cleaning_up_plates_and_food,house_double_floor_lower,rearrangement_with_articulation,200,inside|ontop|open,A_joint_state|B_pose_geometry_offline|C_contact_replay_gpu,fridge_petcxr_0,1,open=open_v2:6ep:test_episode/train/val,
+4,can_meat,house_single_floor,rearrangement_with_articulation,200,inside|open,A_joint_state|B_pose_geometry_offline,hinged_jar_235|hinged_jar_236|top_cabinet_lkxmne_2,3,,OPEN excluded: held-out cabinet model lkxmne
+5,setting_mousetraps,house_double_floor_upper,rearrangement,200,ontop|nextto|under,B_pose_geometry_offline?|C_contact_replay_gpu,,0,,
+6,hiding_Easter_eggs,house_double_floor_lower,rearrangement,200,inside|ontop|nextto,B_pose_geometry_offline|B_pose_geometry_offline?|C_contact_replay_gpu,,0,,
+7,picking_up_toys,house_single_floor,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+8,rearranging_kitchen_furniture,house_double_floor_lower,rearrangement_with_articulation,200,inside|open,A_joint_state|B_pose_geometry_offline,top_cabinet_tynnnw_1,1,open=open_v2:10ep:test_episode/train/val,
+9,putting_up_Christmas_decorations_inside,house_single_floor,rearrangement,200,ontop|nextto|under|touching,B_pose_geometry_offline?|C_contact_replay_gpu,,0,,
+10,set_up_a_coffee_station_in_your_kitchen,house_single_floor,rearrangement,200,ontop|nextto,B_pose_geometry_offline?|C_contact_replay_gpu,,0,,
+11,putting_dishes_away_after_cleaning,house_single_floor,rearrangement_with_articulation,200,inside|open,A_joint_state|B_pose_geometry_offline,top_cabinet_lkxmne_1,1,open=open_v2:8ep:test_heldout_task,
+12,preparing_lunch_box,house_single_floor,rearrangement_with_articulation,200,inside|open,A_joint_state|B_pose_geometry_offline,fridge_dszchb_0,1,open=open_v2:6ep:test_episode/train/val,
+13,loading_the_car,house_double_floor_lower,rearrangement,200,inside,B_pose_geometry_offline,car_ssxsje_0|door_bexenl_0,2,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+14,carrying_in_groceries,house_double_floor_lower,rearrangement_with_articulation,200,inside|open,A_joint_state|B_pose_geometry_offline,door_bexenl_0|fridge_petcxr_0,2,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+15,bringing_in_wood,house_double_floor_lower,rearrangement,200,ontop,C_contact_replay_gpu,door_vudhlc_1,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+16,moving_boxes_to_storage,house_double_floor_lower,rearrangement,200,ontop,C_contact_replay_gpu,door_bexenl_0,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+17,bringing_water,house_single_floor,rearrangement_with_articulation,200,ontop|open,A_joint_state|C_contact_replay_gpu,fridge_dszchb_0,1,open=open_v2:6ep:test_episode/train/val,
+18,tidying_bedroom,house_single_floor,rearrangement,200,ontop|nextto,B_pose_geometry_offline?|C_contact_replay_gpu,,0,,
+19,outfit_a_basic_toolbox,house_single_floor,rearrangement_with_articulation,200,inside|ontop|open,A_joint_state|B_pose_geometry_offline|C_contact_replay_gpu,toolbox_191,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+20,sorting_vegetables,house_single_floor,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+21,collecting_childrens_toys,house_single_floor,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+22,putting_shoes_on_rack,house_double_floor_lower,rearrangement,200,nextto|touching,B_pose_geometry_offline?|C_contact_replay_gpu,,0,,
+23,boxing_books_up_for_storage,house_double_floor_upper,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+24,storing_food,house_single_floor,rearrangement,200,inside,B_pose_geometry_offline,bottom_cabinet_fancyy_0,1,open=open_v2:6ep:test_episode/train/val,
+25,clearing_food_from_table_into_fridge,house_double_floor_lower,rearrangement_with_articulation,200,inside|open,A_joint_state|B_pose_geometry_offline,fridge_petcxr_0,1,open=open_v2:8ep:test_episode/train/val,
+26,assembling_gift_baskets,house_double_floor_lower,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+27,sorting_household_items,house_single_floor,rearrangement,200,inside|ontop|nextto|under,B_pose_geometry_offline|B_pose_geometry_offline?|C_contact_replay_gpu,sliding_door_tprpvb_10,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+28,getting_organized_for_work,house_double_floor_upper,rearrangement,200,ontop|nextto|under,B_pose_geometry_offline?|C_contact_replay_gpu,,0,,
+29,clean_up_your_desk,house_single_floor,rearrangement_with_articulation,200,inside|ontop|open,A_joint_state|B_pose_geometry_offline|C_contact_replay_gpu,,0,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+30,setting_the_fire,house_double_floor_lower,thermal,200,inside|ontop|toggled_on|on_fire,A_joint_state|A_thermal_state|B_pose_geometry_offline|C_contact_replay_gpu,,0,,
+31,clean_boxing_gloves,house_single_floor,substance_or_cleaning,200,covered,D_particles,washer_ynwamu_0,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+32,wash_a_baseball_cap,house_single_floor,substance_or_cleaning,200,covered,D_particles,washer_ynwamu_0,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+33,wash_dog_toys,house_single_floor,substance_or_cleaning,200,covered,D_particles,bottom_cabinet_no_top_gjrero_0|washer_ynwamu_0,2,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+34,hanging_pictures,house_double_floor_lower,attachment_or_deformable,200,attached,E_attachment_joint,,0,,
+35,attach_a_camera_to_a_tripod,house_double_floor_upper,attachment_or_deformable,200,attached,E_attachment_joint,,0,,
+36,clean_a_patio,house_double_floor_lower,substance_or_cleaning,200,covered,D_particles,,0,,
+37,clean_a_trumpet,house_double_floor_upper,substance_or_cleaning,200,covered,D_particles,,0,,
+38,spraying_for_bugs,house_double_floor_lower,substance_or_cleaning,200,covered,D_particles,,0,,
+39,spraying_fruit_trees,house_double_floor_lower,substance_or_cleaning,200,covered,D_particles,,0,,
+40,make_microwave_popcorn,house_double_floor_lower,transformation,200,real|contains,D_particles|F_not_visual_existence,microwave_hjjxmi_0,1,open=open_v2:6ep:test_episode/train/val,
+41,cook_cabbage,house_single_floor,transformation,200,real|contains,D_particles|F_not_visual_existence,fridge_dszchb_0,1,open=open_v2:6ep:test_episode/train/val,
+42,chop_an_onion,house_double_floor_lower,transformation,200,inside|real|contains,B_pose_geometry_offline|D_particles|F_not_visual_existence,,0,,
+43,slicing_vegetables,house_single_floor,transformation,200,open|real,A_joint_state|F_not_visual_existence,fridge_dszchb_0,1,open=open_v2:6ep:test_episode/train/val,
+44,chopping_wood,house_double_floor_lower,transformation,200,real,F_not_visual_existence,,0,,
+45,cook_hot_dogs,house_single_floor,thermal,200,cooked,A_thermal_state,fridge_dszchb_0|microwave_abzvij_0,2,open=open_v2:6ep:test_episode/train/val,
+46,cook_bacon,house_single_floor,thermal,200,open|cooked,A_joint_state|A_thermal_state,fridge_dszchb_0,1,open=open_v2:6ep:test_episode/train/val,
+47,freeze_pies,house_single_floor,thermal,200,inside|open|frozen,A_joint_state|A_thermal_state|B_pose_geometry_offline,bottom_cabinet_no_top_gjeoer_0|fridge_dszchb_0,2,open=open_v2:6ep:test_episode/train/val,
+48,canning_food,house_single_floor,transformation,200,inside|open|real|contains|filled,A_joint_state|B_pose_geometry_offline|D_particles|F_not_visual_existence,bottom_cabinet_fancyy_0|fridge_dszchb_0,2,open=open_v2:6ep:test_episode/train/val,
+49,make_pizza,house_double_floor_lower,transformation,200,ontop|real,C_contact_replay_gpu|F_not_visual_existence,fridge_petcxr_0|oven_ffitak_0,2,open=open_v2:6ep:test_episode/train/val,
+50,freeze_fruit,house_single_floor,rearrangement_with_articulation,200,inside|open,A_joint_state|B_pose_geometry_offline,bottom_cabinet_no_top|electric_refrigerator,2,inside=inside_v2:8ep:test_episode/train/val|open=open_v2:8ep:test_episode/train/val,
+51,cook_a_brisket,house_double_floor_lower,thermal,200,ontop|cooked,A_thermal_state|C_contact_replay_gpu,fridge,1,open=open_v2:6ep:test_episode/train/val,
+52,sorting_bottles_cans_and_paper,house_double_floor_lower,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+53,tidying_living_room,house_double_floor_upper,rearrangement,200,inside|ontop,B_pose_geometry_offline|C_contact_replay_gpu,,0,,
+54,putting_away_toys,house_single_floor,rearrangement,200,inside,B_pose_geometry_offline,,0,inside=inside_v2:8ep:test_episode/train/val,
+55,re_shelving_library_books,house_double_floor_upper,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+56,make_rose_centerpieces,house_double_floor_lower,rearrangement,200,inside|ontop,B_pose_geometry_offline|C_contact_replay_gpu,,0,,
+57,sweeping_garage,house_double_floor_lower,substance_or_cleaning,200,covered,D_particles,,0,,
+58,stacking_wood,house_single_floor,rearrangement,200,touching,C_contact_replay_gpu,,0,,
+59,organizing_art_supplies,house_double_floor_upper,rearrangement,200,inside|ontop,B_pose_geometry_offline|C_contact_replay_gpu,,0,,
+60,scrubbing_bathroom_floor,house_single_floor,substance_or_cleaning,200,covered,D_particles,,0,,
+61,bringing_paper_to_recycling,house_double_floor_lower,rearrangement_with_articulation,200,inside|open,A_joint_state|B_pose_geometry_offline,door|recycling_bin,2,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+62,halve_an_egg,house_single_floor,transformation,200,inside|ontop|real,B_pose_geometry_offline|C_contact_replay_gpu|F_not_visual_existence,fridge,1,inside=inside_v2:8ep:test_episode/train/val|open=open_v2:8ep:test_episode/train/val,
+63,installing_smoke_detectors,house_double_floor_lower,attachment_or_deformable,200,attached,E_attachment_joint,,0,,
+64,setting_the_table,house_single_floor,rearrangement,200,ontop|nextto,B_pose_geometry_offline?|C_contact_replay_gpu,electric_refrigerator|top_cabinet,2,open=open_v2:6ep:test_episode/train/val,
+65,unloading_the_car,house_double_floor_lower,rearrangement,200,nextto,B_pose_geometry_offline?,car|door,2,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+66,turning_out_all_lights_before_sleep,house_single_floor,device_toggle,200,toggled_on,A_joint_state,sliding_door,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+67,boxing_food_after_dinner,house_single_floor,rearrangement_with_articulation,200,inside|ontop|open,A_joint_state|B_pose_geometry_offline|C_contact_replay_gpu,bottom_cabinet_no_top|fridge,2,inside=inside_v2:8ep:test_episode/train/val|nextto=ontop_v2:8ep:test_episode/train/val|ontop=ontop_v2:8ep:test_episode/train/val|open=open_v2:8ep:test_episode/train/val|touching=ontop_v2:8ep:test_episode/train/val|under=ontop_v2:8ep:test_episode/train/val,
+68,cleaning_up_branches_and_twigs,house_double_floor_lower,rearrangement,200,inside|ontop,B_pose_geometry_offline|C_contact_replay_gpu,recycling_bin,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+69,vacuuming_floors,house_double_floor_upper,substance_or_cleaning,200,covered,D_particles,,0,,
+70,thawing_frozen_food,house_double_floor_lower,thermal,200,inside|ontop|open|toggled_on|frozen,A_joint_state|A_thermal_state|B_pose_geometry_offline|C_contact_replay_gpu,fridge|microwave,2,inside=inside_v2:8ep:test_episode/train/val|nextto=ontop_v2:8ep:test_episode/train/val|ontop=ontop_v2:8ep:test_episode/train/val|open=open_v2:8ep:test_episode/train/val|toggled_on=toggled_v1:6ep:test_episode/train/val|touching=ontop_v2:8ep:test_episode/train/val|under=ontop_v2:8ep:test_episode/train/val,
+71,clean_your_rusty_garden_tools,house_single_floor,substance_or_cleaning,200,inside|open|covered,A_joint_state|B_pose_geometry_offline|D_particles,toolbox,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+72,cook_a_frozen_pie,restaurant_diner,thermal,200,ontop|cooked,A_thermal_state|C_contact_replay_gpu,electric_refrigerator|oven,2,open=open_v2:6ep:test_episode/train/val,
+73,organizing_school_stuff,house_single_floor,rearrangement,200,inside|ontop,B_pose_geometry_offline|C_contact_replay_gpu,,0,,
+74,carrying_out_garden_furniture,house_single_floor,rearrangement,200,ontop,C_contact_replay_gpu,slide_door,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+75,put_together_a_basic_pruning_kit,house_double_floor_lower,rearrangement_with_articulation,200,inside|ontop|open,A_joint_state|B_pose_geometry_offline|C_contact_replay_gpu,toolbox,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+76,dispose_of_glass,hotel_suite_large,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+77,installing_a_modem,Rs_int,device_toggle,200,ontop|nextto|toggled_on,A_joint_state|B_pose_geometry_offline?|C_contact_replay_gpu,,0,toggled_on=toggled_v1:6ep:test_episode/train/val,
+78,make_cabinet_doors,Rs_int,attachment_or_deformable,200,attached,E_attachment_joint,,0,,
+79,polishing_shoes,hotel_suite_large,substance_or_cleaning,200,ontop|nextto|covered,B_pose_geometry_offline?|C_contact_replay_gpu|D_particles,,0,,
+80,clean_up_broken_glass,restaurant_diner,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+81,packing_meal_for_delivery,restaurant_diner,rearrangement,200,inside|ontop,B_pose_geometry_offline|C_contact_replay_gpu,,0,,
+82,store_batteries,Rs_int,rearrangement,200,inside,B_pose_geometry_offline,bottom_cabinet,1,open=open_v2:6ep:test_heldout_task,
+83,store_honey,Rs_int,rearrangement,200,inside,B_pose_geometry_offline,cabinet,1,open=open_v2:6ep:test_heldout_task,
+84,tidying_bathroom,hotel_suite_large,rearrangement,200,inside|ontop,B_pose_geometry_offline|C_contact_replay_gpu,door,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+85,putting_dirty_dishes_in_sink,restaurant_diner,rearrangement,200,inside,B_pose_geometry_offline,flipup_countertop|kitchen_door,2,inside=inside_v2:4ep:test_heldout_task|nextto=ontop_v2:4ep:test_heldout_task|ontop=ontop_v2:4ep:test_heldout_task|touching=ontop_v2:4ep:test_heldout_task|under=ontop_v2:4ep:test_heldout_task,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+86,make_gift_bags_for_baby_showers,Rs_int,rearrangement,200,inside|ontop,B_pose_geometry_offline|C_contact_replay_gpu,bottom_cabinet,1,open=open_v2:6ep:test_heldout_task,
+87,collecting_aluminum_cans,hotel_suite_large,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+88,rearrange_your_room,hotel_suite_large,rearrangement,200,ontop,C_contact_replay_gpu,,0,,
+89,installing_a_fax_machine,office_cubicles_right,device_toggle,200,ontop|toggled_on,A_joint_state|C_contact_replay_gpu,,0,toggled_on=toggled_v1:6ep:test_heldout_task,
+90,composting_waste,Rs_int,rearrangement,200,inside,B_pose_geometry_offline,,0,,
+91,store_produce,restaurant_diner,rearrangement,200,inside,B_pose_geometry_offline,fridge,1,inside=inside_v2:8ep:test_episode/train/val|open=open_v2:8ep:test_episode/train/val,
+92,installing_a_scanner,office_cubicles_right,device_toggle,200,nextto|toggled_on,A_joint_state|B_pose_geometry_offline?,,0,,
+93,clean_a_keyboard,office_cubicles_right,substance_or_cleaning,200,covered,D_particles,,0,,
+94,dispose_of_batteries,office_cubicles_right,rearrangement,200,inside|ontop,B_pose_geometry_offline|C_contact_replay_gpu,wooden_door,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+95,cook_brussels_sprouts,restaurant_diner,transformation,200,inside|open|real|cooked,A_joint_state|A_thermal_state|B_pose_geometry_offline|F_not_visual_existence,electric_refrigerator|oven,2,open=open_v2:6ep:test_episode/train/val,
+96,cook_broccolini,restaurant_diner,thermal,200,ontop|cooked,A_thermal_state|C_contact_replay_gpu,,0,,
+97,setup_a_bar_for_a_cocktail_party,restaurant_diner,rearrangement,200,inside|ontop|nextto,B_pose_geometry_offline|B_pose_geometry_offline?|C_contact_replay_gpu,,0,,
+98,laying_tile_floors,office_cubicles_right,rearrangement,200,ontop|nextto,B_pose_geometry_offline?|C_contact_replay_gpu,brown_door,1,,OPEN excluded: target category not handled (oven/washer/toolbox/laptop/door/car/sliding door/recycling bin/countertop)
+99,sorting_books_on_shelf,house_double_floor_upper,rearrangement,200,inside|ontop,B_pose_geometry_offline|C_contact_replay_gpu,,0,,

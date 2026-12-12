@@ -1,0 +1,52 @@
+src cid role pred | elapsed | pooled_incl(ahead,ok) | pooled_excl | macro_excl
+v3_joint A_mlp256_do0.5_wd0.01_ep20 selected inside | 0.724 | 0.686 4/6 - | 0.682 4/6 - | 0.680 4/6 -
+v3_joint A_mlp256_do0.5_wd0.01_ep20 selected open | 0.606 | 0.713 3/5 - | 0.636 2/5 - | 0.646 2/5 -
+v3_joint A_mlp256_do0.5_wd0.01_ep20 selected toggled_on | 0.768 | 0.661 1/3 - | 0.509 0/3 - | 0.545 0/3 -
+base S4_mlp256_do0.5_wd0.01_ep20 selected inside | 0.724 | 0.697 4/6 - | 0.689 4/6 - | 0.694 4/6 -
+base S4_mlp256_do0.5_wd0.01_ep20 selected open | 0.606 | 0.711 4/5 Y | 0.637 3/5 - | 0.618 2/5 -
+base S4_mlp256_do0.5_wd0.01_ep20 selected toggled_on | 0.768 | 0.640 1/3 - | 0.501 0/3 - | 0.501 0/3 -
+base AT_attn_do0.5_wd0.01_ep20 family AT inside | 0.724 | 0.660 2/6 - | 0.604 2/6 - | 0.631 2/6 -
+base AT_attn_do0.5_wd0.01_ep20 family AT open | 0.606 | 0.717 4/5 Y | 0.642 3/5 - | 0.675 3/5 -
+base AT_attn_do0.5_wd0.01_ep20 family AT toggled_on | 0.768 | 0.616 1/3 - | 0.532 0/3 - | 0.574 0/3 -
+base ATC_attn_do0.5_wd0.01_ep20 family ATC inside | 0.724 | 0.674 3/6 - | 0.667 3/6 - | 0.653 3/6 -
+base ATC_attn_do0.5_wd0.01_ep20 family ATC open | 0.606 | 0.688 4/5 Y | 0.635 3/5 - | 0.646 3/5 -
+base ATC_attn_do0.5_wd0.01_ep20 family ATC toggled_on | 0.768 | 0.635 0/3 - | 0.573 0/3 - | 0.570 0/3 -
+base G_mlp256_do0.5_wd0.01_ep20 family G inside | 0.724 | 0.689 4/6 - | 0.684 4/6 - | 0.684 4/6 -
+base G_mlp256_do0.5_wd0.01_ep20 family G open | 0.606 | 0.710 3/5 - | 0.632 2/5 - | 0.645 2/5 -
+base G_mlp256_do0.5_wd0.01_ep20 family G toggled_on | 0.768 | 0.664 1/3 - | 0.509 0/3 - | 0.556 0/3 -
+base GC_mlp64_do0.5_wd0.0001_ep20 family GC inside | 0.724 | 0.690 4/6 - | 0.677 4/6 - | 0.681 3/6 -
+base GC_mlp64_do0.5_wd0.0001_ep20 family GC open | 0.606 | 0.695 3/5 - | 0.616 2/5 - | 0.623 2/5 -
+base GC_mlp64_do0.5_wd0.0001_ep20 family GC toggled_on | 0.768 | 0.622 0/3 - | 0.503 0/3 - | 0.497 0/3 -
+base S2_mlp256_do0.5_wd0.01_ep20 family S2 inside | 0.724 | 0.701 3/6 - | 0.698 3/6 - | 0.695 3/6 -
+base S2_mlp256_do0.5_wd0.01_ep20 family S2 open | 0.606 | 0.696 3/5 - | 0.624 2/5 - | 0.638 2/5 -
+base S2_mlp256_do0.5_wd0.01_ep20 family S2 toggled_on | 0.768 | 0.623 1/3 - | 0.505 0/3 - | 0.509 0/3 -
+base S2C_mlp256_do0.5_wd0.01_ep20 family S2C inside | 0.724 | 0.704 4/6 - | 0.701 4/6 - | 0.701 4/6 -
+base S2C_mlp256_do0.5_wd0.01_ep20 family S2C open | 0.606 | 0.688 3/5 - | 0.621 2/5 - | 0.619 2/5 -
+base S2C_mlp256_do0.5_wd0.01_ep20 family S2C toggled_on | 0.768 | 0.625 1/3 - | 0.510 0/3 - | 0.509 0/3 -
+base S4C_mlp256_do0.5_wd0.01_ep20 family S4C inside | 0.724 | 0.700 4/6 - | 0.698 4/6 - | 0.690 3/6 -
+base S4C_mlp256_do0.5_wd0.01_ep20 family S4C open | 0.606 | 0.698 3/5 - | 0.613 2/5 - | 0.621 2/5 -
+base S4C_mlp256_do0.5_wd0.01_ep20 family S4C toggled_on | 0.768 | 0.650 0/3 - | 0.551 0/3 - | 0.550 0/3 -
+so400m GC_mlp64_do0.5_wd0.01_ep20 selected inside | 0.724 | 0.701 4/6 - | 0.698 4/6 - | 0.694 4/6 -
+so400m GC_mlp64_do0.5_wd0.01_ep20 selected open | 0.606 | 0.745 4/5 Y | 0.680 3/5 - | 0.683 3/5 -
+so400m GC_mlp64_do0.5_wd0.01_ep20 selected toggled_on | 0.768 | 0.735 1/3 - | 0.552 0/3 - | 0.702 1/3 -
+so400m AT_attn_do0.5_wd0.01_ep20 family AT inside | 0.724 | 0.676 3/6 - | 0.654 2/6 - | 0.661 3/6 -
+so400m AT_attn_do0.5_wd0.01_ep20 family AT open | 0.606 | 0.692 3/5 - | 0.620 2/5 - | 0.637 2/5 -
+so400m AT_attn_do0.5_wd0.01_ep20 family AT toggled_on | 0.768 | 0.724 1/3 - | 0.720 1/3 - | 0.717 1/3 -
+so400m ATC_attn_do0.5_wd0.01_ep20 family ATC inside | 0.724 | 0.668 2/6 - | 0.651 2/6 - | 0.650 2/6 -
+so400m ATC_attn_do0.5_wd0.01_ep20 family ATC open | 0.606 | 0.731 4/5 Y | 0.717 4/5 Y | 0.639 2/5 -
+so400m ATC_attn_do0.5_wd0.01_ep20 family ATC toggled_on | 0.768 | 0.603 1/3 - | 0.496 0/3 - | 0.504 0/3 -
+so400m G_mlp64_do0.5_wd0.0001_ep20 family G inside | 0.724 | 0.678 3/6 - | 0.663 3/6 - | 0.667 2/6 -
+so400m G_mlp64_do0.5_wd0.0001_ep20 family G open | 0.606 | 0.727 4/5 Y | 0.712 4/5 Y | 0.656 3/5 -
+so400m G_mlp64_do0.5_wd0.0001_ep20 family G toggled_on | 0.768 | 0.780 2/3 - | 0.747 2/3 - | 0.749 2/3 -
+so400m S2_mlp256_do0.5_wd0.01_ep20 family S2 inside | 0.724 | 0.708 4/6 - | 0.697 3/6 - | 0.704 4/6 -
+so400m S2_mlp256_do0.5_wd0.01_ep20 family S2 open | 0.606 | 0.710 4/5 Y | 0.628 2/5 - | 0.615 2/5 -
+so400m S2_mlp256_do0.5_wd0.01_ep20 family S2 toggled_on | 0.768 | 0.683 1/3 - | 0.574 0/3 - | 0.516 0/3 -
+so400m S2C_linear_wd0.01_ep20 family S2C inside | 0.724 | 0.678 3/6 - | 0.675 3/6 - | 0.673 3/6 -
+so400m S2C_linear_wd0.01_ep20 family S2C open | 0.606 | 0.722 4/5 Y | 0.651 3/5 - | 0.611 2/5 -
+so400m S2C_linear_wd0.01_ep20 family S2C toggled_on | 0.768 | 0.729 1/3 - | 0.705 1/3 - | 0.719 1/3 -
+so400m S4_linear_wd0.01_ep20 family S4 inside | 0.724 | 0.663 2/6 - | 0.654 2/6 - | 0.658 2/6 -
+so400m S4_linear_wd0.01_ep20 family S4 open | 0.606 | 0.656 4/5 Y | 0.576 2/5 - | 0.603 2/5 -
+so400m S4_linear_wd0.01_ep20 family S4 toggled_on | 0.768 | 0.620 0/3 - | 0.566 0/3 - | 0.501 0/3 -
+so400m S4C_linear_wd0.01_ep20 family S4C inside | 0.724 | 0.668 2/6 - | 0.652 2/6 - | 0.664 2/6 -
+so400m S4C_linear_wd0.01_ep20 family S4C open | 0.606 | 0.675 4/5 Y | 0.585 2/5 - | 0.589 2/5 -
+so400m S4C_linear_wd0.01_ep20 family S4C toggled_on | 0.768 | 0.664 0/3 - | 0.621 0/3 - | 0.577 0/3 -

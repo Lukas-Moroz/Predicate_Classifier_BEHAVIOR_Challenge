@@ -1,0 +1,141 @@
+{
+  "raw": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/coverage/raw_scan/rawdata/task-0094/episode_00940020.hdf5",
+  "group": "demo_2",
+  "steps": 13226,
+  "names": [
+    [
+      "inside",
+      "battery_162",
+      "trash_can_159"
+    ],
+    [
+      "inside",
+      "battery_161",
+      "trash_can_159"
+    ],
+    [
+      "inside",
+      "battery_160",
+      "trash_can_159"
+    ],
+    [
+      "ontop",
+      "trash_can_159",
+      "floors_tkyckr_0"
+    ]
+  ],
+  "additional_names": [],
+  "value_callbacks": {
+    "inside": [
+      "before",
+      "after"
+    ],
+    "ontop": [
+      "after"
+    ],
+    "nextto": [
+      "after"
+    ],
+    "touching": [
+      "after"
+    ],
+    "under": [
+      "after"
+    ]
+  },
+  "recording_versions": {
+    "omnigibson": {
+      "version": "3.8.0",
+      "git_hash": null
+    },
+    "bddl": {
+      "version": "3.7.0"
+    },
+    "behavior-1k-assets": {
+      "version": "3.9.0rc9"
+    },
+    "omnigibson-robot-assets": {
+      "version": "3.8.2"
+    }
+  },
+  "objects": {
+    "battery_162": {
+      "name": "battery_162",
+      "category": "battery",
+      "model": "dcjyzg",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "private_office_0"
+      ],
+      "expected_file_hash": "b0e8636095bcc25f8d536bb095772485"
+    },
+    "trash_can_159": {
+      "name": "trash_can_159",
+      "category": "trash_can",
+      "model": "wklill",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "copy_room_0"
+      ],
+      "expected_file_hash": "fb3921fb4ce27f0baa6f9fdd83d51d26"
+    },
+    "battery_161": {
+      "name": "battery_161",
+      "category": "battery",
+      "model": "dcjyzg",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "private_office_0"
+      ],
+      "expected_file_hash": "b0e8636095bcc25f8d536bb095772485"
+    },
+    "battery_160": {
+      "name": "battery_160",
+      "category": "battery",
+      "model": "dcjyzg",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "copy_room_0"
+      ],
+      "expected_file_hash": "b0e8636095bcc25f8d536bb095772485"
+    },
+    "floors_tkyckr_0": {
+      "name": "floors_tkyckr_0",
+      "category": "floors",
+      "model": "tkyckr",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fixed_base": true,
+      "visual_only": false,
+      "in_rooms": [
+        "copy_room_0"
+      ],
+      "expected_file_hash": "6642ca54fed25bded83f6f54a74b2cbe",
+      "bddl_object_scope": null
+    }
+  },
+  "task": 94
+}

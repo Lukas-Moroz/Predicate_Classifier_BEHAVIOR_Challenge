@@ -1,0 +1,360 @@
+\documentclass[10pt,twocolumn]{article}
+% Generic two-column draft. Swap in the venue style (e.g. corl_2026.sty, IEEEtran) once the venue is fixed.
+\usepackage[margin=0.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalize]{cleveref}
+
+% Every number quoted in the text is a macro generated from the frozen results by final_report.py.
+\input{numbers.tex}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\pred}[1]{\texttt{#1}}
+
+\title{Picking the Better Robot Attempt with a Demonstration-Trained Predicate Classifier:\\
+Best-of-$K$ Selection on BEHAVIOR-1K}
+\author{\todo{Author names and affiliations}}
+\date{}
+
+\begin{document}
+\maketitle
+
+% ======================================================================================================
+\begin{abstract}
+Sampling several attempts from a robot policy and submitting the best one is a simple way to trade compute for
+reliability, but only if the system can tell which attempt is best without the simulator's success signal. We ask
+whether a lightweight classifier of task predicates, trained only on human demonstrations, can make that choice. The
+classifier pairs frozen SigLIP image and text embeddings with a small MLP and judges symbolic goal atoms such as
+\pred{inside(apple, lunch\_box)} on camera crops; summing its judgements gives an estimate of the evaluator's partial
+progress score $q$. We run a $\pi_{0.5}$ policy three times on each of 10--20 scenes of six BEHAVIOR-1K household tasks
+(\NEpisodes{} scored episodes) and compare the attempt the classifier picks with a random attempt and with the best
+attempt. When object crops come from simulator poses, the classifier picks better attempts on all five tasks whose goals
+are \pred{inside} relations, raising the submitted attempt's mean $q$ by \LunchDiff{} to \ToysDiff{} and closing
+\LunchGap{}--\TrashGap{} of the gap to the best attempt; the gain grows with the number of attempts. Careful controls
+qualify this result. A rule that only checks whether the item's projected box lies inside the container's box, using
+the same simulator poses and no image, does as well as the classifier. With crops from an open-vocabulary detector at
+its pre-selected setting, the gain disappears, and a \pred{toggled\_on} task fails in either case. The classifier reads
+the images correctly where it is shown the right region; locating the objects without the simulator is the open
+problem.
+\end{abstract}
+
+% ======================================================================================================
+\section{Introduction}
+\label{sec:intro}
+Generalist robot policies such as $\pi_0$ and $\pi_{0.5}$~\citep{black2024pi0,intelligence2025pi05} succeed only
+part of the time on long household tasks. One way to get more out of a fixed policy is to run it several times and
+keep the best outcome. This \emph{best-of-$K$} strategy has a long record in language models, where a verifier ranks
+sampled solutions~\citep{cobbe2021verifiers,lightman2023verify,brown2024monkeys}, and it has recently been applied to
+vision-language-action models~\citep{kwok2025robomonkey,nakamoto2024steering}. In every case its value depends on the
+verifier: a selector that cannot tell good attempts from bad ones is no better than submitting one attempt at random.
+
+Household benchmarks such as BEHAVIOR-1K~\citep{li2022behavior1k,srivastava2021behavior} specify each task as a
+symbolic goal in BDDL, a conjunction of predicates over objects in the scene (for example, every sandwich, apple
+half and drink \pred{inside} the lunch box, and the fridge not \pred{open}). The benchmark scores an attempt by how
+many of these goal atoms it made true. This structure suggests a natural verifier: a classifier that, given a camera
+image and an atom, decides whether the atom holds. If such a classifier can be trained on demonstrations alone, it can
+estimate the benchmark's score for any attempt without access to simulator state and could be used to pick among
+attempts on a real robot.
+
+We test this directly. We train one predicate classifier on demonstration frames from \NTrainTasks{} BEHAVIOR-1K tasks
+and use it, unchanged, to score attempts of a $\pi_{0.5}$ policy. Our contributions are:
+\begin{itemize}
+  \item A best-of-$K$ evaluation protocol built on the benchmark's own partial-progress score, including goals that can
+        be met in several ways (\cref{sec:setup}).
+  \item Evidence that the classifier selects better attempts on all five \pred{inside} tasks we evaluate when objects
+        are localized from simulator poses, with gains that grow with $K$ (\cref{sec:main,sec:kcurve}).
+  \item Controls that show where that gain comes from: an image-free geometric rule using the same poses does as well,
+        and an open-vocabulary detector at its pre-selected threshold removes the gain (\cref{sec:controls,sec:detector}).
+  \item An account of the failures: a state predicate the classifier cannot see, a frame rule that had to change after
+        the data were seen, and the absence of any policy success on held-out tasks (\cref{sec:limits}).
+\end{itemize}
+The result is a positive answer under oracle localization and a negative one without it. We argue that this split is
+informative: it locates the bottleneck for verifier-based selection in object localization rather than in recognizing
+predicates from crops.
+
+% ======================================================================================================
+\section{Related Work}
+\label{sec:related}
+\paragraph{Verifiers and repeated sampling.} Training a verifier to rank sampled solutions improves accuracy on math word
+problems~\citep{cobbe2021verifiers}, and process supervision of intermediate steps helps further~\citep{lightman2023verify}.
+Coverage, the chance that at least one of $K$ samples is correct, grows steadily with $K$~\citep{brown2024monkeys}, so the
+quality of the selector determines how much of that coverage is realized. Our \emph{Perfect} arm measures coverage and
+our \emph{Classifier} arm measures how much of it a demonstration-trained verifier recovers.
+
+\paragraph{Test-time selection and steering for robot policies.} RoboMonkey samples actions from a
+vision-language-action model and selects with a learned action verifier~\citep{kwok2025robomonkey}; value-guided policy
+steering re-ranks action proposals with a learned value function~\citep{nakamoto2024steering}. These methods select
+\emph{actions} during an episode with verifiers trained on robot data. We select among \emph{complete attempts} using a
+classifier of the task's symbolic goal, trained only on demonstrations.
+
+\paragraph{Success detection.} Vision-language models fine-tuned as success detectors~\citep{du2023success} and
+language-feedback loops that query scene descriptions~\citep{huang2022innermonologue} decide whether a task or step
+succeeded. Runtime monitors flag failing rollouts from policy statistics~\citep{agia2024unpacking}. We decompose
+success into the benchmark's goal atoms, which yields a graded score rather than a binary verdict, and we evaluate the
+decomposition by the decision it supports: which attempt to submit.
+
+\paragraph{Open-vocabulary grounding.} Scoring an atom requires a crop of the right objects. We compare simulator-pose
+crops with crops from OWLv2~\citep{minderer2023owlv2}, an open-vocabulary detector, and use SigLIP~\citep{zhai2023siglip}
+image and text encoders as frozen features.
+
+% ======================================================================================================
+\section{Problem Setup}
+\label{sec:setup}
+\paragraph{Tasks and score.} A BEHAVIOR-1K task has a BDDL goal. Grounding its quantifiers over the scene's object
+instances yields one or more \emph{options}, each a set of ground atoms; the task is solved if every atom of some option
+holds. The benchmark's partial-progress score for an attempt is
+\begin{equation}
+q = \begin{cases} 1 & \text{if the task succeeded,}\\
+\max_{o} \frac{1}{|o|} \sum_{a \in o} \mathbb{1}[a \text{ false at reset} \wedge a \text{ true at the end}] & \text{otherwise,}
+\end{cases}
+\label{eq:q}
+\end{equation}
+where $o$ ranges over the options. We use the evaluator's value of $q$ as ground truth throughout. Most tasks have a
+single option; \emph{sorting vegetables} lets each of three vegetable groups go into any of three bowls (27 options),
+and \emph{collecting children's toys} allows either of two bookcases (2 options).
+
+\paragraph{Best-of-$K$.} For each scene, the policy makes $K$ independent attempts. A selector sees only the camera
+frames of each attempt and submits one. We report three arms, each averaged over scenes:
+\emph{Random} is the mean $q$ of the $K$ attempts (the expected value of submitting one at random);
+\emph{Classifier} is the $q$ of the attempt with the highest estimated $q$, splitting ties evenly;
+\emph{Perfect} is the highest $q$ among the attempts. The quantity of interest is Classifier$-$Random, and the share of
+the possible gain it captures, $(\text{Classifier}-\text{Random})/(\text{Perfect}-\text{Random})$, which we call the
+\emph{gap closed}.
+
+% ======================================================================================================
+\section{Method}
+\label{sec:method}
+\paragraph{Predicate classifier.} The classifier takes an image crop and a natural-language rendering of an atom (for
+example, ``the apple is inside the lunch box'') and outputs a logit. Both are embedded with a frozen SigLIP
+encoder~\citep{zhai2023siglip}; our primary encoder is \texttt{so400m}, chosen before any rollout results, and
+\texttt{base} is a secondary comparison. An MLP head (256 hidden units, dropout 0.2, weight decay 0.01, 20 epochs)
+maps the concatenated embeddings to a logit. It is trained on demonstration frames from \NTrainTasks{} tasks, with
+labels computed offline from recorded simulator state; \pred{inside} labels cover \ClsInsideTasks{} tasks. One threshold
+per predicate is chosen to maximize balanced accuracy on out-of-task predictions from ten task-grouped folds
+(\cref{tab:classifier} in the appendix). No rollout data are used for training or thresholds, and fourteen tasks are
+reserved and never used for training.
+
+\paragraph{Localization.} Each atom names objects. In the main experiments we crop them using their projected 3D
+bounding boxes from simulator poses and treat an atom as visible on a frame when its objects project into the image
+(\emph{oracle localization}). In \cref{sec:detector} we replace this with OWLv2~\citep{minderer2023owlv2}, which then
+chooses both the crops and the frames on which an atom counts as visible, at a score threshold $\tau=0.01$ that was
+selected on a separate grounding development set before these rollouts were collected.
+
+\paragraph{From frames to an estimate of $q$.} For each atom we
+form a start call (majority vote over the visible frames among the first ten) and an end call. Our \emph{proposed} end
+rule takes a majority vote over the atom's last ten frames on which it is visible, and also counts the atom as satisfied
+if it is visible and called satisfied on the final frame. The estimated $q$ then follows \cref{eq:q} with the
+classifier's calls in place of simulator truth: an atom earns credit if it is called unsatisfied at the start and
+satisfied at the end, the estimate is 1 if every atom of an option is called satisfied at the end, and we take the
+maximum over options. For tasks with several options we rebuild all ground options from the BDDL goal and verify that,
+with simulator truth in place of the calls, the formula reproduces the evaluator's $q$ on every episode of those tasks.
+
+\paragraph{The pre-registered rule.} Before collecting rollouts we registered a simpler end rule: a majority vote over
+the last ten frames of the episode, counting an atom that is not visible there as unsatisfied. On these rollouts the
+robot usually ends facing away from the container, so this rule leaves most atoms unseen. We adopted the proposed rule
+after a visibility analysis and after seeing preliminary classifier results, and we report the pre-registered rule
+alongside it (\cref{sec:controls}).
+
+% ======================================================================================================
+\section{Experimental Setup}
+\label{sec:exp}
+\paragraph{Policy.} We use the openpi-comet $\pi_{0.5}$ checkpoint \texttt{pi05-b1kpt50-cs32}~\citep{intelligence2025pi05}
+\todo{cite openpi-comet}, which replans every 32 steps, served with the BEHAVIOR-1K challenge evaluation harness in
+OmniGibson. The attempts at a scene are independent runs from the same initial scene instance.
+
+\paragraph{Tasks.} \Cref{tab:data} lists the tasks. Lunch box, toys, trash and radio formed the initial study. Sorting vegetables and collecting children's toys were added
+later: we piloted ten further tasks with an \pred{inside} goal and kept the two on which the policy made any progress.
+All six tasks appear in the classifier's training demonstrations; the scenes and the policy's attempts are new. Lunch
+box and trash have a fourth attempt per scene, which we use only for the $K$-curve.
+
+\begin{table}[t]
+\centering\small
+\input{tables/data.tex}
+\caption{Tasks. Goal atoms per option; options are the ground ways to meet the goal. Episodes include the fourth attempts
+of lunch box and trash and four extra radio attempts. Success and mean $q$ are over the three primary attempts per scene.}
+\label{tab:data}
+\end{table}
+
+\paragraph{Statistics.} We use the first three attempts per scene by start time. Confidence intervals are 95\% percentile
+bootstrap intervals over scenes (10{,}000 resamples), and the difference Classifier$-$Random is paired within scenes.
+
+% ======================================================================================================
+\section{Results}
+\label{sec:results}
+\subsection{Selection with simulator-pose crops}
+\label{sec:main}
+\Cref{tab:main} and \cref{fig:arms} give the main result. On all five \pred{inside} tasks the attempt the classifier
+picks is better than a random attempt, and every confidence interval excludes zero. The gains range from \LunchDiff{}
+(lunch box) to \ToysDiff{} (toys) in $q$, which closes \LunchGap{} (lunch box) to \TrashGap{} (trash) of the gap
+to the best attempt. On trash the classifier picks a best attempt in every scene. Radio is the exception: the classifier
+gives every attempt the same estimate, so the Classifier and Random arms coincide (\cref{sec:limits}).
+
+\begin{table*}[t]
+\centering\small
+\input{tables/main.tex}
+\caption{Best-of-3 with simulator-pose crops (so400m, proposed rule). Each cell is the mean true $q$ of the submitted
+attempt over scenes (number of scenes in parentheses). \emph{Gap closed}: (Classifier$-$Random)/(Perfect$-$Random).
+\emph{Best pick}: share of scenes in which the classifier's pick is an attempt with the highest $q$ (ties split). On
+radio every attempt receives the same estimate, so its best-pick rate only reflects scenes whose attempts tie in $q$.}
+\label{tab:main}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{figs/arms.pdf}
+\caption{Mean true $q$ of the submitted attempt for each selector (best of 3, simulator-pose crops).}
+\label{fig:arms}
+\end{figure*}
+
+\subsection{More attempts}
+\label{sec:kcurve}
+With more attempts there is more to gain, and a good selector should capture it. For lunch box and trash we ran a
+fourth attempt per scene and average each arm over every $K$-subset of a scene's attempts (\cref{fig:kcurve}). The
+classifier's advantage over Random grows from \LunchKTwo{} at $K=2$ to \LunchKFour{} at $K=4$ on lunch box, and from
+\TrashKTwo{} to \TrashKFour{} on trash. The $K=3$ values from this averaging (\LunchKThree{} and \TrashKThree{}) are close
+to the first-three-attempts results in \cref{tab:main}, so the main result is not an artifact of which attempts were
+run first.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{figs/kcurve.pdf}
+\caption{Arms as a function of the number of attempts $K$, averaged over all $K$-subsets of each scene's attempts.}
+\label{fig:kcurve}
+\end{figure*}
+
+\subsection{What the classifier contributes}
+\label{sec:controls}
+Oracle localization gives the selector information beyond the image: which frames show the objects and where they are.
+To separate the two, we replace the classifier's call on each frame with two image-free rules on exactly the same
+frames (\cref{tab:controls}). \emph{Visibility only} calls an atom satisfied whenever its objects are visible.
+\emph{2D box geometry} calls \pred{inside(item, container)} satisfied when at least half of the item's projected
+bounding box lies within the container's projected box.
+
+Visibility alone is much weaker than the classifier, and on lunch box, trash and sorting its interval includes zero,
+so the classifier is not simply detecting that the objects are in view. The geometric rule, however, is never more
+than 0.02 below the classifier and is clearly better on lunch box (\LunchGeom{} versus \LunchDiff{}). With simulator poses, projected geometry is nearly sufficient to rank attempts on
+\pred{inside} goals; the classifier recovers the same ranking from pixels, which is what matters when poses are not
+available. The base encoder gives similar gains. Under the pre-registered end rule the classifier's advantage shrinks
+on every task, and on sorting and collecting it can no longer be distinguished from zero.
+
+\begin{table*}[t]
+\centering\small
+\input{tables/controls.tex}
+\caption{Classifier$-$Random for different selectors on the same frames (best of 3, simulator poses). $^\dagger$:
+the 95\% interval includes zero. The two image-free rules replace the classifier's per-frame call and keep everything
+else fixed.}
+\label{tab:controls}
+\end{table*}
+
+\subsection{Selection without simulator poses}
+\label{sec:detector}
+We now remove the simulator from the selector: OWLv2 proposes the boxes, and the frames on which an atom counts as
+visible are those where both of its nouns are detected. Simulator state is used only to score the outcome.
+\Cref{tab:detector} and \cref{fig:detector} show the result. At the pre-selected threshold $\tau=0.01$ the gain
+disappears on every task; no interval excludes zero. The detector reports both objects on nearly every frame, while
+they are actually in view on a minority of frames, so most crops show the wrong region and the end-of-episode calls fall
+to near chance (\cref{tab:atoms}).
+
+In an exploratory sweep, which we chose after seeing these results, stricter thresholds restore part of the gain on
+some tasks. A control that ignores the classifier and only checks whether both objects are detected near the end of
+the attempt does about as well on lunch box, so there the restored signal comes from detection rather than recognition.
+Trash stays near zero at every threshold: its three cans are identical, so one detector crop serves all three atoms and
+cannot tell one can in the bin from three.
+
+\begin{table*}[t]
+\centering\small
+\input{tables/detector.tex}
+\caption{Classifier$-$Random with detector crops. $\tau=0.01$ was fixed in advance; $\tau=0.3$ and the two
+classifier-free detector controls (at $\tau=0.3$) are post hoc. Simulator-crop column repeated from \cref{tab:main}.}
+\label{tab:detector}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{figs/detector.pdf}
+\caption{Classifier$-$Random with simulator crops and with detector crops, with 95\% bootstrap intervals.}
+\label{fig:detector}
+\end{figure*}
+
+\subsection{Atom-level accuracy}
+\Cref{tab:atoms} compares the end-of-episode call for every goal atom with simulator truth. With simulator crops the
+calls are \CollAccSim{}--\SortAccSim{} accurate on the \pred{inside} tasks; with detector crops they fall to
+\TrashAccDet{}--\SortAccDet{}. These atom-level numbers explain the selection results: the selector inherits whatever
+the localization step gets wrong.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\input{tables/atoms.tex}
+\caption{End-of-episode calls for every goal atom versus simulator truth (primary attempts, so400m, proposed rule).
+An atom that is never visible is called unsatisfied.}
+\label{tab:atoms}
+\end{table}
+
+% ======================================================================================================
+\section{Limitations}
+\label{sec:limits}
+\paragraph{Oracle localization.} The positive result requires simulator poses for crops and visibility, and an
+image-free geometric rule with the same poses is as good. We therefore do not claim that the classifier adds
+information beyond what the poses contain; we claim that it reads the same information from pixels, which a deployed
+system would need.
+
+\paragraph{Post hoc frame rule.} The proposed end rule was adopted after the data were seen. We report the
+pre-registered rule throughout; it still favors the classifier on lunch box, toys and trash.
+
+\paragraph{\pred{toggled\_on}.} On radio the classifier's score on the final frame barely differs between radios that
+ended on and off, so all attempts receive the same estimate. No threshold fixes this; the state is not visible to the
+model at the crops it receives.
+
+\paragraph{Seen tasks, one policy, small samples.} All six tasks are in the classifier's training demonstrations,
+though the scenes and attempts are new. We evaluate one policy, on 10--20 scenes per task, and the two later tasks
+were chosen because the policy made progress on them.
+
+\paragraph{No held-out-task result.} The only reserved tasks on which the policy was trained score $q=0$ on every
+attempt we ran, so all arms tie and no held-out-task selection result is possible with this policy.
+
+% ======================================================================================================
+\section{Conclusion}
+A predicate classifier trained only on demonstrations can choose better attempts of a generalist robot policy when it
+is shown the right objects: with simulator-pose crops it closed most of the gap to the best attempt on five household
+tasks, and the gain grew with the number of attempts. With an off-the-shelf detector in place of simulator poses the
+gain vanished. The next step is therefore localization that knows when an object is absent and keeps track of
+identical instances, not a better predicate classifier.
+
+\paragraph{Reproducibility.} All numbers in this paper are generated by one pipeline from frozen rollout tables and
+features (\texttt{verifier\_v2/bestofk/final/}); the pipeline records the code checksums and checks the evaluator
+scores, the reconstruction of goal options and the exclusion of reserved tasks from training.
+
+{\small
+\bibliographystyle{plainnat}
+\bibliography{refs}
+}
+
+% ======================================================================================================
+\appendix
+\onecolumn
+\section{Classifier on demonstrations}
+\begin{table}[h]
+\centering\small
+\input{tables/classifier.tex}
+\caption{Out-of-task performance of the so400m classifier on demonstration frames (ten task-grouped folds; the
+threshold is the one used for rollouts).}
+\label{tab:classifier}
+\end{table}
+
+\section{Data handling notes}
+\begin{itemize}
+  \item The rollout logger records only the first ground option of each goal and the number of options. For sorting
+        vegetables and collecting children's toys we rebuild all options from the BDDL goal; with simulator truth the
+        rebuilt options reproduce the evaluator's $q$ on all 60 episodes. An earlier scoring pass that used only the
+        first option was discarded before results were read.
+  \item The detector frame tables for two batches overlapped; duplicated episodes were scored identically and counted
+        once.
+  \item Scoring jobs that failed were renamed, never overwritten, and all submissions are logged.
+\end{itemize}
+
+\end{document}

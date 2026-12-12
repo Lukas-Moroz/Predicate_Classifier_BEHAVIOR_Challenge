@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "episode_counts": {
+    "train": 6,
+    "validation": 2,
+    "test": 2
+  },
+  "epochs": 1,
+  "batch_size": 64,
+  "workers": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "transition_window_seconds": 0.5,
+  "device": "cpu",
+  "threads": 4,
+  "max_train_batches": 4,
+  "dataset": "/pilot/data/dataset",
+  "joint_limits": "/pilot/evidence/joint_limits.json",
+  "architecture": "DoorCNN",
+  "input": "uint8 RGB divided by 255",
+  "model_probability_threshold": 0.5,
+  "checkpoint_selection": "highest validation macro balanced accuracy, earliest epoch on ties",
+  "versions": {
+    "python": "3.11.16",
+    "torch": "2.6.0+cu124",
+    "torch_cuda_build": "12.4",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "pyarrow": "25.0.1",
+    "matplotlib": "3.10.3"
+  },
+  "train_open_priors": {
+    "left": 0.728041504539559,
+    "right": 0.8373540856031129
+  },
+  "loss_weights_closed_open": [
+    [
+      1.8385158777236938,
+      3.074162721633911
+    ],
+    [
+      0.6867740154266357,
+      0.5971189737319946
+    ]
+  ]
+}

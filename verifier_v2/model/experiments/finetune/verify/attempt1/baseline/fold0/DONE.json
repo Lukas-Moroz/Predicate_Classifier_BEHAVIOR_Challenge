@@ -1,0 +1,38 @@
+{
+  "b1": {
+    "epoch_train_loss": [
+      0.9840334907096903,
+      0.888616917664523
+    ],
+    "pos_weight": 2.894073247909546,
+    "seconds": 2.94809889793396,
+    "train_pos": 793,
+    "train_rows": 3088
+  },
+  "b2": {
+    "epoch_train_loss": [
+      0.976921486038105,
+      0.8788831924819067
+    ],
+    "pos_weight": 2.8010013103485107,
+    "seconds": 0.2794063091278076,
+    "train_pos": 799,
+    "train_rows": 3037
+  },
+  "config": {
+    "dropout": 0.5,
+    "epochs": 2,
+    "head": "mlp256",
+    "hidden": 256,
+    "id": "A_mlp256_do0.5_wd0.01_ep20",
+    "input": "A",
+    "weight_decay": 0.01
+  },
+  "fold": 0,
+  "n_test_all": 3140,
+  "n_train_all": 3037,
+  "n_train_subset": 3088,
+  "samples_sha256": "868c803f10b2c2c188a4477309af8353b2f57a8f06eb577003295651b7945cb9",
+  "subset_sha256": "cc6ff6bdba7e6593207a81c82ded4ff3e3dc803ef7312e9a286362824d9a913f",
+  "threads": 6
+}

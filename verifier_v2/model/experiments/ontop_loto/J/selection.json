@@ -1,0 +1,1949 @@
+{
+  "baselines_loto": {
+    "inside": {
+      "elapsed_time_norm": {
+        "fit_rows": "pool & usable & role==target of the other tasks, same predicate",
+        "mean_fold_auroc": 0.7445635628982378,
+        "mean_fold_bacc": 0.7241924375203923,
+        "per_fold": {
+          "50": {
+            "auroc": 0.6112529902610513,
+            "bacc": 0.6242221317638238,
+            "n": 5786,
+            "n_pos": 1393
+          },
+          "54": {
+            "auroc": 0.44977603887540235,
+            "bacc": 0.5494535220131003,
+            "n": 4504,
+            "n_pos": 1097
+          },
+          "62": {
+            "auroc": 0.7857237422771404,
+            "bacc": 0.6935064935064935,
+            "n": 1209,
+            "n_pos": 385
+          },
+          "67": {
+            "auroc": 0.9809979681047648,
+            "bacc": 0.941690126776594,
+            "n": 2014,
+            "n_pos": 211
+          },
+          "70": {
+            "auroc": 0.8611592210767468,
+            "bacc": 0.8095589919816724,
+            "n": 4565,
+            "n_pos": 200
+          },
+          "91": {
+            "auroc": 0.7784714167943213,
+            "bacc": 0.7267233590806699,
+            "n": 8159,
+            "n_pos": 1428
+          }
+        },
+        "pooled_bacc": 0.6644381386284657,
+        "pooled_threshold": 0.3841059602649007,
+        "score": "evaluate.fit_binned on t_seconds / episode max (20 quantile bins)"
+      },
+      "majority": {
+        "mean_fold_auroc": 0.5,
+        "mean_fold_bacc": 0.5,
+        "per_fold": {
+          "50": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 5786,
+            "n_pos": 1393,
+            "train_prior": 0.16238814727886167
+          },
+          "54": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 4504,
+            "n_pos": 1097,
+            "train_prior": 0.16642893295909447
+          },
+          "62": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 1209,
+            "n_pos": 385,
+            "train_prior": 0.17296627776889884
+          },
+          "67": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 2014,
+            "n_pos": 211,
+            "train_prior": 0.1858977005325517
+          },
+          "70": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 4565,
+            "n_pos": 200,
+            "train_prior": 0.20828719084533037
+          },
+          "91": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 8159,
+            "n_pos": 1428,
+            "train_prior": 0.1817678946786149
+          }
+        }
+      },
+      "phase_lookup": {
+        "fit_rows": "pool & usable rows of the other tasks, same predicate; unseen phase -> prior",
+        "mean_fold_auroc": 0.6768075739229286,
+        "mean_fold_bacc": 0.6894965887306072,
+        "per_fold": {
+          "50": {
+            "auroc": 0.4538851455416983,
+            "bacc": 0.5617429771863447,
+            "n": 5786,
+            "n_pos": 1393
+          },
+          "54": {
+            "auroc": 0.6896383899414552,
+            "bacc": 0.7208477960678843,
+            "n": 4504,
+            "n_pos": 1097
+          },
+          "62": {
+            "auroc": 0.4206200353045013,
+            "bacc": 0.5174646954986761,
+            "n": 1209,
+            "n_pos": 385
+          },
+          "67": {
+            "auroc": 0.8884061056743238,
+            "bacc": 0.874930671103716,
+            "n": 2014,
+            "n_pos": 211
+          },
+          "70": {
+            "auroc": 0.8672325315005728,
+            "bacc": 0.8369988545246277,
+            "n": 4565,
+            "n_pos": 200
+          },
+          "91": {
+            "auroc": 0.7410632355750204,
+            "bacc": 0.6249945380023946,
+            "n": 8159,
+            "n_pos": 1428
+          }
+        },
+        "pooled_threshold": 0.2766949152542373
+      },
+      "zeroshot_pair": {
+        "undefined": "no counterpart template for this predicate"
+      },
+      "zeroshot_sigmoid": {
+        "mean_fold_auroc": 0.7424885920453556,
+        "mean_fold_bacc": 0.6856157057570839,
+        "mean_fold_bacc_pooled_threshold": 0.6864985238945233,
+        "per_fold_loto_threshold": {
+          "50": {
+            "auroc": 0.6294781605337343,
+            "bacc": 0.6079188665515474,
+            "n": 5786,
+            "n_pos": 1393,
+            "threshold_from_other_tasks": 0.01755904033780098
+          },
+          "54": {
+            "auroc": 0.8701474978187168,
+            "bacc": 0.8192116932295807,
+            "n": 4504,
+            "n_pos": 1097,
+            "threshold_from_other_tasks": 0.015356773510575294
+          },
+          "62": {
+            "auroc": 0.5817645946286722,
+            "bacc": 0.5535856134157104,
+            "n": 1209,
+            "n_pos": 385,
+            "threshold_from_other_tasks": 0.015398155897855759
+          },
+          "67": {
+            "auroc": 0.6826326843360067,
+            "bacc": 0.6645361995410493,
+            "n": 2014,
+            "n_pos": 211,
+            "threshold_from_other_tasks": 0.015398155897855759
+          },
+          "70": {
+            "auroc": 0.97106529209622,
+            "bacc": 0.7693213058419244,
+            "n": 4565,
+            "n_pos": 200,
+            "threshold_from_other_tasks": 0.015398155897855759
+          },
+          "91": {
+            "auroc": 0.7198433228587825,
+            "bacc": 0.6991205559626912,
+            "n": 8159,
+            "n_pos": 1428,
+            "threshold_from_other_tasks": 0.01687798649072647
+          }
+        },
+        "per_fold_pooled_threshold": {
+          "50": {
+            "auroc": 0.6294781605337343,
+            "bacc": 0.6098442032934664,
+            "n": 5786,
+            "n_pos": 1393
+          },
+          "54": {
+            "auroc": 0.8701474978187168,
+            "bacc": 0.8193584499070095,
+            "n": 4504,
+            "n_pos": 1097
+          },
+          "62": {
+            "auroc": 0.5817645946286722,
+            "bacc": 0.5535856134157104,
+            "n": 1209,
+            "n_pos": 385
+          },
+          "67": {
+            "auroc": 0.6826326843360067,
+            "bacc": 0.6645361995410493,
+            "n": 2014,
+            "n_pos": 211
+          },
+          "70": {
+            "auroc": 0.97106529209622,
+            "bacc": 0.7693213058419244,
+            "n": 4565,
+            "n_pos": 200
+          },
+          "91": {
+            "auroc": 0.7198433228587825,
+            "bacc": 0.7023453713679797,
+            "n": 8159,
+            "n_pos": 1428
+          }
+        },
+        "pooled_threshold": 0.015398155897855759
+      }
+    },
+    "nextto": {
+      "elapsed_time_norm": {
+        "fit_rows": "pool & usable & role==target of the other tasks, same predicate",
+        "mean_fold_auroc": 0.5532669677360726,
+        "mean_fold_bacc": 0.5613519700885825,
+        "per_fold": {
+          "67": {
+            "auroc": 0.5787584703169038,
+            "bacc": 0.5627952413030386,
+            "n": 5029,
+            "n_pos": 1737
+          },
+          "70": {
+            "auroc": 0.5277754651552417,
+            "bacc": 0.5599086988741264,
+            "n": 12256,
+            "n_pos": 11541
+          }
+        },
+        "pooled_bacc": 0.6455968116197317,
+        "pooled_threshold": 0.6972111553784861,
+        "score": "evaluate.fit_binned on t_seconds / episode max (20 quantile bins)"
+      },
+      "majority": {
+        "mean_fold_auroc": 0.5,
+        "mean_fold_bacc": 0.5,
+        "per_fold": {
+          "67": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 5029,
+            "n_pos": 1737,
+            "train_prior": 0.941661227154047
+          },
+          "70": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 12256,
+            "n_pos": 11541,
+            "train_prior": 0.34539669914495924
+          }
+        }
+      },
+      "phase_lookup": {
+        "fit_rows": "pool & usable rows of the other tasks, same predicate; unseen phase -> prior",
+        "mean_fold_auroc": 0.49991652578517287,
+        "mean_fold_bacc": 0.5,
+        "per_fold": {
+          "67": {
+            "auroc": 0.49547261692657346,
+            "bacc": 0.5,
+            "n": 5029,
+            "n_pos": 1737
+          },
+          "70": {
+            "auroc": 0.5043604346437723,
+            "bacc": 0.5,
+            "n": 12256,
+            "n_pos": 11541
+          }
+        },
+        "pooled_threshold": 0.23154701718907988
+      },
+      "zeroshot_pair": {
+        "undefined": "no counterpart template for this predicate"
+      },
+      "zeroshot_sigmoid": {
+        "mean_fold_auroc": 0.6952681653358783,
+        "mean_fold_bacc": 0.5517943254408557,
+        "mean_fold_bacc_pooled_threshold": 0.5039143790763708,
+        "per_fold_loto_threshold": {
+          "67": {
+            "auroc": 0.6642708969459642,
+            "bacc": 0.5288913267172699,
+            "n": 5029,
+            "n_pos": 1737,
+            "threshold_from_other_tasks": 0.03618438541889191
+          },
+          "70": {
+            "auroc": 0.7262654337257924,
+            "bacc": 0.5746973241644414,
+            "n": 12256,
+            "n_pos": 11541,
+            "threshold_from_other_tasks": 0.6735488772392273
+          }
+        },
+        "per_fold_pooled_threshold": {
+          "67": {
+            "auroc": 0.6642708969459642,
+            "bacc": 0.5062691012772542,
+            "n": 5029,
+            "n_pos": 1737
+          },
+          "70": {
+            "auroc": 0.7262654337257924,
+            "bacc": 0.5015596568754874,
+            "n": 12256,
+            "n_pos": 11541
+          }
+        },
+        "pooled_threshold": 0.986099898815155
+      }
+    },
+    "ontop": {
+      "elapsed_time_norm": {
+        "fit_rows": "pool & usable & role==target of the other tasks, same predicate",
+        "mean_fold_auroc": 0.468916943910175,
+        "mean_fold_bacc": 0.5000743323298887,
+        "per_fold": {
+          "67": {
+            "auroc": 0.5262046533698311,
+            "bacc": 0.5770790023506196,
+            "n": 5446,
+            "n_pos": 1101
+          },
+          "70": {
+            "auroc": 0.4116292344505189,
+            "bacc": 0.4230696623091579,
+            "n": 12256,
+            "n_pos": 6101
+          }
+        },
+        "pooled_bacc": 0.5282974967270997,
+        "pooled_threshold": 0.5840130505709625,
+        "score": "evaluate.fit_binned on t_seconds / episode max (20 quantile bins)"
+      },
+      "majority": {
+        "mean_fold_auroc": 0.5,
+        "mean_fold_bacc": 0.5,
+        "per_fold": {
+          "67": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 5446,
+            "n_pos": 1101,
+            "train_prior": 0.49779699738903394
+          },
+          "70": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 12256,
+            "n_pos": 6101,
+            "train_prior": 0.20216672787366874
+          }
+        }
+      },
+      "phase_lookup": {
+        "fit_rows": "pool & usable rows of the other tasks, same predicate; unseen phase -> prior",
+        "mean_fold_auroc": 0.5000244382351622,
+        "mean_fold_bacc": 0.5235249684734269,
+        "per_fold": {
+          "67": {
+            "auroc": 0.5060576795443832,
+            "bacc": 0.5,
+            "n": 5446,
+            "n_pos": 1101
+          },
+          "70": {
+            "auroc": 0.49399119692594107,
+            "bacc": 0.5470499369468537,
+            "n": 12256,
+            "n_pos": 6101
+          }
+        },
+        "pooled_threshold": 0.19620958751393533
+      },
+      "zeroshot_pair": {
+        "undefined": "no counterpart template for this predicate"
+      },
+      "zeroshot_sigmoid": {
+        "mean_fold_auroc": 0.5758197475604793,
+        "mean_fold_bacc": 0.49258939157992504,
+        "mean_fold_bacc_pooled_threshold": 0.5379748723285049,
+        "per_fold_loto_threshold": {
+          "67": {
+            "auroc": 0.5920463560169696,
+            "bacc": 0.4723680428609205,
+            "n": 5446,
+            "n_pos": 1101,
+            "threshold_from_other_tasks": 0.044907502830028534
+          },
+          "70": {
+            "auroc": 0.5595931391039889,
+            "bacc": 0.5128107402989296,
+            "n": 12256,
+            "n_pos": 6101,
+            "threshold_from_other_tasks": 0.6884600520133972
+          }
+        },
+        "per_fold_pooled_threshold": {
+          "67": {
+            "auroc": 0.5920463560169696,
+            "bacc": 0.5697636524594756,
+            "n": 5446,
+            "n_pos": 1101
+          },
+          "70": {
+            "auroc": 0.5595931391039889,
+            "bacc": 0.5061860921975343,
+            "n": 12256,
+            "n_pos": 6101
+          }
+        },
+        "pooled_threshold": 0.9106137156486511
+      }
+    },
+    "open": {
+      "elapsed_time_norm": {
+        "fit_rows": "pool & usable & role==target of the other tasks, same predicate",
+        "mean_fold_auroc": 0.61495621357814,
+        "mean_fold_bacc": 0.6056046124555136,
+        "per_fold": {
+          "2": {
+            "auroc": 0.6016637718889484,
+            "bacc": 0.5770273392820694,
+            "n": 12767,
+            "n_pos": 5042
+          },
+          "8": {
+            "auroc": 0.7168088466417373,
+            "bacc": 0.6367745411156518,
+            "n": 8354,
+            "n_pos": 4346
+          },
+          "25": {
+            "auroc": 0.4763382332482786,
+            "bacc": 0.5848770960572137,
+            "n": 14207,
+            "n_pos": 2824
+          },
+          "67": {
+            "auroc": 0.7188891679259796,
+            "bacc": 0.684948972671963,
+            "n": 9394,
+            "n_pos": 2479
+          },
+          "70": {
+            "auroc": 0.5610810481857559,
+            "bacc": 0.5443951131506699,
+            "n": 11033,
+            "n_pos": 4638
+          }
+        },
+        "pooled_bacc": 0.595913964403446,
+        "pooled_threshold": 0.7155003270111184,
+        "score": "evaluate.fit_binned on t_seconds / episode max (20 quantile bins)"
+      },
+      "majority": {
+        "mean_fold_auroc": 0.5,
+        "mean_fold_bacc": 0.5,
+        "per_fold": {
+          "2": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 12767,
+            "n_pos": 5042,
+            "train_prior": 0.33234856238950405
+          },
+          "8": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 8354,
+            "n_pos": 4346,
+            "train_prior": 0.31609037784012994
+          },
+          "25": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 14207,
+            "n_pos": 2824,
+            "train_prior": 0.3972513719071917
+          },
+          "67": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 9394,
+            "n_pos": 2479,
+            "train_prior": 0.36345203942969306
+          },
+          "70": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 11033,
+            "n_pos": 4638,
+            "train_prior": 0.32849604221635886
+          }
+        }
+      },
+      "phase_lookup": {
+        "fit_rows": "pool & usable rows of the other tasks, same predicate; unseen phase -> prior",
+        "mean_fold_auroc": 0.6654680852928264,
+        "mean_fold_bacc": 0.6411799883159081,
+        "per_fold": {
+          "2": {
+            "auroc": 0.696828042501242,
+            "bacc": 0.6491099874324284,
+            "n": 12767,
+            "n_pos": 5042
+          },
+          "8": {
+            "auroc": 0.6678702822151371,
+            "bacc": 0.6165832164479141,
+            "n": 8354,
+            "n_pos": 4346
+          },
+          "25": {
+            "auroc": 0.8206741222871241,
+            "bacc": 0.7416336896206485,
+            "n": 14207,
+            "n_pos": 2824
+          },
+          "67": {
+            "auroc": 0.6082722052515169,
+            "bacc": 0.5985926030281261,
+            "n": 9394,
+            "n_pos": 2479
+          },
+          "70": {
+            "auroc": 0.5336957742091119,
+            "bacc": 0.5999804450504231,
+            "n": 11033,
+            "n_pos": 4638
+          }
+        },
+        "pooled_threshold": 0.22474576271186442
+      },
+      "zeroshot_pair": {
+        "mean_fold_auroc": 0.6996326510844048,
+        "mean_fold_bacc": 0.5167077269958855,
+        "mean_fold_bacc_pooled_threshold": 0.598214002922884,
+        "per_fold_loto_threshold": {
+          "2": {
+            "auroc": 0.8290047356252784,
+            "bacc": 0.6386975554211933,
+            "n": 12767,
+            "n_pos": 5042,
+            "threshold_from_other_tasks": 0.4245920777320862
+          },
+          "8": {
+            "auroc": 0.9010536795713681,
+            "bacc": 0.6298652694610778,
+            "n": 8354,
+            "n_pos": 4346,
+            "threshold_from_other_tasks": 0.4435446560382843
+          },
+          "25": {
+            "auroc": 0.5174997243790066,
+            "bacc": 0.3864433885678633,
+            "n": 14207,
+            "n_pos": 2824,
+            "threshold_from_other_tasks": 0.6974418759346008
+          },
+          "67": {
+            "auroc": 0.4929120301056714,
+            "bacc": 0.4207321544356543,
+            "n": 9394,
+            "n_pos": 2479,
+            "threshold_from_other_tasks": 0.4918549060821533
+          },
+          "70": {
+            "auroc": 0.7576930857406994,
+            "bacc": 0.5078002670936389,
+            "n": 11033,
+            "n_pos": 4638,
+            "threshold_from_other_tasks": 0.73858642578125
+          }
+        },
+        "per_fold_pooled_threshold": {
+          "2": {
+            "auroc": 0.8290047356252784,
+            "bacc": 0.6978453354283565,
+            "n": 12767,
+            "n_pos": 5042
+          },
+          "8": {
+            "auroc": 0.9010536795713681,
+            "bacc": 0.6584428359112424,
+            "n": 8354,
+            "n_pos": 4346
+          },
+          "25": {
+            "auroc": 0.5174997243790066,
+            "bacc": 0.5336438663192142,
+            "n": 14207,
+            "n_pos": 2824
+          },
+          "67": {
+            "auroc": 0.4929120301056714,
+            "bacc": 0.4207321544356543,
+            "n": 9394,
+            "n_pos": 2479
+          },
+          "70": {
+            "auroc": 0.7576930857406994,
+            "bacc": 0.680405822519952,
+            "n": 11033,
+            "n_pos": 4638
+          }
+        },
+        "pooled_threshold": 0.4915311932563782
+      },
+      "zeroshot_sigmoid": {
+        "mean_fold_auroc": 0.5702633552785278,
+        "mean_fold_bacc": 0.5564645055490476,
+        "mean_fold_bacc_pooled_threshold": 0.5614094164433407,
+        "per_fold_loto_threshold": {
+          "2": {
+            "auroc": 0.614935332848089,
+            "bacc": 0.5318457770263765,
+            "n": 12767,
+            "n_pos": 5042,
+            "threshold_from_other_tasks": 0.005428575444966555
+          },
+          "8": {
+            "auroc": 0.5563996546713292,
+            "bacc": 0.5436497001395276,
+            "n": 8354,
+            "n_pos": 4346,
+            "threshold_from_other_tasks": 0.014068678952753544
+          },
+          "25": {
+            "auroc": 0.560211334729813,
+            "bacc": 0.5710103736773614,
+            "n": 14207,
+            "n_pos": 2824,
+            "threshold_from_other_tasks": 0.014085051603615284
+          },
+          "67": {
+            "auroc": 0.5316098466452984,
+            "bacc": 0.5059762452905199,
+            "n": 9394,
+            "n_pos": 2479,
+            "threshold_from_other_tasks": 0.014068678952753544
+          },
+          "70": {
+            "auroc": 0.5881606074981094,
+            "bacc": 0.6298404316114525,
+            "n": 11033,
+            "n_pos": 4638,
+            "threshold_from_other_tasks": 0.014068678952753544
+          }
+        },
+        "per_fold_pooled_threshold": {
+          "2": {
+            "auroc": 0.614935332848089,
+            "bacc": 0.5562162238491173,
+            "n": 12767,
+            "n_pos": 5042
+          },
+          "8": {
+            "auroc": 0.5563996546713292,
+            "bacc": 0.5436497001395276,
+            "n": 8354,
+            "n_pos": 4346
+          },
+          "25": {
+            "auroc": 0.560211334729813,
+            "bacc": 0.5713644813260866,
+            "n": 14207,
+            "n_pos": 2824
+          },
+          "67": {
+            "auroc": 0.5316098466452984,
+            "bacc": 0.5059762452905199,
+            "n": 9394,
+            "n_pos": 2479
+          },
+          "70": {
+            "auroc": 0.5881606074981094,
+            "bacc": 0.6298404316114525,
+            "n": 11033,
+            "n_pos": 4638
+          }
+        },
+        "pooled_threshold": 0.014068678952753544
+      }
+    },
+    "toggled_on": {
+      "elapsed_time_norm": {
+        "fit_rows": "pool & usable & role==target of the other tasks, same predicate",
+        "mean_fold_auroc": 0.8287489551471622,
+        "mean_fold_bacc": 0.7679064861394393,
+        "per_fold": {
+          "0": {
+            "auroc": 0.7078891257995735,
+            "bacc": 0.7078891257995735,
+            "n": 1320,
+            "n_pos": 469
+          },
+          "70": {
+            "auroc": 0.9634943181818182,
+            "bacc": 0.7815340909090909,
+            "n": 3695,
+            "n_pos": 175
+          },
+          "77": {
+            "auroc": 0.8148634214600946,
+            "bacc": 0.8142962417096536,
+            "n": 1624,
+            "n_pos": 267
+          }
+        },
+        "pooled_bacc": 0.6713686001017974,
+        "pooled_threshold": 0.16165413533834586,
+        "score": "evaluate.fit_binned on t_seconds / episode max (20 quantile bins)"
+      },
+      "majority": {
+        "mean_fold_auroc": 0.5,
+        "mean_fold_bacc": 0.5,
+        "per_fold": {
+          "0": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 1320,
+            "n_pos": 469,
+            "train_prior": 0.08309832675314908
+          },
+          "70": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 3695,
+            "n_pos": 175,
+            "train_prior": 0.25
+          },
+          "77": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 1624,
+            "n_pos": 267,
+            "train_prior": 0.1284147557328016
+          }
+        }
+      },
+      "phase_lookup": {
+        "fit_rows": "pool & usable rows of the other tasks, same predicate; unseen phase -> prior",
+        "mean_fold_auroc": 0.7616161725171189,
+        "mean_fold_bacc": 0.7846799410756923,
+        "per_fold": {
+          "0": {
+            "auroc": 0.5694654977588138,
+            "bacc": 0.5537784470295827,
+            "n": 1320,
+            "n_pos": 469
+          },
+          "70": {
+            "auroc": 0.9746517857142857,
+            "bacc": 0.9734375,
+            "n": 3695,
+            "n_pos": 175
+          },
+          "77": {
+            "auroc": 0.740731234078257,
+            "bacc": 0.8268238761974944,
+            "n": 1624,
+            "n_pos": 267
+          }
+        },
+        "pooled_threshold": 0.4717514124293785
+      },
+      "zeroshot_pair": {
+        "undefined": "no counterpart template for this predicate"
+      },
+      "zeroshot_sigmoid": {
+        "mean_fold_auroc": 0.6728222918826571,
+        "mean_fold_bacc": 0.5303030303030303,
+        "mean_fold_bacc_pooled_threshold": 0.5750473484848485,
+        "per_fold_loto_threshold": {
+          "0": {
+            "auroc": 0.502150987550079,
+            "bacc": 0.5,
+            "n": 1320,
+            "n_pos": 469,
+            "threshold_from_other_tasks": 0.7690061926841736
+          },
+          "70": {
+            "auroc": 0.8328311688311688,
+            "bacc": 0.5909090909090909,
+            "n": 3695,
+            "n_pos": 175,
+            "threshold_from_other_tasks": 0.003125858725979924
+          },
+          "77": {
+            "auroc": 0.6834847192667235,
+            "bacc": 0.5,
+            "n": 1624,
+            "n_pos": 267,
+            "threshold_from_other_tasks": 0.7795618772506714
+          }
+        },
+        "per_fold_pooled_threshold": {
+          "0": {
+            "auroc": 0.502150987550079,
+            "bacc": 0.5,
+            "n": 1320,
+            "n_pos": 469
+          },
+          "70": {
+            "auroc": 0.8328311688311688,
+            "bacc": 0.7251420454545454,
+            "n": 3695,
+            "n_pos": 175
+          },
+          "77": {
+            "auroc": 0.6834847192667235,
+            "bacc": 0.5,
+            "n": 1624,
+            "n_pos": 267
+          }
+        },
+        "pooled_threshold": 0.7795618772506714
+      }
+    },
+    "touching": {
+      "elapsed_time_norm": {
+        "fit_rows": "pool & usable & role==target of the other tasks, same predicate",
+        "mean_fold_auroc": 0.46018403215740866,
+        "mean_fold_bacc": 0.49105136753159867,
+        "per_fold": {
+          "67": {
+            "auroc": 0.5113967819572222,
+            "bacc": 0.5589583090718528,
+            "n": 5395,
+            "n_pos": 1240
+          },
+          "70": {
+            "auroc": 0.40897128235759517,
+            "bacc": 0.4231444259913445,
+            "n": 12256,
+            "n_pos": 6101
+          }
+        },
+        "pooled_bacc": 0.5185329899131553,
+        "pooled_threshold": 0.5840130505709625,
+        "score": "evaluate.fit_binned on t_seconds / episode max (20 quantile bins)"
+      },
+      "majority": {
+        "mean_fold_auroc": 0.5,
+        "mean_fold_bacc": 0.5,
+        "per_fold": {
+          "67": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 5395,
+            "n_pos": 1240,
+            "train_prior": 0.49779699738903394
+          },
+          "70": {
+            "auroc": 0.5,
+            "bacc": 0.5,
+            "n": 12256,
+            "n_pos": 6101,
+            "train_prior": 0.22984244670991658
+          }
+        }
+      },
+      "phase_lookup": {
+        "fit_rows": "pool & usable rows of the other tasks, same predicate; unseen phase -> prior",
+        "mean_fold_auroc": 0.5118987504632709,
+        "mean_fold_bacc": 0.5235249684734269,
+        "per_fold": {
+          "67": {
+            "auroc": 0.5156292457590932,
+            "bacc": 0.5,
+            "n": 5395,
+            "n_pos": 1240
+          },
+          "70": {
+            "auroc": 0.5081682551674487,
+            "bacc": 0.5470499369468537,
+            "n": 12256,
+            "n_pos": 6101
+          }
+        },
+        "pooled_threshold": 0.22984244670991658
+      },
+      "zeroshot_pair": {
+        "undefined": "no counterpart template for this predicate"
+      },
+      "zeroshot_sigmoid": {
+        "mean_fold_auroc": 0.5471812410767896,
+        "mean_fold_bacc": 0.5326000468801773,
+        "mean_fold_bacc_pooled_threshold": 0.5488918907985276,
+        "per_fold_loto_threshold": {
+          "67": {
+            "auroc": 0.5338443771592718,
+            "bacc": 0.5301754590272116,
+            "n": 5395,
+            "n_pos": 1240,
+            "threshold_from_other_tasks": 0.21842440962791443
+          },
+          "70": {
+            "auroc": 0.5605181049943072,
+            "bacc": 0.5350246347331429,
+            "n": 12256,
+            "n_pos": 6101,
+            "threshold_from_other_tasks": 0.585651159286499
+          }
+        },
+        "per_fold_pooled_threshold": {
+          "67": {
+            "auroc": 0.5338443771592718,
+            "bacc": 0.5600525018438726,
+            "n": 5395,
+            "n_pos": 1240
+          },
+          "70": {
+            "auroc": 0.5605181049943072,
+            "bacc": 0.5377312797531827,
+            "n": 12256,
+            "n_pos": 6101
+          }
+        },
+        "pooled_threshold": 0.5400839447975159
+      }
+    }
+  },
+  "design": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/v3_joint/DESIGN.md",
+  "folds_by_predicate": {
+    "inside": [
+      50,
+      54,
+      62,
+      67,
+      70,
+      91
+    ],
+    "nextto": [
+      67,
+      70
+    ],
+    "ontop": [
+      67,
+      70
+    ],
+    "open": [
+      2,
+      8,
+      25,
+      67,
+      70
+    ],
+    "toggled_on": [
+      0,
+      70,
+      77
+    ],
+    "touching": [
+      67,
+      70
+    ]
+  },
+  "folds_task_ids": [
+    0,
+    2,
+    8,
+    25,
+    50,
+    54,
+    62,
+    67,
+    70,
+    77,
+    91
+  ],
+  "meta": {
+    "encoder": {
+      "model_id": "google/siglip-base-patch16-384",
+      "revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+      "sha256": {
+        ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+        "README.md": "a1ea3e03026b4071058bee78858cc252da335bd6461ce6faab2514d2fad01af8",
+        "config.json": "bd23a8a92607ff1ebdd84b625772246d9b0160d0a7f4b63bde2bd3ae1baa21de",
+        "model.safetensors": "f273e98edc393ec5ffea71518b0c9ab4b0e8dd2be43affb22d49ff659fb28605",
+        "preprocessor_config.json": "f59da2f87c3cd079bd4f8f3037e81b277c60c498e279a8020331f67a5a3157e8",
+        "special_tokens_map.json": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+        "spiece.model": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+        "tokenizer.json": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+        "tokenizer_config.json": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb"
+      }
+    },
+    "heldout_task_by_predicate": {
+      "inside": [
+        85
+      ],
+      "nextto": [
+        85
+      ],
+      "ontop": [
+        85
+      ],
+      "open": [
+        11
+      ],
+      "toggled_on": [
+        89
+      ],
+      "touching": [
+        85
+      ],
+      "under": [
+        85
+      ]
+    },
+    "heldout_tasks": [
+      11,
+      85,
+      89
+    ],
+    "ontop_loto_patch": {
+      "dropped_predicates": [
+        "under"
+      ],
+      "extra_unusable_flags_relational_only": [
+        "conflicting_referent"
+      ],
+      "relational_rows_made_unusable": 5994,
+      "rows_dropped": 29258
+    },
+    "predicates": [
+      "inside",
+      "nextto",
+      "ontop",
+      "open",
+      "toggled_on",
+      "touching"
+    ],
+    "skipped_inputs": {
+      "B": "image only is invalid with several predicates (PROTOCOL_V3)",
+      "C": "counterpart query undefined for some predicates (model/common.counterpart_query has only 'open'; cached features have NaN counterparts): {'open': True, 'inside': False, 'toggled_on': False, 'nextto': False}"
+    },
+    "sources": [
+      {
+        "boundary_uncertain_relabeled_from_margin": 0,
+        "counterpart_template_available": true,
+        "counterpart_texts": [
+          "the cabinet is closed",
+          "the fridge is closed",
+          "the microwave is closed"
+        ],
+        "extra": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples_extra.parquet",
+        "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/9fef69e4b599e892/features.pt",
+        "features_sha256": "6c4c8fdd3f16ef1494d98444e16d849c7d6658f4a7ac74e149ce6a63b8d3fdae",
+        "logit_bias": -12.933440208435059,
+        "logit_scale_exp": 117.78122389950803,
+        "predicates": [
+          "open"
+        ],
+        "rows": 94753,
+        "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet",
+        "samples_sha256": "9fef69e4b599e89256345f590bc2cd389524e19da204ce9c15c48adb2637164f"
+      },
+      {
+        "boundary_uncertain_relabeled_from_margin": 128,
+        "counterpart_template_available": false,
+        "counterpart_texts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "extra": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/inside_v2/samples_extra.parquet",
+        "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/c35f132610185082/features.pt",
+        "features_sha256": "ff26edbcd09025fd427b4144d5eaf2dc34ced486ec481aac4d1a5955c7ed9de4",
+        "logit_bias": -12.933440208435059,
+        "logit_scale_exp": 117.78122389950803,
+        "predicates": [
+          "inside"
+        ],
+        "rows": 56765,
+        "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/inside_v2/samples.parquet",
+        "samples_sha256": "c35f132610185082cacd3d6ce17ec7e9eb60b890889b992d0c5b0a6be6bed444"
+      },
+      {
+        "boundary_uncertain_relabeled_from_margin": 0,
+        "counterpart_template_available": false,
+        "counterpart_texts": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "extra": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/toggled_v1/samples_extra.parquet",
+        "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/6ef453ca33781003/features.pt",
+        "features_sha256": "8125c7cba41b49cbd6fda304b4521a7754b9fcd053f3b5b0a415bbdbe806119d",
+        "logit_bias": -12.933440208435059,
+        "logit_scale_exp": 117.78122389950803,
+        "predicates": [
+          "toggled_on"
+        ],
+        "rows": 9905,
+        "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/toggled_v1/samples.parquet",
+        "samples_sha256": "6ef453ca3378100345f6c7af9f3ff8b0ae3fc3abaa8790d9fefe85885c58fb60"
+      },
+      {
+        "boundary_uncertain_relabeled_from_margin": 0,
+        "counterpart_template_available": false,
+        "counterpart_texts": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "extra": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/ontop_v2/samples_extra.parquet",
+        "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/c52c3500f3df8d92/features.pt",
+        "features_sha256": "cd1586d1f26cbb92fa1adf8fd3943e2d4387556128d75702e2444f8100824635",
+        "logit_bias": -12.933440208435059,
+        "logit_scale_exp": 117.78122389950803,
+        "predicates": [
+          "nextto",
+          "ontop",
+          "touching",
+          "under"
+        ],
+        "rows": 117032,
+        "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/ontop_v2/samples.parquet",
+        "samples_sha256": "c52c3500f3df8d92b7ac8eea00bc84250a4e3bcd2e71459ddd92e258d1d5fcc7"
+      }
+    ],
+    "valid_inputs": [
+      "A"
+    ]
+  },
+  "n_tied_after_auroc": 1,
+  "n_tied_primary": 1,
+  "pool_pos": 52775,
+  "pool_rows": 141269,
+  "pool_rows_by_predicate": {
+    "inside": 26237,
+    "nextto": 17285,
+    "ontop": 17702,
+    "open": 55755,
+    "toggled_on": 6639,
+    "touching": 17651
+  },
+  "protocol": [
+    "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/PROTOCOL_V3.md",
+    "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/v2_loto/PROTOCOL.md"
+  ],
+  "ranking": [
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "A_mlp256_do0.5_wd0.01_ep20",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_mlp256_do0.5_wd0.01_ep20",
+      "macro_auroc": 0.6063162754817927,
+      "macro_bacc": 0.578536580476189,
+      "macro_bacc_shared_threshold": 0.5538316332094573,
+      "per_predicate": {
+        "inside": {
+          "folds": {
+            "50": {
+              "auroc": 0.8649076902185148,
+              "bacc": 0.7219006155619566,
+              "n": 5786,
+              "n_pos": 1393
+            },
+            "54": {
+              "auroc": 0.8712396778684242,
+              "bacc": 0.7805499375381106,
+              "n": 4504,
+              "n_pos": 1097
+            },
+            "62": {
+              "auroc": 0.5746816290505611,
+              "bacc": 0.6142210944395411,
+              "n": 1209,
+              "n_pos": 385
+            },
+            "67": {
+              "auroc": 0.9843020978726872,
+              "bacc": 0.9284525790349418,
+              "n": 2014,
+              "n_pos": 211
+            },
+            "70": {
+              "auroc": 0.4170171821305842,
+              "bacc": 0.4054982817869416,
+              "n": 4565,
+              "n_pos": 200
+            },
+            "91": {
+              "auroc": 0.8273299737366347,
+              "bacc": 0.7657055319527901,
+              "n": 8159,
+              "n_pos": 1428
+            }
+          },
+          "mean_fold_auroc": 0.7565797084795678,
+          "mean_fold_bacc": 0.7027213400523803,
+          "n_folds": 6,
+          "pooled_oof_bacc": 0.7410296847541671,
+          "threshold_logit": -0.9407963156700134
+        },
+        "nextto": {
+          "folds": {
+            "67": {
+              "auroc": 0.5218934126869206,
+              "bacc": 0.5103225593210735,
+              "n": 5029,
+              "n_pos": 1737
+            },
+            "70": {
+              "auroc": 0.38311547217187975,
+              "bacc": 0.46895034607537855,
+              "n": 12256,
+              "n_pos": 11541
+            }
+          },
+          "mean_fold_auroc": 0.45250444242940013,
+          "mean_fold_bacc": 0.48963645269822603,
+          "n_folds": 2,
+          "pooled_oof_bacc": 0.6985495859727027,
+          "threshold_logit": -2.3206896781921387
+        },
+        "ontop": {
+          "folds": {
+            "67": {
+              "auroc": 0.3700713547366188,
+              "bacc": 0.4954380838007921,
+              "n": 5446,
+              "n_pos": 1101
+            },
+            "70": {
+              "auroc": 0.48580822869191786,
+              "bacc": 0.4969569916425787,
+              "n": 12256,
+              "n_pos": 6101
+            }
+          },
+          "mean_fold_auroc": 0.4279397917142683,
+          "mean_fold_bacc": 0.4961975377216854,
+          "n_folds": 2,
+          "pooled_oof_bacc": 0.5058767802594517,
+          "threshold_logit": -0.4504678249359131
+        },
+        "open": {
+          "folds": {
+            "2": {
+              "auroc": 0.9118638003874252,
+              "bacc": 0.831424988029356,
+              "n": 12767,
+              "n_pos": 5042
+            },
+            "8": {
+              "auroc": 0.6461322924790088,
+              "bacc": 0.6201658464019959,
+              "n": 8354,
+              "n_pos": 4346
+            },
+            "25": {
+              "auroc": 0.9806839457179697,
+              "bacc": 0.8117300344009841,
+              "n": 14207,
+              "n_pos": 2824
+            },
+            "67": {
+              "auroc": 0.7621838337187837,
+              "bacc": 0.5082581756166112,
+              "n": 9394,
+              "n_pos": 2479
+            },
+            "70": {
+              "auroc": 0.7791272659719265,
+              "bacc": 0.7420350330293213,
+              "n": 11033,
+              "n_pos": 4638
+            }
+          },
+          "mean_fold_auroc": 0.8159982276550227,
+          "mean_fold_bacc": 0.7027228154956537,
+          "n_folds": 5,
+          "pooled_oof_bacc": 0.6936935001110687,
+          "threshold_logit": -7.485624313354492
+        },
+        "toggled_on": {
+          "folds": {
+            "0": {
+              "auroc": 0.8631861675339936,
+              "bacc": 0.7509339319851974,
+              "n": 1320,
+              "n_pos": 469
+            },
+            "70": {
+              "auroc": 0.48885876623376623,
+              "bacc": 0.4864935064935065,
+              "n": 3695,
+              "n_pos": 175
+            },
+            "77": {
+              "auroc": 0.899076504406338,
+              "bacc": 0.5136330140014739,
+              "n": 1624,
+              "n_pos": 267
+            }
+          },
+          "mean_fold_auroc": 0.7503738127246993,
+          "mean_fold_bacc": 0.5836868174933926,
+          "n_folds": 3,
+          "pooled_oof_bacc": 0.6301510978481502,
+          "threshold_logit": -11.37239933013916
+        },
+        "touching": {
+          "folds": {
+            "67": {
+              "auroc": 0.38835099569116105,
+              "bacc": 0.4948992663328287,
+              "n": 5395,
+              "n_pos": 1240
+            },
+            "70": {
+              "auroc": 0.48065234408443513,
+              "bacc": 0.4976097724587638,
+              "n": 12256,
+              "n_pos": 6101
+            }
+          },
+          "mean_fold_auroc": 0.4345016698877981,
+          "mean_fold_bacc": 0.49625451939579623,
+          "n_folds": 2,
+          "pooled_oof_bacc": 0.5092614246467397,
+          "threshold_logit": -1.088043451309204
+        }
+      },
+      "per_predicate_shared_threshold": {
+        "inside": 0.6388433111001728,
+        "nextto": 0.5020545854563166,
+        "ontop": 0.45674396342071544,
+        "open": 0.6890218456438945,
+        "toggled_on": 0.5669081597014255,
+        "touching": 0.46941793393421893
+      },
+      "rank_primary": 1,
+      "shared_threshold_logit": -4.096799850463867
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "A_mlp256_do0.5_wd0.01_ep5",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_mlp256_do0.5_wd0.01_ep5",
+      "macro_auroc": 0.6039921551604917,
+      "macro_bacc": 0.5658075162660426,
+      "macro_bacc_shared_threshold": 0.5583399461256641,
+      "per_predicate": {
+        "inside": {
+          "folds": {
+            "50": {
+              "auroc": 0.835256164403037,
+              "bacc": 0.713452387625095,
+              "n": 5786,
+              "n_pos": 1393
+            },
+            "54": {
+              "auroc": 0.8481414878852831,
+              "bacc": 0.7558921401297505,
+              "n": 4504,
+              "n_pos": 1097
+            },
+            "62": {
+              "auroc": 0.6380563611146135,
+              "bacc": 0.5849215105283067,
+              "n": 1209,
+              "n_pos": 385
+            },
+            "67": {
+              "auroc": 0.9670717314218272,
+              "bacc": 0.9152676029681968,
+              "n": 2014,
+              "n_pos": 211
+            },
+            "70": {
+              "auroc": 0.40409736540664376,
+              "bacc": 0.37777777777777777,
+              "n": 4565,
+              "n_pos": 200
+            },
+            "91": {
+              "auroc": 0.8348202971576388,
+              "bacc": 0.7829850555583993,
+              "n": 8159,
+              "n_pos": 1428
+            }
+          },
+          "mean_fold_auroc": 0.7545739012315072,
+          "mean_fold_bacc": 0.6883827457645877,
+          "n_folds": 6,
+          "pooled_oof_bacc": 0.7343948450642661,
+          "threshold_logit": -0.44470804929733276
+        },
+        "nextto": {
+          "folds": {
+            "67": {
+              "auroc": 0.5448955651110033,
+              "bacc": 0.5265712800732538,
+              "n": 5029,
+              "n_pos": 1737
+            },
+            "70": {
+              "auroc": 0.43443181893922733,
+              "bacc": 0.4158622678768247,
+              "n": 12256,
+              "n_pos": 11541
+            }
+          },
+          "mean_fold_auroc": 0.48966369202511534,
+          "mean_fold_bacc": 0.47121677397503925,
+          "n_folds": 2,
+          "pooled_oof_bacc": 0.688285530822642,
+          "threshold_logit": -1.2115981578826904
+        },
+        "ontop": {
+          "folds": {
+            "67": {
+              "auroc": 0.3444806426629625,
+              "bacc": 0.48455112989655813,
+              "n": 5446,
+              "n_pos": 1101
+            },
+            "70": {
+              "auroc": 0.505147522792271,
+              "bacc": 0.5198560489544335,
+              "n": 12256,
+              "n_pos": 6101
+            }
+          },
+          "mean_fold_auroc": 0.4248140827276168,
+          "mean_fold_bacc": 0.5022035894254958,
+          "n_folds": 2,
+          "pooled_oof_bacc": 0.5472088441041509,
+          "threshold_logit": -0.8776146769523621
+        },
+        "open": {
+          "folds": {
+            "2": {
+              "auroc": 0.9214230496194427,
+              "bacc": 0.839626592930067,
+              "n": 12767,
+              "n_pos": 5042
+            },
+            "8": {
+              "auroc": 0.7226377318992939,
+              "bacc": 0.6688381175982137,
+              "n": 8354,
+              "n_pos": 4346
+            },
+            "25": {
+              "auroc": 0.9884514181602255,
+              "bacc": 0.796975243137535,
+              "n": 14207,
+              "n_pos": 2824
+            },
+            "67": {
+              "auroc": 0.7373472089630991,
+              "bacc": 0.5221981200289226,
+              "n": 9394,
+              "n_pos": 2479
+            },
+            "70": {
+              "auroc": 0.7639216069043807,
+              "bacc": 0.6165633288727819,
+              "n": 11033,
+              "n_pos": 4638
+            }
+          },
+          "mean_fold_auroc": 0.8267562031092883,
+          "mean_fold_bacc": 0.6888402805135041,
+          "n_folds": 5,
+          "pooled_oof_bacc": 0.6808883904101362,
+          "threshold_logit": -5.088766574859619
+        },
+        "toggled_on": {
+          "folds": {
+            "0": {
+              "auroc": 0.8066466392228884,
+              "bacc": 0.7153781203099827,
+              "n": 1320,
+              "n_pos": 469
+            },
+            "70": {
+              "auroc": 0.46413798701298703,
+              "bacc": 0.36773133116883117,
+              "n": 3695,
+              "n_pos": 175
+            },
+            "77": {
+              "auroc": 0.8544280040516782,
+              "bacc": 0.5375829034635224,
+              "n": 1624,
+              "n_pos": 267
+            }
+          },
+          "mean_fold_auroc": 0.7084042100958512,
+          "mean_fold_bacc": 0.5402307849807787,
+          "n_folds": 3,
+          "pooled_oof_bacc": 0.6292666946200689,
+          "threshold_logit": -5.123291015625
+        },
+        "touching": {
+          "folds": {
+            "67": {
+              "auroc": 0.3354370948332751,
+              "bacc": 0.4881540895151586,
+              "n": 5395,
+              "n_pos": 1240
+            },
+            "70": {
+              "auroc": 0.5040445887138663,
+              "bacc": 0.5197877563585414,
+              "n": 12256,
+              "n_pos": 6101
+            }
+          },
+          "mean_fold_auroc": 0.4197408417735707,
+          "mean_fold_bacc": 0.50397092293685,
+          "n_folds": 2,
+          "pooled_oof_bacc": 0.5482679557343123,
+          "threshold_logit": -0.9703572392463684
+        }
+      },
+      "per_predicate_shared_threshold": {
+        "inside": 0.6505954890744947,
+        "nextto": 0.4810128238775737,
+        "ontop": 0.48796847754374306,
+        "open": 0.6701901507096439,
+        "toggled_on": 0.5746798378880804,
+        "touching": 0.4855928976604491
+      },
+      "rank_primary": 2,
+      "shared_threshold_logit": -1.7343132495880127
+    }
+  ],
+  "selected": {
+    "config": {
+      "dropout": 0.5,
+      "epochs": 20,
+      "head": "mlp256",
+      "hidden": 256,
+      "id": "A_mlp256_do0.5_wd0.01_ep20",
+      "input": "A",
+      "weight_decay": 0.01
+    },
+    "config_id": "A_mlp256_do0.5_wd0.01_ep20",
+    "macro_auroc": 0.6063162754817927,
+    "macro_bacc": 0.578536580476189,
+    "per_predicate": {
+      "inside": {
+        "folds": {
+          "50": {
+            "auroc": 0.8649076902185148,
+            "bacc": 0.7219006155619566,
+            "n": 5786,
+            "n_pos": 1393
+          },
+          "54": {
+            "auroc": 0.8712396778684242,
+            "bacc": 0.7805499375381106,
+            "n": 4504,
+            "n_pos": 1097
+          },
+          "62": {
+            "auroc": 0.5746816290505611,
+            "bacc": 0.6142210944395411,
+            "n": 1209,
+            "n_pos": 385
+          },
+          "67": {
+            "auroc": 0.9843020978726872,
+            "bacc": 0.9284525790349418,
+            "n": 2014,
+            "n_pos": 211
+          },
+          "70": {
+            "auroc": 0.4170171821305842,
+            "bacc": 0.4054982817869416,
+            "n": 4565,
+            "n_pos": 200
+          },
+          "91": {
+            "auroc": 0.8273299737366347,
+            "bacc": 0.7657055319527901,
+            "n": 8159,
+            "n_pos": 1428
+          }
+        },
+        "mean_fold_auroc": 0.7565797084795678,
+        "mean_fold_bacc": 0.7027213400523803,
+        "n_folds": 6,
+        "pooled_oof_bacc": 0.7410296847541671,
+        "threshold_logit": -0.9407963156700134
+      },
+      "nextto": {
+        "folds": {
+          "67": {
+            "auroc": 0.5218934126869206,
+            "bacc": 0.5103225593210735,
+            "n": 5029,
+            "n_pos": 1737
+          },
+          "70": {
+            "auroc": 0.38311547217187975,
+            "bacc": 0.46895034607537855,
+            "n": 12256,
+            "n_pos": 11541
+          }
+        },
+        "mean_fold_auroc": 0.45250444242940013,
+        "mean_fold_bacc": 0.48963645269822603,
+        "n_folds": 2,
+        "pooled_oof_bacc": 0.6985495859727027,
+        "threshold_logit": -2.3206896781921387
+      },
+      "ontop": {
+        "folds": {
+          "67": {
+            "auroc": 0.3700713547366188,
+            "bacc": 0.4954380838007921,
+            "n": 5446,
+            "n_pos": 1101
+          },
+          "70": {
+            "auroc": 0.48580822869191786,
+            "bacc": 0.4969569916425787,
+            "n": 12256,
+            "n_pos": 6101
+          }
+        },
+        "mean_fold_auroc": 0.4279397917142683,
+        "mean_fold_bacc": 0.4961975377216854,
+        "n_folds": 2,
+        "pooled_oof_bacc": 0.5058767802594517,
+        "threshold_logit": -0.4504678249359131
+      },
+      "open": {
+        "folds": {
+          "2": {
+            "auroc": 0.9118638003874252,
+            "bacc": 0.831424988029356,
+            "n": 12767,
+            "n_pos": 5042
+          },
+          "8": {
+            "auroc": 0.6461322924790088,
+            "bacc": 0.6201658464019959,
+            "n": 8354,
+            "n_pos": 4346
+          },
+          "25": {
+            "auroc": 0.9806839457179697,
+            "bacc": 0.8117300344009841,
+            "n": 14207,
+            "n_pos": 2824
+          },
+          "67": {
+            "auroc": 0.7621838337187837,
+            "bacc": 0.5082581756166112,
+            "n": 9394,
+            "n_pos": 2479
+          },
+          "70": {
+            "auroc": 0.7791272659719265,
+            "bacc": 0.7420350330293213,
+            "n": 11033,
+            "n_pos": 4638
+          }
+        },
+        "mean_fold_auroc": 0.8159982276550227,
+        "mean_fold_bacc": 0.7027228154956537,
+        "n_folds": 5,
+        "pooled_oof_bacc": 0.6936935001110687,
+        "threshold_logit": -7.485624313354492
+      },
+      "toggled_on": {
+        "folds": {
+          "0": {
+            "auroc": 0.8631861675339936,
+            "bacc": 0.7509339319851974,
+            "n": 1320,
+            "n_pos": 469
+          },
+          "70": {
+            "auroc": 0.48885876623376623,
+            "bacc": 0.4864935064935065,
+            "n": 3695,
+            "n_pos": 175
+          },
+          "77": {
+            "auroc": 0.899076504406338,
+            "bacc": 0.5136330140014739,
+            "n": 1624,
+            "n_pos": 267
+          }
+        },
+        "mean_fold_auroc": 0.7503738127246993,
+        "mean_fold_bacc": 0.5836868174933926,
+        "n_folds": 3,
+        "pooled_oof_bacc": 0.6301510978481502,
+        "threshold_logit": -11.37239933013916
+      },
+      "touching": {
+        "folds": {
+          "67": {
+            "auroc": 0.38835099569116105,
+            "bacc": 0.4948992663328287,
+            "n": 5395,
+            "n_pos": 1240
+          },
+          "70": {
+            "auroc": 0.48065234408443513,
+            "bacc": 0.4976097724587638,
+            "n": 12256,
+            "n_pos": 6101
+          }
+        },
+        "mean_fold_auroc": 0.4345016698877981,
+        "mean_fold_bacc": 0.49625451939579623,
+        "n_folds": 2,
+        "pooled_oof_bacc": 0.5092614246467397,
+        "threshold_logit": -1.088043451309204
+      }
+    },
+    "thresholds_logit": {
+      "inside": -0.9407963156700134,
+      "nextto": -2.3206896781921387,
+      "ontop": -0.4504678249359131,
+      "open": -7.485624313354492,
+      "toggled_on": -11.37239933013916,
+      "touching": -1.088043451309204
+    }
+  },
+  "selection_rule": {
+    "alternative_reading_exact_auroc": "A_mlp256_do0.5_wd0.01_ep20",
+    "primary": "macro mean over predicates of (mean over that predicate's LOTO folds of balanced accuracy at ONE threshold per predicate = argmax bal. acc on that predicate's pooled OOF logits)",
+    "sensitivity_single_shared_threshold": "A_mlp256_do0.5_wd0.01_ep5",
+    "tie_break_as_implemented": "primary >= best-0.005 tied; keep macro mean fold AUROC >= best-0.005; then simplest (linear < mlp64 < mlp256, fewer epochs)"
+  },
+  "smoke": false,
+  "tied_after_auroc_ids": [
+    "A_mlp256_do0.5_wd0.01_ep20"
+  ],
+  "tied_primary_ids": [
+    "A_mlp256_do0.5_wd0.01_ep20"
+  ],
+  "visually_verified": {
+    "inside": {
+      "elapsed_mean_fold_bacc": 0.7241924375203923,
+      "folds_ahead": 3,
+      "folds_needed": 5,
+      "gap": -0.021471097468012013,
+      "model_mean_fold_bacc": 0.7027213400523803,
+      "n_folds": 6,
+      "per_fold": {
+        "50": {
+          "elapsed": 0.6242221317638238,
+          "model": 0.7219006155619566
+        },
+        "54": {
+          "elapsed": 0.5494535220131003,
+          "model": 0.7805499375381106
+        },
+        "62": {
+          "elapsed": 0.6935064935064935,
+          "model": 0.6142210944395411
+        },
+        "67": {
+          "elapsed": 0.941690126776594,
+          "model": 0.9284525790349418
+        },
+        "70": {
+          "elapsed": 0.8095589919816724,
+          "model": 0.4054982817869416
+        },
+        "91": {
+          "elapsed": 0.7267233590806699,
+          "model": 0.7657055319527901
+        }
+      },
+      "visually_verified": false
+    },
+    "nextto": {
+      "elapsed_mean_fold_bacc": 0.5613519700885825,
+      "folds_ahead": 0,
+      "folds_needed": 2,
+      "gap": -0.07171551739035648,
+      "model_mean_fold_bacc": 0.48963645269822603,
+      "n_folds": 2,
+      "per_fold": {
+        "67": {
+          "elapsed": 0.5627952413030386,
+          "model": 0.5103225593210735
+        },
+        "70": {
+          "elapsed": 0.5599086988741264,
+          "model": 0.46895034607537855
+        }
+      },
+      "visually_verified": false
+    },
+    "ontop": {
+      "elapsed_mean_fold_bacc": 0.5000743323298887,
+      "folds_ahead": 1,
+      "folds_needed": 2,
+      "gap": -0.0038767946082033378,
+      "model_mean_fold_bacc": 0.4961975377216854,
+      "n_folds": 2,
+      "per_fold": {
+        "67": {
+          "elapsed": 0.5770790023506196,
+          "model": 0.4954380838007921
+        },
+        "70": {
+          "elapsed": 0.4230696623091579,
+          "model": 0.4969569916425787
+        }
+      },
+      "visually_verified": false
+    },
+    "open": {
+      "elapsed_mean_fold_bacc": 0.6056046124555136,
+      "folds_ahead": 3,
+      "folds_needed": 4,
+      "gap": 0.09711820304014018,
+      "model_mean_fold_bacc": 0.7027228154956537,
+      "n_folds": 5,
+      "per_fold": {
+        "2": {
+          "elapsed": 0.5770273392820694,
+          "model": 0.831424988029356
+        },
+        "8": {
+          "elapsed": 0.6367745411156518,
+          "model": 0.6201658464019959
+        },
+        "25": {
+          "elapsed": 0.5848770960572137,
+          "model": 0.8117300344009841
+        },
+        "67": {
+          "elapsed": 0.684948972671963,
+          "model": 0.5082581756166112
+        },
+        "70": {
+          "elapsed": 0.5443951131506699,
+          "model": 0.7420350330293213
+        }
+      },
+      "visually_verified": false
+    },
+    "toggled_on": {
+      "elapsed_mean_fold_bacc": 0.7679064861394393,
+      "folds_ahead": 1,
+      "folds_needed": 3,
+      "gap": -0.18421966864604677,
+      "model_mean_fold_bacc": 0.5836868174933926,
+      "n_folds": 3,
+      "per_fold": {
+        "0": {
+          "elapsed": 0.7078891257995735,
+          "model": 0.7509339319851974
+        },
+        "70": {
+          "elapsed": 0.7815340909090909,
+          "model": 0.4864935064935065
+        },
+        "77": {
+          "elapsed": 0.8142962417096536,
+          "model": 0.5136330140014739
+        }
+      },
+      "visually_verified": false
+    },
+    "touching": {
+      "elapsed_mean_fold_bacc": 0.49105136753159867,
+      "folds_ahead": 1,
+      "folds_needed": 2,
+      "gap": 0.005203151864197564,
+      "model_mean_fold_bacc": 0.49625451939579623,
+      "n_folds": 2,
+      "per_fold": {
+        "67": {
+          "elapsed": 0.5589583090718528,
+          "model": 0.4948992663328287
+        },
+        "70": {
+          "elapsed": 0.4231444259913445,
+          "model": 0.4976097724587638
+        }
+      },
+      "visually_verified": false
+    }
+  }
+}

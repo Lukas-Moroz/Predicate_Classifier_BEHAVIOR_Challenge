@@ -1,0 +1,32 @@
+{
+  "dims": {
+    "D": 768,
+    "Dv": 768,
+    "patch_grid": 24
+  },
+  "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/features/siglip-base-p16-384_6ef453ca33781003_sub40",
+  "encoder": {
+    "model_id": "google/siglip-base-patch16-384",
+    "revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+    "sha256": {
+      ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "README.md": "a1ea3e03026b4071058bee78858cc252da335bd6461ce6faab2514d2fad01af8",
+      "config.json": "bd23a8a92607ff1ebdd84b625772246d9b0160d0a7f4b63bde2bd3ae1baa21de",
+      "model.safetensors": "f273e98edc393ec5ffea71518b0c9ab4b0e8dd2be43affb22d49ff659fb28605",
+      "preprocessor_config.json": "f59da2f87c3cd079bd4f8f3037e81b277c60c498e279a8020331f67a5a3157e8",
+      "special_tokens_map.json": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+      "spiece.model": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+      "tokenizer.json": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+      "tokenizer_config.json": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb"
+    }
+  },
+  "n_rows": 40,
+  "resumed": false,
+  "sha256": {
+    "features.pt": "863fd17b2343cb9a2706fc1a6503bbd96d5d650741203f408b03c188e23b7a4a",
+    "global": "268e58250967109000b8215ff08d9d15c437d56cfd2e8bf88d30c3c495a0a497",
+    "grid2x2": "62fd69ff0b2659660c7646d00b64e551489bd21adb241e27dbff8c52f2520370",
+    "grid4x4": "a954cc1135ab3298ec6f2e79293b4fc846e48e67dc337aafe7a9badc80219826"
+  },
+  "time": "2026-11-30 20:28:08"
+}

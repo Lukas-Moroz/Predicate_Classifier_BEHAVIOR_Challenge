@@ -1,0 +1,6 @@
+| predicate   | task                                 | method      |   thr |   vis_neg_frames |   FPR_thr_v2_global |   FPR_calibrated |   pos_frames |   TP_thr_v2 |   TP_calibrated |   AUROC_raw |   AUROC_calibrated |
+|:------------|:-------------------------------------|:------------|------:|-----------------:|--------------------:|-----------------:|-------------:|------------:|----------------:|------------:|-------------------:|
+| inside      | clearing_food_from_table_into_fridge | b_start_K20 | 4.182 |              752 |               0     |            0.012 |            0 |           0 |               0 |     nan     |            nan     |
+| inside      | picking_up_trash                     | b_start_K20 | 4.182 |            98842 |               0.024 |            0.264 |        11066 |        1241 |            4116 |       0.704 |              0.624 |
+| open        | clearing_food_from_table_into_fridge | b_start_K20 | 4.425 |              195 |               0.159 |            0.677 |            0 |           0 |               0 |     nan     |            nan     |
+| toggled_on  | turning_on_radio                     | b_start_K3  | 7.1   |            17021 |               0.662 |            0.144 |            7 |           5 |               0 |       0.512 |              0.58  |

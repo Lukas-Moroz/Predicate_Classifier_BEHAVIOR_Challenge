@@ -1,0 +1,152 @@
+{
+  "seed": 42,
+  "epochs": 1,
+  "batch_size": 64,
+  "workers": 0,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "transition_window_seconds": 0.5,
+  "device": "cpu",
+  "threads": 4,
+  "max_train_batches": 4,
+  "dataset": "/pilot/data/dataset",
+  "joint_limits": "/pilot/evidence/joint_limits.json",
+  "architecture": "DoorCNN",
+  "input": "uint8 RGB divided by 255",
+  "model_probability_threshold": 0.5,
+  "checkpoint_selection": "highest cabinet balanced accuracy on validation visible unflagged door skills; earliest epoch on ties",
+  "train_selection": "exclude flag_any and flag_not_in_view",
+  "primary_evaluation": "exclude flag_any; report visible and visible door-skill slices",
+  "visibility": "not flag_not_in_view (projected center or at least 25% projected box, no occlusion check)",
+  "cabinet_score": "max of door scores; threshold implements left OR right",
+  "baseline_training_selection": "same visible unflagged training rows as RGB",
+  "phase_baseline": "train-only open rate in 20 bins of normalized episode progress; offline baseline uses episode length",
+  "smoke": false,
+  "versions": {
+    "python": "3.11.16",
+    "torch": "2.7.0+cu128",
+    "torch_cuda_build": "12.8",
+    "numpy": "1.26.0",
+    "pandas": "2.3.3",
+    "pyarrow": "25.0.1",
+    "matplotlib": "3.10.3"
+  },
+  "train_open_priors": {
+    "left": 0.676096283906625,
+    "right": 0.7936877318013236,
+    "cabinet": 0.8711366446076649
+  },
+  "phase_bin_open_rates": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.2828389830508475,
+      0.2828389830508475
+    ],
+    [
+      0.10202117420596728,
+      0.7507218479307026,
+      0.8527430221366699
+    ],
+    [
+      0.3121319199057715,
+      0.6878680800942285,
+      1.0
+    ],
+    [
+      0.5697796432318992,
+      0.7681007345225603,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      0.6702970297029703,
+      0.7851485148514852,
+      1.0
+    ],
+    [
+      0.25147347740667975,
+      0.3025540275049116,
+      0.5540275049115914
+    ]
+  ],
+  "loss_weights_closed_open": [
+    [
+      1.5436686277389526,
+      2.423510789871216
+    ],
+    [
+      0.739539623260498,
+      0.6299706697463989
+    ]
+  ],
+  "deterministic_algorithms": true
+}

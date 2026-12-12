@@ -1,0 +1,11 @@
+== arm R config A_linear_wd0.01_ep5; tasks in pred_index: [67, 70]
+  nextto: t67: pooled 0.521 | other-task-thr 0.521 | stable other-thr 0.533 (n=3796); t70: pooled 0.778 | other-task-thr 0.722 | stable other-thr 0.724 (n=12220)
+  ontop: t67: pooled 0.608 | other-task-thr 0.603 | stable other-thr 0.613 (n=5263); t70: pooled 0.532 | other-task-thr 0.500 | stable other-thr 0.500 (n=5757)
+  touching: t67: pooled 0.579 | other-task-thr 0.560 | stable other-thr 0.566 (n=5192); t70: pooled 0.530 | other-task-thr 0.500 | stable other-thr 0.500 (n=5757)
+== arm J config A_mlp256_do0.5_wd0.01_ep20; tasks in pred_index: [0, 2, 8, 25, 50, 54, 62, 67, 70, 77, 91]
+  inside: t50: pooled 0.722 | other-task-thr 0.707; t54: pooled 0.781 | other-task-thr 0.780; t62: pooled 0.614 | other-task-thr 0.598; t67: pooled 0.928 | other-task-thr 0.928; t70: pooled 0.405 | other-task-thr 0.405; t91: pooled 0.766 | other-task-thr 0.766
+  nextto: t67: pooled 0.510 | other-task-thr 0.499 | stable other-thr 0.500 (n=3796); t70: pooled 0.469 | other-task-thr 0.499 | stable other-thr 0.498 (n=12220)
+  ontop: t67: pooled 0.495 | other-task-thr 0.406 | stable other-thr 0.395 (n=5263); t70: pooled 0.497 | other-task-thr 0.498 | stable other-thr 0.498 (n=5757)
+  open: t2: pooled 0.831 | other-task-thr 0.500; t8: pooled 0.620 | other-task-thr 0.612; t25: pooled 0.812 | other-task-thr 0.799; t67: pooled 0.508 | other-task-thr 0.509; t70: pooled 0.742 | other-task-thr 0.722
+  toggled_on: t0: pooled 0.751 | other-task-thr 0.500; t70: pooled 0.486 | other-task-thr 0.498; t77: pooled 0.514 | other-task-thr 0.507
+  touching: t67: pooled 0.495 | other-task-thr 0.434 | stable other-thr 0.432 (n=5192); t70: pooled 0.498 | other-task-thr 0.499 | stable other-thr 0.499 (n=5757)

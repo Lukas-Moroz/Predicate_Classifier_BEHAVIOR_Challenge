@@ -1,0 +1,10 @@
+OmniGibson/omnigibson/robots/robot.py repo=998826feedcf8c28 og_src=e60a0ff46423af94 image_3.9.3=d30f98b0c4688899
+OmniGibson/omnigibson/controllers/multi_finger_gripper_controller.py repo=dad60798c9df2a2d og_src=dad60798c9df2a2d image_3.9.3=dad60798c9df2a2d
+OmniGibson/omnigibson/utils/usd_utils.py repo=19a14c5660d923dc og_src=19a14c5660d923dc image_3.9.3=0d2c0cd578432d52
+OmniGibson/omnigibson/simulator.py repo=d800c2832f24962c og_src=d800c2832f24962c image_3.9.3=2f6b659e896b4163
+OmniGibson/omnigibson/eval/r1pro.yaml repo=a98fa8a81472adfe og_src=a98fa8a81472adfe image_3.9.3=a98fa8a81472adfe
+## robot.py diff repo vs image (expect only a _controllers guard at ~986)
+986c986
+<         if not drive:
+---
+>         if not drive and self._controllers is not None:

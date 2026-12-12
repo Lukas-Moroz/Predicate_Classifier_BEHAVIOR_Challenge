@@ -1,0 +1,23 @@
+{
+ "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "prompts": [
+  "board game",
+  "jigsaw puzzle",
+  "tennis ball",
+  "toy box"
+ ],
+ "frames_sha256": "dbdca1c2b987a05f2f5796edb2fcea6772e5c39619d5e57e8d7be7fe30fa35c4",
+ "n_frames": 32550,
+ "chunk_frames": 500,
+ "score_floor": 0.01,
+ "top_k": 10,
+ "nms_iou": 0.5,
+ "owl_template": "a photo of a {}",
+ "fp16": false,
+ "samples": {
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/det_frames_toysnew_20261208/samples.parquet": "b2bc214931d740d8fe2e5e75650fec8d0c2f5a4f4a427a47012ff60486d20231"
+ },
+ "rows": null,
+ "source": "rollout_eval/detect_jpeg.py (JPEG frames; video_path=image_path, decode_frame=0)"
+}

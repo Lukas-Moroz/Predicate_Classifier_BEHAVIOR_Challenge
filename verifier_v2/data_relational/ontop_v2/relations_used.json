@@ -1,0 +1,22 @@
+{
+ "67:670010": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-15691821/results/relations.jsonl",
+ "67:670020": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-15692737/results/relations.jsonl",
+ "67:670030": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-15692738/results/relations.jsonl",
+ "67:670040": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-15692739-r1/results/relations.jsonl",
+ "67:670050": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-15692740-r2/results/relations.jsonl",
+ "67:670070": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-15692741/results/relations.jsonl",
+ "67:670080": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-15692742/results/relations.jsonl",
+ "67:670100": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-15692735/results/relations.jsonl",
+ "70:700050": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task70-15698869/results/relations.jsonl",
+ "70:700060": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task70-15698871/results/relations.jsonl",
+ "70:700070": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task70-15698873/results/relations.jsonl",
+ "70:700110": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task70-15698875/results/relations.jsonl",
+ "70:700120": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task70-15698876/results/relations.jsonl",
+ "70:700140": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task70-15698877/results/relations.jsonl",
+ "70:700150": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task70-15698878/results/relations.jsonl",
+ "70:700160": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task70-15698867/results/relations.jsonl",
+ "85:850010": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task85-15698868/results/relations.jsonl",
+ "85:850050": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task85-15698870/results/relations.jsonl",
+ "85:850060": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task85-15698872/results/relations.jsonl",
+ "85:850070": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/replay-task85-15698874/results/relations.jsonl"
+}

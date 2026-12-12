@@ -1,0 +1,19 @@
+{
+ "train": [
+  1600,
+  1601,
+  1603,
+  1605,
+  1606,
+  1609
+ ],
+ "val": [
+  1604
+ ],
+ "test": [
+  1602,
+  1607,
+  1608
+ ],
+ "rule": "whole episodes; test mixes recorder versions 1.2.0-alpha (80080) and 3.7.0-alpha"
+}

@@ -1,0 +1,26 @@
+{
+ "args": {
+  "out": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/smoke_newtasks_20261207",
+  "n": "10",
+  "only": "['sorting_vegetables_pilot', 'collecting_childrens_toys_pilot', 'putting_dishes_away_after_cleaning_pilot']",
+  "procs": "16"
+ },
+ "n_rows": 2954,
+ "n_visible_rows": 876,
+ "n_episodes": 3,
+ "by_task": {
+  "collecting_childrens_toys": 1,
+  "putting_dishes_away_after_cleaning": 1,
+  "sorting_vegetables": 1
+ },
+ "episodes": [
+  "collecting_childrens_toys_pilot/collecting_childrens_toys_301_0",
+  "putting_dishes_away_after_cleaning_pilot/putting_dishes_away_after_cleaning_301_0",
+  "sorting_vegetables_pilot/sorting_vegetables_301_0"
+ ],
+ "sha256": {
+  "samples.parquet": "e521f510ac509ea0153e2b83e04687db322186251b5a2509d49f78fa34145098",
+  "samples_extra.parquet": "6351c82762a40e84304bc749adcbfbf9384b4a4f26db09ae85f8f9db2f80187b",
+  "episodes.parquet": "c101b3862409bcfee6cc4228986837ccd73019792ececa385f817dd2c0e95ce9"
+ }
+}

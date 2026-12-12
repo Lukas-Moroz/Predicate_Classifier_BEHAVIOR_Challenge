@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "test_episode": {
+      "-1": 3392,
+      "0": 1133,
+      "1": 5207
+    },
+    "train": {
+      "-1": 7163,
+      "0": 1772,
+      "1": 11979
+    },
+    "val": {
+      "-1": 1247,
+      "0": 350,
+      "1": 1873
+    }
+  },
+  "note": "DEV/FALLBACK: single task (0008), single scene, single object; no test_heldout_task split. frame = global decode index into the chunk mp4 (pilot video_frame).",
+  "output": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/dev_samples.parquet",
+  "output_sha256": "bc52f9f10431571192c1a3c79349a7f8ca14114b0cb67a205cd90d2ed2611b4f",
+  "rows": 34116,
+  "source_frames_parquet": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/experiments/siglip_open_v1/dataset/frames.parquet",
+  "source_frames_sha256": "4bd306e0f22756341ff2556a1f19c7ee1e08057e58863ee6d9a39ac7aa3c8adb",
+  "source_manifest_sha256": "7e352002940129068a802cde4f2818d41d9e74d3def9c18b2f5fbe0e56e0c497",
+  "video": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/videos/observation.rgb.zed_link_camera_0/chunk-008/file-000.mp4",
+  "video_sha256": "3714808f32f7bd2e61652dd5ddbf456807b0cc3e78839e9fe523fa43160aac5b"
+}

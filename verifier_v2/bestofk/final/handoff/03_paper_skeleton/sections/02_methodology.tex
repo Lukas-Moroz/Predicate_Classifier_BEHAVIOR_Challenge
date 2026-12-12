@@ -1,0 +1,124 @@
+% ============================================================================================
+% METHODOLOGY  (brief: 04_section_briefs/C_methodology.md)
+% Rubric: the approach and why it suits; the data pipeline; models and algorithms.
+% Implementation details are documented with file:line evidence in 05_review_answers/ANSWERS.md.
+% ============================================================================================
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Problem setup}
+\paragraph{Tasks and score.} A BEHAVIOR-1K task has a BDDL goal. Grounding its quantifiers over the scene's object
+instances yields one or more \emph{options}, each a set of ground atoms; the task is solved if every atom of some option
+holds. The benchmark's partial-progress score for an attempt is
+\begin{equation}
+q = \begin{cases} 1 & \text{if the task succeeded,}\\
+\max_{o} \frac{1}{|o|} \sum_{a \in o} \mathbb{1}[a \text{ false at reset} \wedge a \text{ true at the end}] & \text{otherwise,}
+\end{cases}
+\label{eq:q}
+\end{equation}
+where $o$ ranges over the options. We use the evaluator's value of $q$ as ground truth throughout. Two features of
+\cref{eq:q} matter later. An atom that is already true at reset never earns credit: in the lunch-box task the fridge
+is closed at reset in every episode, so \pred{not open(fridge)} contributes nothing to $q$ and the highest $q$ short of
+success is $5/6$. And $q$ is a maximum over options, of which sorting vegetables has 27 and collecting children's toys
+has 2.
+
+\paragraph{Best-of-$K$.} For each scene the policy makes $K$ independent attempts. A selector sees only the camera
+frames of each attempt and submits one. This formulation suits a demonstration-trained classifier for two reasons. The
+selector only has to rank attempts at the same scene, so it needs relative scores rather than a threshold that
+transfers across tasks, which is the property that failed in our earlier experiments (\cref{sec:intro}). And the
+quantity being maximized is the benchmark's own score, not a success definition we constructed.
+
+\subsection{Approach overview}
+\Cref{fig:pipeline} summarizes the approach. BDDL goals decompose success into atoms, and the simulator state
+recorded with each demonstration gives free per-frame labels for those atoms. A single small head on frozen
+vision-language features serves every task and predicate, so one model can score any task whose goal uses predicates
+it has seen. Nothing from the policy's rollouts is used for training or for choosing thresholds.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/pipeline.pdf}
+\caption{Pipeline. Top: the classifier is trained on demonstration frames labeled from simulator state. Bottom: at
+selection time it scores the goal atoms of each attempt on head-camera crops, the calls are combined into an estimate
+of $q$, and the attempt with the highest estimate is submitted.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{Data pipeline: labels from demonstrations}
+\paragraph{Labels.} For every demonstration frame we evaluate BDDL predicates (\pred{open}, \pred{inside},
+\pred{toggled\_on} and five others) from the recorded simulator state. Camera frames and state rows are not
+synchronized in the recordings: correlating image motion with base and joint motion over lags of $-5$ to $+5$ rows
+gave the best match at a lag of $-2$ in all eight episodes checked, so frame $f$ is labeled with state row $f{-}2$.
+The correlation peaks are shallow, so rows whose label changes within rows $f{-}3$ to $f{-}1$ are flagged as
+ambiguous. We did not establish the cause of the lag.
+
+\paragraph{Crops.} Each object's 3D bounding box is projected into the head camera. For an atom over two objects the
+crop is the union of the item's and the container's boxes, padded by the larger of 8 pixels and 25\% of its longer
+side, and clipped to the $720\times720$ image; the crop is then resized to $384\times384$ without preserving its aspect
+ratio. A training row is emitted only if the item's projected box is at least 8 pixels and the container's at least 20
+pixels on its shorter side.
+
+\paragraph{Flags, not labels.} Visibility, occlusion and closeness to a predicate's decision boundary are stored as
+flags. Rows flagged as not visible or as occluded by a nearby object are dropped from training; all other flagged
+rows are kept with their simulator label.
+
+\paragraph{Task coverage.} Fourteen tasks are reserved and never used. Because every Best-of-K task with an
+\pred{inside} goal hinges on that predicate, we built \pred{inside} labels for every remaining task with an
+\pred{inside} goal. The 3D models used when the demonstrations were recorded were not published for most tasks, so
+labels were computed with the current asset release and every fallback was logged; a task was kept only if every goal
+object ends inside a goal container on the demonstration's last frame. The final training set covers \NTrainTasks{}
+tasks and 1{,}263{,}233 usable labeled crops; \pred{inside} labels cover \ClsInsideTasks{} of these tasks
+(\cref{tab:classifier}, appendix).
+
+\subsection{Predicate classifier}
+The classifier takes an image crop and a natural-language rendering of an atom (for example, ``the apple is inside
+the lunch box'') and outputs a logit. Both are embedded with a frozen SigLIP encoder~\citep{zhai2023siglip}; our
+primary encoder is \texttt{so400m}, chosen before any rollout results, and \texttt{base} is a secondary comparison. A
+single MLP head, shared by all eight predicates in the training data, maps the L2-normalized image embedding, the text
+embedding and their elementwise product to a logit; the predicate enters only through the text. The head has 256
+hidden units and is trained with AdamW (learning rate $10^{-3}$, batch 256) on a class-weighted binary cross-entropy
+loss. Each encoder's configuration was selected by its own leave-one-task-out run: dropout 0.2, weight decay 0.01 and
+20 epochs for \texttt{so400m}, and dropout 0.5, weight decay $10^{-4}$ and 20 epochs for \texttt{base}. The deployed
+head is refit on all usable rows. One threshold per predicate is chosen to maximize balanced accuracy on pooled
+out-of-task predictions from ten task-grouped folds. No rollout data are used for training or thresholds.
+
+The rollout queries use the same templates as training: ``the \{item\} is inside the \{container\}'', ``the \{object\}
+is open'' and ``the \{object\} is turned on'', with object category names. Instance numbers never enter the text, so
+the classifier cannot tell two instances of the same category apart by their query; this matters for the two
+bookcases of collecting children's toys (\cref{sec:atoms}).
+
+\subsection{Localization}
+In the main experiments we crop objects using their projected 3D bounding boxes from simulator poses, with the same
+union-and-padding rule as in training, and treat an atom as visible on a frame when both projected boxes meet the size
+minimums and both objects are 0.2--8\,m from the camera (\emph{oracle localization}). Depth is not logged, so
+occlusion is not detected. As a deployable alternative we use OWLv2~\citep{minderer2023owlv2}, which then chooses both
+the crops and the frames on which an atom counts as visible. Its prompts are the nouns of each atom's query; for each
+noun we keep the single highest-scoring box above a score threshold $\tau$, and an atom is visible on a frame only if
+both of its nouns are detected. The crop is the padded union of the two boxes, as before. We fixed $\tau=0.01$ on a
+separate grounding development set before these rollouts were collected. Because one box is kept per noun,
+identical instances (the three soda cans of the trash task) share one crop. To limit cost the detector runs on every
+ninth saved frame plus the first ten, the last thirty and the final frame of each attempt.
+
+\subsection{From frames to an estimate of $q$}
+For each atom we form a start call and an end call. The start call is a strict majority vote over the visible frames
+among the first ten; an atom with no visible frame there is called unsatisfied. Our \emph{proposed} end rule takes a
+strict majority vote over the atom's last ten frames on which it is visible, and also counts the atom as satisfied if
+it is visible and called satisfied on the final frame; an atom that is never visible is called unsatisfied. A negated
+atom such as \pred{not open(fridge)} uses the same \pred{open} prediction with its sense flipped.
+
+The estimated $q$ then follows \cref{eq:q} with the classifier's calls in place of simulator truth: an atom earns
+credit if it is called unsatisfied at the start and satisfied at the end, the estimate is 1 if every atom of an option
+is called satisfied at the end, and we take the maximum over options. The selector submits the attempt with the highest
+estimate, splitting ties evenly. In practice the start condition rarely binds: at the start the robot seldom has the
+goal objects in view, and most atoms have no visible frame among the first ten (all 420 collecting atoms and 333 of
+the 360 lunch-box atoms). The estimate is therefore close to the share of an option's atoms called satisfied at the
+end. It can also credit an atom that true $q$ cannot, such as the already-closed fridge.
+
+\paragraph{Goals with several options.} The rollout logger records only the first ground option of each goal. For
+tasks with several options we rebuild all options from the BDDL goal and verify that, with simulator truth in place of
+the calls, the formula reproduces the evaluator's $q$ on every episode of those tasks.
+
+\paragraph{The pre-registered rule.} Before collecting rollouts we registered a simpler end rule: a majority vote over
+the last ten frames of the episode, counting an atom that is not visible there as unsatisfied. On these rollouts the
+robot usually ends facing away from the container, so this rule leaves most atoms unseen. We adopted the proposed rule
+after a visibility analysis and after seeing preliminary classifier results, and we report the pre-registered rule
+alongside it.

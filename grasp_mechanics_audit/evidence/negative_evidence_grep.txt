@@ -1,0 +1,37 @@
+## grep breakForce / break_force / CONSTRAINT_VIOLATION_THRESHOLD in OmniGibson/omnigibson
+OmniGibson/omnigibson/robots/robot.py:80:m.CONSTRAINT_VIOLATION_THRESHOLD = 0.1
+OmniGibson/omnigibson/object_states/attached_to.py:396:         @other (@parent_link) with a given @joint_type, @break_force and @break_torque
+OmniGibson/omnigibson/object_states/attached_to.py:455:            {"break_force": m.DEFAULT_BREAK_FORCE, "break_torque": m.DEFAULT_BREAK_TORQUE}
+OmniGibson/omnigibson/utils/usd_utils.py:119:    break_force=None,
+OmniGibson/omnigibson/utils/usd_utils.py:120:    break_torque=None,
+OmniGibson/omnigibson/utils/usd_utils.py:139:        break_force (float or None): break force for linear dofs, unit is Newton.
+OmniGibson/omnigibson/utils/usd_utils.py:140:        break_torque (float or None): break torque for angular dofs, unit is Newton-meter.
+OmniGibson/omnigibson/utils/usd_utils.py:198:        if break_force is not None:
+OmniGibson/omnigibson/utils/usd_utils.py:199:            joint_prim.GetAttribute("physics:breakForce").Set(break_force)
+OmniGibson/omnigibson/utils/usd_utils.py:200:        if break_torque is not None:
+OmniGibson/omnigibson/utils/usd_utils.py:201:            joint_prim.GetAttribute("physics:breakTorque").Set(break_torque)
+## external callers of grasp internals
+OmniGibson/omnigibson/action_primitives/starter_semantic_action_primitives.py:248:        obj_in_hand = self.robot._ag_obj_in_hand[self.arm]  # TODO(MP): Expose this interface.
+OmniGibson/omnigibson/action_primitives/symbolic_semantic_action_primitives.py:173:        self.robot._establish_grasp(obj, obj.root_link_name, self.arm, eef_pos_world, "FixedJoint")
+OmniGibson/omnigibson/action_primitives/symbolic_semantic_action_primitives.py:201:            self.robot.release_grasp_immediately(arm=arm)
+OmniGibson/omnigibson/controllers/joint_controller.py:404:    def is_grasping(self, controller_idx):
+OmniGibson/omnigibson/controllers/controller_view.py:274:    def is_grasping(cls, group_key: str, controller_idx: int):
+OmniGibson/omnigibson/controllers/controller_view.py:275:        return cls._controller_groups[group_key].is_grasping(controller_idx)
+OmniGibson/omnigibson/controllers/multi_finger_gripper_controller.py:391:    def is_grasping(self, controller_idx=0):
+OmniGibson/omnigibson/controllers/controller_base.py:842:    def is_grasping(self, controller_idx):
+OmniGibson/omnigibson/termination_conditions/grasp_goal.py:19:        obj_in_hand = robot._ag_obj_in_hand[robot.default_arm]
+OmniGibson/omnigibson/examples/wip/curobo_example.py:289:    assert robot._ag_obj_in_hand["left"] == cologne and robot._ag_obj_in_hand["right"] is None
+OmniGibson/omnigibson/examples/wip/curobo_example.py:333:    assert robot._ag_obj_in_hand["left"] == cologne and robot._ag_obj_in_hand["right"] == fridge
+OmniGibson/omnigibson/examples/wip/curobo_example.py:350:    assert robot._ag_obj_in_hand["left"] == cologne and robot._ag_obj_in_hand["right"] is None
+OmniGibson/omnigibson/examples/wip/curobo_example.py:364:    assert robot._ag_obj_in_hand["left"] is None and robot._ag_obj_in_hand["right"] is None
+OmniGibson/omnigibson/tasks/behavior_task.py:607:                        grasping_object = agent.is_grasping(arm=arm, candidate_obj=obj)
+OmniGibson/omnigibson/tasks/grasp_task.py:80:            robot.release_grasp_immediately(arm=arm)
+OmniGibson/omnigibson/reward_functions/grasp_reward.py:62:        obj_in_hand = robot._ag_obj_in_hand[robot.default_arm]
+OmniGibson/omnigibson/object_states/robot_related_states.py:21:        return any(self.robot._ag_obj_in_hand[arm] == obj for arm in self.robot.arm_names)
+OmniGibson/omnigibson/utils/motion_planning_utils.py:537:                if robot._ag_obj_in_hand[arm] is not None:
+OmniGibson/omnigibson/utils/motion_planning_utils.py:538:                    filter_objs.append(robot._ag_obj_in_hand[arm])
+OmniGibson/omnigibson/utils/teleop_utils.py:106:                if ControllerView.is_grasping(gripper_group_key, gripper_ci):
+joylo/gello/utils/qa_utils.py:455:                is_grasping = ControllerView.is_grasping(gripper_group_key, gripper_ci)
+joylo/gello/utils/qa_utils.py:622:                step_metrics[f"robot{i}::arm_{arm}::is_grasping"] = robot.is_grasping(arm) > 0
+joylo/gello/utils/qa_utils.py:817:                is_grasping = ControllerView.is_grasping(gripper_group_key, gripper_ci)
+joylo/gello/utils/og_teleop_utils.py:1258:        is_grasping = robot.is_grasping(arm) > 0

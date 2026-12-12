@@ -1,0 +1,33 @@
+source /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/visibility_15798421.parquet episodes 191 atom-episodes 646
+                                  n  end_true  vis_in_last10  vis_majority_last10  vis_in_first10  ever_vis  med_sec_since_vis  vis_frac
+task                pred                                                                                                                
+picking_up_toys     inside       48     0.292          0.271                0.271           0.167     0.750            205.983     0.198
+picking_up_trash    inside      180     0.161          0.578                0.578           0.033     0.850              0.000     0.427
+preparing_lunch_box inside      295     0.329          0.176                0.173           0.000     0.875            101.567     0.233
+                    open         59     0.424          0.356                0.356           0.458     0.797             31.667     0.337
+turning_on_radio    toggled_on   64     0.297          0.922                0.906           0.344     1.000              0.000     0.895
+
+last-seen rule validity (oracle): truth over the last 10 VISIBLE frames == truth at episode end
+                                 mean  size
+task                pred                   
+picking_up_toys     inside      1.000    36
+picking_up_trash    inside      0.993   153
+preparing_lunch_box inside      1.000   258
+                    open        1.000    47
+turning_on_radio    toggled_on  0.703    64
+
+by end truth (inside only): visible in last 10
+task                 truth_end
+picking_up_toys      0            0.118
+                     1            0.643
+picking_up_trash     0            0.510
+                     1            0.931
+preparing_lunch_box  0            0.106
+                     1            0.320
+
+sec since last visible, quantiles (inside):
+                     0.25   0.50   0.75   0.90
+task                                          
+picking_up_toys       0.0  206.0  928.2  934.3
+picking_up_trash      0.0    0.0   22.6  164.2
+preparing_lunch_box  13.8  101.6  216.0  288.8

@@ -1,0 +1,43 @@
+{
+ "args": {
+  "out": "tables/oracle_v3",
+  "runs_dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/runs",
+  "include_partial": false,
+  "max_frames_per_episode": 0,
+  "last_frames": 0,
+  "only": null
+ },
+ "n_rows": 355678,
+ "n_episodes": 85,
+ "sha256": {
+  "samples.parquet": "a3e7f9338da6cee6bdc398d3d31c359e85f0424408b86acd7a20e93b1f085ed7",
+  "samples_extra.parquet": "0332acf46d121546bdac798a70169590c913d9325983285f2c0245573dfbe7df",
+  "episodes.parquet": "f2e56cb56368a3515ef56b31cad69e829bfd2faceeafc5d379e8d950655e7a7c"
+ },
+ "partial_episodes_skipped": [
+  "picking_up_trash_sel2/picking_up_trash_302_0.partial-20261201T041246",
+  "picking_up_trash_sel2/picking_up_trash_302_0.partial-20261201T042607",
+  "picking_up_trash_sel2/picking_up_trash_303_0",
+  "picking_up_trash_sel2/picking_up_trash_303_0.partial-20261201T044331",
+  "picking_up_trash_sel2/picking_up_trash_303_0.partial-20261201T044638",
+  "picking_up_trash_sel2/picking_up_trash_303_0.partial-20261201T045913",
+  "picking_up_trash_sel2/picking_up_trash_305_0.partial-20261201T050644",
+  "picking_up_trash_sel2/picking_up_trash_305_0.partial-20261201T050655",
+  "picking_up_trash_sel2/picking_up_trash_306_0.partial-20261201T054313",
+  "picking_up_trash_sel2/picking_up_trash_306_0.partial-20261201T054717",
+  "picking_up_trash_sel2/picking_up_trash_307_0.partial-20261201T060708",
+  "picking_up_trash_sel2/picking_up_trash_307_0.partial-20261201T063153",
+  "picking_up_trash_sel3/picking_up_trash_312_0.partial-20261201T081429",
+  "picking_up_trash_sel3/picking_up_trash_313_0.partial-20261202T024047",
+  "picking_up_trash_sel4/picking_up_trash_318_0.partial-20261201T081432",
+  "picking_up_trash_sel4/picking_up_trash_319_0.partial-20261202T035831",
+  "picking_up_trash_sel9/picking_up_trash_301_0",
+  "turning_on_radio_sel4/turning_on_radio_313_0.partial-20261201T071516",
+  "turning_on_radio_sel4/turning_on_radio_313_0.partial-20261202T023246",
+  "turning_on_radio_sel4/turning_on_radio_314_0.partial-20261202T025015",
+  "turning_on_radio_sel4/turning_on_radio_316_0.partial-20261201T084529",
+  "turning_on_radio_sel5/turning_on_radio_302_0.partial-20261201T081446",
+  "turning_on_radio_sel5/turning_on_radio_305_0.partial-20261202T023338",
+  "turning_on_radio_sel9/turning_on_radio_302_0"
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "sources": {
+  "open": {
+   "truth_set": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_v2_truth",
+   "truth_samples_sha256": "731487c848fe4061cb844f627c94706ace9c405430700793b61b76d3e7b30def",
+   "extra_sha256": "4d0016244cefbf906c120ca09c4a871e2afb2c0698c67666d874fbe5e6b25205",
+   "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/868c803f10b2c2c1/features.pt",
+   "features_data_sha256": "868c803f10b2c2c188a4477309af8353b2f57a8f06eb577003295651b7945cb9",
+   "heldout_tasks_dropped": [
+    11,
+    82,
+    83,
+    86
+   ],
+   "rows_total": 389898,
+   "rows_pool": 280377,
+   "encoder": {
+    "model_id": "google/siglip-base-patch16-384",
+    "revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394"
+   }
+  },
+  "inside": {
+   "truth_set": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/inside_v2_truth",
+   "truth_samples_sha256": "37ca2320ccfbd24f3f259e78fb182aae88e14c1e0a83762627d0abb6a8027beb",
+   "extra_sha256": "ef6842293625b60e4eb98d88df7882a6ba628123cdefc6844454e5b04aca105b",
+   "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/c35f132610185082/features.pt",
+   "features_data_sha256": "c35f132610185082cacd3d6ce17ec7e9eb60b890889b992d0c5b0a6be6bed444",
+   "heldout_tasks_dropped": [
+    85
+   ],
+   "rows_total": 56765,
+   "rows_pool": 45752,
+   "encoder": {
+    "model_id": "google/siglip-base-patch16-384",
+    "revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394"
+   }
+  },
+  "toggled_on": {
+   "truth_set": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/toggled_v1",
+   "truth_samples_sha256": "6ef453ca3378100345f6c7af9f3ff8b0ae3fc3abaa8790d9fefe85885c58fb60",
+   "extra_sha256": "2a670268345e9f763ed7132be0089178ad90c198dee41b3bdfc5714dd795dd2d",
+   "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/6ef453ca33781003/features.pt",
+   "features_data_sha256": "6ef453ca3378100345f6c7af9f3ff8b0ae3fc3abaa8790d9fefe85885c58fb60",
+   "heldout_tasks_dropped": [
+    89
+   ],
+   "rows_total": 9905,
+   "rows_pool": 6639,
+   "encoder": {
+    "model_id": "google/siglip-base-patch16-384",
+    "revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394"
+   }
+  }
+ },
+ "protocol": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/questions/PROTOCOL.md",
+ "n_rows": 332768,
+ "n_qrows": 4201285,
+ "n_texts": 148,
+ "text_check_max_abs_diff": {
+  "open": 1.9073486328125e-06,
+  "inside": 3.814697265625e-06,
+  "toggled_on": 2.1457672119140625e-06
+ },
+ "label_counts_by_group": {
+  "Q0|inside": {
+   "size": 45752,
+   "pos": 10847
+  },
+  "Q0|open": {
+   "size": 280377,
+   "pos": 69634
+  },
+  "Q0|toggled_on": {
+   "size": 6639,
+   "pos": 911
+  },
+  "Q1v|inside": {
+   "size": 45752,
+   "pos": 26461
+  },
+  "Q1|inside": {
+   "size": 45752,
+   "pos": 26461
+  },
+  "Q1|open": {
+   "size": 280377,
+   "pos": 250013
+  },
+  "Q2a|open": {
+   "size": 280377,
+   "pos": 53786
+  },
+  "Q2b|open": {
+   "size": 280377,
+   "pos": 47711
+  },
+  "Q2c|open": {
+   "size": 280377,
+   "pos": 39774
+  },
+  "Q2d|inside": {
+   "size": 45752,
+   "pos": 8379
+  },
+  "Q2e|inside": {
+   "size": 45752,
+   "pos": 3746
+  },
+  "Q3|open": {
+   "size": 280377,
+   "pos": 30364
+  },
+  "Q4|open": {
+   "size": 280377,
+   "pos": 100130
+  },
+  "Q4|toggled_on": {
+   "size": 6639,
+   "pos": 4835
+  },
+  "Q5c0|inside": {
+   "size": 45752,
+   "pos": 34905
+  },
+  "Q5c0|open": {
+   "size": 280377,
+   "pos": 210743
+  },
+  "Q5c0|toggled_on": {
+   "size": 6639,
+   "pos": 5728
+  },
+  "Q5c1|inside": {
+   "size": 45752,
+   "pos": 34905
+  },
+  "Q5c1|open": {
+   "size": 280377,
+   "pos": 210743
+  },
+  "Q5c1|toggled_on": {
+   "size": 6639,
+   "pos": 5728
+  },
+  "Q5c2|inside": {
+   "size": 45752,
+   "pos": 34905
+  },
+  "Q5c2|open": {
+   "size": 280377,
+   "pos": 210743
+  },
+  "Q5c2|toggled_on": {
+   "size": 6639,
+   "pos": 5728
+  },
+  "Q5p0|inside": {
+   "size": 45752,
+   "pos": 10847
+  },
+  "Q5p0|open": {
+   "size": 280377,
+   "pos": 69634
+  },
+  "Q5p0|toggled_on": {
+   "size": 6639,
+   "pos": 911
+  },
+  "Q5p1|inside": {
+   "size": 45752,
+   "pos": 10847
+  },
+  "Q5p1|open": {
+   "size": 280377,
+   "pos": 69634
+  },
+  "Q5p1|toggled_on": {
+   "size": 6639,
+   "pos": 911
+  },
+  "Q5p2|inside": {
+   "size": 45752,
+   "pos": 10847
+  },
+  "Q5p2|open": {
+   "size": 280377,
+   "pos": 69634
+  },
+  "Q5p2|toggled_on": {
+   "size": 6639,
+   "pos": 911
+  }
+ },
+ "outputs_sha256": {
+  "rows.parquet": "1a2aa8bfa46b4ec3af1dbcbf4023444aa9729d4a90be45320be895e7d155506f",
+  "qrows.parquet": "463cce17d3d9c6ee4a81a2fd45ee58d42ac866dee22a61945379842b94387123",
+  "texts.json": "053ca315b2ce6685b8be6e6df60c7300e4c553b0055f2533d8ac139b8cd3cc8a",
+  "text_emb.pt": "dfa0a2337d6b550f2c4dda1d86fc7bafd2fa155a880a61705a2acf8c6c0bc7b5"
+ },
+ "built": "2026-12-01T06:44:44"
+}

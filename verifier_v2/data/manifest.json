@@ -1,0 +1,1265 @@
+{
+ "revisions": {
+  "behavior-1k/2026-challenge-demos": "4f50b44796641a4d526a19d9aeadc8aa51e2f2c2",
+  "behavior-1k/2026-challenge-rawdata": "f9d2901112993d75684223820eec70722806c2c4",
+  "behavior-1k/zipped-datasets": "9f0d57d465726976ed98138d3f8b8ca3e2186775"
+ },
+ "local_assets": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets (VERSION 3.9.0; read in place, not copied)",
+ "downloaded": [
+  {
+   "path": "raw/asset_versions/behavior-1k-assets-3.7.2rc1__abzvij.encrypted.usd",
+   "bytes": 875064,
+   "sha256": "b4d5a21b98b39db9a917e4ef0d83c54cfab45c9a685f88505ed3a67e6d8a671d",
+   "source": "https://huggingface.co/datasets/behavior-1k/zipped-datasets/resolve/9f0d57d465726976ed98138d3f8b8ca3e2186775/behavior-1k-assets-3.7.2rc1.zip (member)"
+  },
+  {
+   "path": "raw/asset_versions/behavior-1k-assets-3.7.2rc1__dszchb.encrypted.usd",
+   "bytes": 1803236,
+   "sha256": "34f5611bf86ec4c63deb0abb79962b950baa23bd5ee4e1b9857f76d8f9f32578",
+   "source": "https://huggingface.co/datasets/behavior-1k/zipped-datasets/resolve/9f0d57d465726976ed98138d3f8b8ca3e2186775/behavior-1k-assets-3.7.2rc1.zip (member)"
+  },
+  {
+   "path": "raw/asset_versions/behavior-1k-assets-3.7.2rc1__gjeoer.encrypted.usd",
+   "bytes": 875064,
+   "sha256": "6acbf33e5084aa396b5a463143e27be1d0cf93427935a05b957d231d8984a5ed",
+   "source": "https://huggingface.co/datasets/behavior-1k/zipped-datasets/resolve/9f0d57d465726976ed98138d3f8b8ca3e2186775/behavior-1k-assets-3.7.2rc1.zip (member)"
+  },
+  {
+   "path": "raw/asset_versions/behavior-1k-assets-3.7.2rc1__hjjxmi.encrypted.usd",
+   "bytes": 2230988,
+   "sha256": "c30b73df7f1b24a80652980367a4fd51b6f9d6982a37aae784e52b1a4c5ac36e",
+   "source": "https://huggingface.co/datasets/behavior-1k/zipped-datasets/resolve/9f0d57d465726976ed98138d3f8b8ca3e2186775/behavior-1k-assets-3.7.2rc1.zip (member)"
+  },
+  {
+   "path": "raw/asset_versions/behavior-1k-assets-3.7.2rc1__lkxmne.encrypted.usd",
+   "bytes": 572964,
+   "sha256": "595065edd90fd9348ba70562944a76204541a26b6508045f767a71aadea99fc6",
+   "source": "https://huggingface.co/datasets/behavior-1k/zipped-datasets/resolve/9f0d57d465726976ed98138d3f8b8ca3e2186775/behavior-1k-assets-3.7.2rc1.zip (member)"
+  },
+  {
+   "path": "raw/asset_versions/behavior-1k-assets-3.7.2rc1__petcxr.encrypted.usd",
+   "bytes": 3025996,
+   "sha256": "469418ed496f716e122ea9f6762ec2223789c2d0e57703eab01e43d27db1143c",
+   "source": "https://huggingface.co/datasets/behavior-1k/zipped-datasets/resolve/9f0d57d465726976ed98138d3f8b8ca3e2186775/behavior-1k-assets-3.7.2rc1.zip (member)"
+  },
+  {
+   "path": "raw/asset_versions/behavior-1k-assets-3.7.2rc1__rhdbzv.encrypted.usd",
+   "bytes": 1770660,
+   "sha256": "5bdda07e97fba9bc5ccd012b94362f8f35e38394729e77ba1df3ea722b58575e",
+   "source": "https://huggingface.co/datasets/behavior-1k/zipped-datasets/resolve/9f0d57d465726976ed98138d3f8b8ca3e2186775/behavior-1k-assets-3.7.2rc1.zip (member)"
+  },
+  {
+   "path": "raw/asset_versions/behavior-1k-assets-3.7.2rc1__rkgjer.encrypted.usd",
+   "bytes": 929676,
+   "sha256": "1cf9db7940eaa52e9f9685a16a8bf70a84a0a10de3b78f13832a493e8d28e184",
+   "source": "https://huggingface.co/datasets/behavior-1k/zipped-datasets/resolve/9f0d57d465726976ed98138d3f8b8ca3e2186775/behavior-1k-assets-3.7.2rc1.zip (member)"
+  },
+  {
+   "path": "raw/demos/annotations/task-0002/episode_00020010.json",
+   "bytes": 15524,
+   "sha256": "e92adf57a6355ca2d3349a524bcecf5f981a57c1d67c98d8132da8cb4be0ffac",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0002/episode_00020010.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0002/episode_00020020.json",
+   "bytes": 15925,
+   "sha256": "a0686fea91a633d962921058f4d75cfe6086e5cf21637e33a821d26a9b86c5fb",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0002/episode_00020020.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0002/episode_00020030.json",
+   "bytes": 15519,
+   "sha256": "209030801cbad278ca43ee5095a39de664faf3bf02ef9e532fcb1044a037007e",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0002/episode_00020030.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0002/episode_00020040.json",
+   "bytes": 15927,
+   "sha256": "134bb07dea1869947355d6b7ed451587e78f9d6523eaea27f5aac1fd311bb5fb",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0002/episode_00020040.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0002/episode_00020050.json",
+   "bytes": 15941,
+   "sha256": "4d1b2fdb1684fd48a205571c8fddf5d52f0e97025b85cc239b6d3f73f5f34b7c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0002/episode_00020050.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0002/episode_00020060.json",
+   "bytes": 15921,
+   "sha256": "aa850914974292359be26f05af7fa5b05f8b884908e4edab7aa930586256fd99",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0002/episode_00020060.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0002/episode_00020070.json",
+   "bytes": 15124,
+   "sha256": "b9d9602b9c380ec30537759371efce3f1a5350723f705bdf3cff487e3a80bd31",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0002/episode_00020070.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0002/episode_00020080.json",
+   "bytes": 15914,
+   "sha256": "b77390c9fe7d57302801dcdf000094175c975a664f83b603d0841a73d1a610e3",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0002/episode_00020080.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0002/episode_00020090.json",
+   "bytes": 15526,
+   "sha256": "91ed85ded7a73d95d726dec5099ef28f72edcccf11a1fd5aba751b72ed39c4c6",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0002/episode_00020090.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0002/episode_00020100.json",
+   "bytes": 15531,
+   "sha256": "206fe6a9f02a655502a6eeb7cf3b7f98810c428eb6c8e1438ee1d59953fa36fa",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0002/episode_00020100.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0011/episode_00110010.json",
+   "bytes": 17030,
+   "sha256": "4b78ac5aee8205e8b8b9fe4dd6bdc0c8d4fe0082ea6f3dc41ccac0bb6c33bc83",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0011/episode_00110010.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0011/episode_00110020.json",
+   "bytes": 16232,
+   "sha256": "dbc1d444047bff82714af2aa844b1f219530a439fcb1b00f7c282b60572c1b17",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0011/episode_00110020.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0011/episode_00110030.json",
+   "bytes": 16230,
+   "sha256": "6bbe863f2ba6447af5aefab5d121044cf1e73f733ad5e82e7341449c0b3dbb63",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0011/episode_00110030.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0011/episode_00110040.json",
+   "bytes": 17030,
+   "sha256": "0db240e1c097755602c86082c199785568e701974b98546df3d0ef1956b49a34",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0011/episode_00110040.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0011/episode_00110050.json",
+   "bytes": 16636,
+   "sha256": "46b78ff6090c1706ab99728a77169f27c88f380e159956c5976cbf929717755a",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0011/episode_00110050.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0011/episode_00110060.json",
+   "bytes": 16627,
+   "sha256": "b05206e08726438694de61171a0f9ba40ea2185b67a7529e23523e0acfe1b905",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0011/episode_00110060.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0011/episode_00110070.json",
+   "bytes": 16230,
+   "sha256": "69fc0aca57e82e77d1ef1f6ad9def5462b9d25dbe3e42f3abdcad0bcc18ba112",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0011/episode_00110070.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0011/episode_00110080.json",
+   "bytes": 16617,
+   "sha256": "c1608a448008338f972cc18d629a9062d487874f257f6e26d651a58e7d8c9ac6",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0011/episode_00110080.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0011/episode_00110090.json",
+   "bytes": 16635,
+   "sha256": "db072f0282a6991fce558f411cf72fae65911d4fa993dd262ec5652902454402",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0011/episode_00110090.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0011/episode_00110100.json",
+   "bytes": 16226,
+   "sha256": "dab1f7d4daa86d643a79ad394bb9d01cf5bc25040debf6058560e1cdb818b9da",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0011/episode_00110100.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120010.json",
+   "bytes": 14862,
+   "sha256": "b0e075a4341cc38c724535bb56246dac21c77712cc0b14751cb3a25f733a42e0",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120010.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120020.json",
+   "bytes": 12869,
+   "sha256": "e10a9ad8b237ac0312a0b15981886b3b51f450fb2d7969e8bccbb1e897f2fc4c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120020.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120030.json",
+   "bytes": 13667,
+   "sha256": "20b5969032ab167d7e926e466f30b955851d4798f83aefe001b84eb4d0f54cea",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120030.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120040.json",
+   "bytes": 13649,
+   "sha256": "87332c911cf3345a7cb5510abc05856289a41c624db2b4dd1bf3b3c1ea50cc0e",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120040.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120050.json",
+   "bytes": 14052,
+   "sha256": "622e4fbd4ca990f8b959b279247d3933fddafdf904bfeffd9cab9c59bbc2fa92",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120050.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120060.json",
+   "bytes": 13646,
+   "sha256": "c1ce5a6ded83f315ebcdc37fcd0712b6b5271776a1de8d79f6464d4b9bb6a76b",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120060.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120070.json",
+   "bytes": 13653,
+   "sha256": "6ceb60328b76ccef3e495333e87578adc3d60d1a5e7988eae4906f6576b4d96e",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120070.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120080.json",
+   "bytes": 11645,
+   "sha256": "c1ee39b5e04107519faef6f4d3b41c12082d437deb3e8c3245e4a8a807bd739d",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120080.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120090.json",
+   "bytes": 14871,
+   "sha256": "a7aaf6d0c2cbf970b9dc0822bb69338fd06c2fa9dce5224150963e2ec6293aab",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120090.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120100.json",
+   "bytes": 12517,
+   "sha256": "829ff2db459dce84b3a0d8849d88f0230d8c8cbd1a1a01cd54a9eaf3f7b88025",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120100.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120110.json",
+   "bytes": 12037,
+   "sha256": "0c3e0d1bb134b78a24e2c5b1799933feb0d7b9b92daac9d692de3b867daf83b5",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120110.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120120.json",
+   "bytes": 12918,
+   "sha256": "e3f1e2eacdd51f1abf73ce11186888d1c1d330de448bef53ccae457b1a9fd454",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120120.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120130.json",
+   "bytes": 14871,
+   "sha256": "5b22e97be654212ca0a51bf223753d9d3840f76d5fea476327cd5f0ea7a552e8",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120130.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120140.json",
+   "bytes": 13746,
+   "sha256": "f7822ef42da514082dd4df6a105dafa3b32177f3d7bd80a2e54804be982ad2b1",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120140.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120150.json",
+   "bytes": 13754,
+   "sha256": "42b585410f6c33c28b94bc8ed1099c60c14cfce6418f3b92ab0b8ea7c8c4e221",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120150.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120160.json",
+   "bytes": 13730,
+   "sha256": "5d0786796b08f28d269eeff404a6d9fc7b94e6b853b59e6ba699b97d7ee2561b",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120160.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120170.json",
+   "bytes": 13743,
+   "sha256": "b627fe36794e430878aaad4dd65c14a519cef2997e4ee895b50d6b52a0e3cc89",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120170.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0012/episode_00120180.json",
+   "bytes": 13639,
+   "sha256": "a546bc5068e7616cd02ec9c8fdb19fa84aeb59c0cf6d978a6969b21cb1245e11",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0012/episode_00120180.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0025/episode_00250020.json",
+   "bytes": 13663,
+   "sha256": "0a98b71441ae316275a9e2e6b92a6de85f1d22dd7d7d444b3a094340e1948f60",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0025/episode_00250020.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0025/episode_00250030.json",
+   "bytes": 13675,
+   "sha256": "c8ae3ec2b3377d47b74800768a7bb686053c63ddac809595c1ffd1eeedf9e8ce",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0025/episode_00250030.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0025/episode_00250040.json",
+   "bytes": 13673,
+   "sha256": "05c3e164bb59278e22bb4fabcbd6bc0fd67a4d10a4f7a542cf75b36c9e8d8f9b",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0025/episode_00250040.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0025/episode_00250050.json",
+   "bytes": 13659,
+   "sha256": "bd4b4c28e7dca8d0852498436e234c891428491998cf350c437dd8d67b0a1232",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0025/episode_00250050.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0025/episode_00250080.json",
+   "bytes": 13675,
+   "sha256": "149c7087d79dee24e5d4a708e47ae042e8fdfe57ba1e9d0e0298837c31fbbcfb",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0025/episode_00250080.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0025/episode_00250090.json",
+   "bytes": 13669,
+   "sha256": "012f82a125cec4ab1cbeeb2c9f323d410120222fc997d7879c94af0969b82c22",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0025/episode_00250090.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0025/episode_00250100.json",
+   "bytes": 13681,
+   "sha256": "b95e1bff22eca8cbc7f3a21c58eaa346b7f859b56e8ed2af229ee64f0082b1e1",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0025/episode_00250100.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0025/episode_00250110.json",
+   "bytes": 13669,
+   "sha256": "cbaf90823742ed2e9c31f7c35e20d871eda96033ff630418c05bf776ac495031",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0025/episode_00250110.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0025/episode_00250120.json",
+   "bytes": 13659,
+   "sha256": "3ede365ca91b4b8b313537c9c729c649f196642259a6278764f19567afc1653a",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0025/episode_00250120.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0025/episode_00250130.json",
+   "bytes": 13264,
+   "sha256": "8fd515a1cc63cf4b8c120ca72b59abc9bc87346177ec819317ba25d39c4e1101",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0025/episode_00250130.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670010.json",
+   "bytes": 8953,
+   "sha256": "5d7f1f283bd734b8e6262269e37c8e3d6038df7210b405e004b2e1b642eb67ba",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670010.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670020.json",
+   "bytes": 8951,
+   "sha256": "cc37b8bdb5d91ebeec75c5558eeb22cbf65e956b8786411763866bb3ca5b1ae6",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670020.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670030.json",
+   "bytes": 8953,
+   "sha256": "4e8b1201bae4000dc568ffabebec3c55b77baf457eb5f786856d71890e910382",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670030.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670040.json",
+   "bytes": 8953,
+   "sha256": "2eb658cdb973d0776df7ab09e62021d80307c01f45d1ae31efcba70d28e1ffaf",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670040.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670050.json",
+   "bytes": 9383,
+   "sha256": "ffdc88093e04e8b8133cac2bfda15b0ea648770c82c028b130d373756139fa8c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670050.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670070.json",
+   "bytes": 8953,
+   "sha256": "4e5f6a8700d49d034952a41b564523cd46f89682f617f3908ff344f56f5891f1",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670070.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670080.json",
+   "bytes": 8953,
+   "sha256": "4d1463a6ea061755310ef98861334233223feb617cd7273f21af5386405454c7",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670080.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670100.json",
+   "bytes": 8953,
+   "sha256": "77c16e6268cb33cbecaf88c1a3cdadc44f327239884ad7be3e410c0a9b6ea2ab",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670100.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670110.json",
+   "bytes": 8953,
+   "sha256": "e08f6b4871c3252b5f9f6cbfea6a2e7551b2e58cd2ee0a397bd22a35790fedb3",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670110.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670150.json",
+   "bytes": 8953,
+   "sha256": "0c031511812249a0cb8a60aa6909b55ef8790cc14271008b5b5b31acfd9626e5",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670150.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670180.json",
+   "bytes": 8953,
+   "sha256": "b132090b73b6e41834df5443f2229cf136cc8b352d5b9b970c911c7bbbacbce4",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670180.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670190.json",
+   "bytes": 8953,
+   "sha256": "10ae58f7e81457939f626786074e563ffa37a16c878d5a7db9a40b01bc5b5380",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670190.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670200.json",
+   "bytes": 8953,
+   "sha256": "bc4fbef70b850dd148b97b3d8b49eb66b571e209c0a17ee7d596ba7feb160159",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670200.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670210.json",
+   "bytes": 8953,
+   "sha256": "5cee6d50f50fbc7e51680324804a699bfe2f00cec8fadec051dabea7593c1126",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670210.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0067/episode_00670220.json",
+   "bytes": 8953,
+   "sha256": "c8a0bd0963dfcafa8a8c64df4a2a10c392dcbd709c16f2dac0d191c23f3c7e56",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0067/episode_00670220.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700050.json",
+   "bytes": 6869,
+   "sha256": "73ad580cd14f2c5bd5cca5858ed10c0f8fe3f75ebc2d8b1b10b97726667adcd2",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700050.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700060.json",
+   "bytes": 7720,
+   "sha256": "dc614992c66e93771f2dd23b491c392484160d71b28ff629ef9462c045041427",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700060.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700070.json",
+   "bytes": 6864,
+   "sha256": "cec260253bd4fbc82e66a3eab5d260525154846e7f933ec89d6102c7dab29c6a",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700070.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700110.json",
+   "bytes": 6864,
+   "sha256": "9284f9c2f5633dff0372992e85aa8fe0801f4bb0c2344d72e35e930212d1d10f",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700110.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700120.json",
+   "bytes": 6864,
+   "sha256": "f112b0fc019239c83012c36bf889e6d85ca9bf408edac1cdde5c84fc1b5b8ea5",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700120.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700140.json",
+   "bytes": 7733,
+   "sha256": "c612b40bf3637369e3549e4056f37582e0d32cf67d60d4f0c928c1034cded723",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700140.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700150.json",
+   "bytes": 8169,
+   "sha256": "604dd7ff02adcb0c76e1fa6eaf07c7d74d459994ddac2e4ed2c74ef1227dcf24",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700150.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700160.json",
+   "bytes": 6864,
+   "sha256": "efb98ac01a57602f10a4dec27c16d7c32b9ef0c1931a70a1a43cb7aace98d394",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700160.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700170.json",
+   "bytes": 6864,
+   "sha256": "9da49ffc62536938a65ee63217ed0d8ddae88b14d0cfbe0d63c0b01203405f2a",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700170.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700180.json",
+   "bytes": 6864,
+   "sha256": "d06bfb6926fc5650cf96527b47d746e5c28a80d64d16748a4727cf624f8c088b",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700180.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700200.json",
+   "bytes": 8173,
+   "sha256": "df01eeb2b2c64e18645b30088be8ffa884050709695ef2fd81a2f5f21a40a223",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700200.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700220.json",
+   "bytes": 6864,
+   "sha256": "6977724de127f5510ecab7f883d35476a876d78726956d25a9785e628b7627d3",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700220.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700230.json",
+   "bytes": 6864,
+   "sha256": "9a4910c961ca2604136a45655863e295c0f8e8f1686fa96810a42da1d4be758e",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700230.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700250.json",
+   "bytes": 8167,
+   "sha256": "bad7f8048bb180c7b4d7035fc645d5b41667c3fcaff1fc7006e7f79097ed677d",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700250.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700260.json",
+   "bytes": 6864,
+   "sha256": "5041b7343625a39fe29a38a2c8e167b3c4d1f6ec3b6a39422257b992e00af77c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700260.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700280.json",
+   "bytes": 6864,
+   "sha256": "fbed48bf879827db1f59a597f6810f465f4e07668ca98fa6fb3c526bacc45708",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700280.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700290.json",
+   "bytes": 6863,
+   "sha256": "0a42547955194b31092902d631cc96117257fe94865185e26c21d3111308804f",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700290.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700300.json",
+   "bytes": 6869,
+   "sha256": "e41a7082e69463ad7f0ba81abda7be9ff30c79cb67a33d65bc4ac83a6b553694",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700300.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700310.json",
+   "bytes": 7720,
+   "sha256": "96ea9b742b6ebd06a080678e1448ec8a466c12fafb1d343faf56c28556990a54",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700310.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700340.json",
+   "bytes": 8170,
+   "sha256": "be0a14713a3e8969d534639ec86ab7cee3e3d0a319f22d4f2d9eeabebe798a7b",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700340.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700370.json",
+   "bytes": 8165,
+   "sha256": "40297051b37fa152d23374424b5411400b19bd5cb22a12b2d186895505a29c8d",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700370.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700380.json",
+   "bytes": 8167,
+   "sha256": "b633d9271cde1264dbc3784a71bca39d8556ad28fc86dbf8e73a05520691bb33",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700380.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0070/episode_00700390.json",
+   "bytes": 7720,
+   "sha256": "25a907ad5c567f9f40f549ab41aee4666703f6d77f507faeaeda09c018d48e03",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0070/episode_00700390.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0095/episode_00950010.json",
+   "bytes": 24559,
+   "sha256": "0fa97758a50c9e84cd69b74f489fcc7f2c26e134599635bf21ebfa018c68ce56",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0095/episode_00950010.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0095/episode_00950050.json",
+   "bytes": 24963,
+   "sha256": "6b680f222cc296e5bd1d1284622875a13eec29bf9ecd8f649b6fb37e143bed5f",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0095/episode_00950050.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0095/episode_00950070.json",
+   "bytes": 22975,
+   "sha256": "dd08a1d3d8b925be49d2a3d13e95fb837f74ad1e98aae84bc7d2a4cd105a108a",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0095/episode_00950070.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0095/episode_00950080.json",
+   "bytes": 24401,
+   "sha256": "824c01bcd12afb80a240e8c550dcffd8b95070ab3fa2fa7f13da6e857bf859f0",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0095/episode_00950080.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0095/episode_00950110.json",
+   "bytes": 23414,
+   "sha256": "b141929ac642c4a00b2703ae0ee2121f152d8eeabf1b2a05bfde2fbb2a3cfc21",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0095/episode_00950110.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0095/episode_00950120.json",
+   "bytes": 24561,
+   "sha256": "f26326daec15f3c7e83d4fa2f32a3ad37f74592c2f4e4523a1a065371e654ae0",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0095/episode_00950120.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0095/episode_00950140.json",
+   "bytes": 22931,
+   "sha256": "e81a97adc735b3cf372b65c6d022787ff79bf7c121deb6b34514bf97c4bac1a0",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0095/episode_00950140.json"
+  },
+  {
+   "path": "raw/demos/annotations/task-0095/episode_00950160.json",
+   "bytes": 23918,
+   "sha256": "f376929e2956e4de2025c0a47bbda950f524d4391b657ef8f66ace034191540f",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0095/episode_00950160.json"
+  },
+  {
+   "path": "raw/demos/data/chunk-002/file-000.parquet",
+   "bytes": 81509286,
+   "sha256": "7db236240620390998cd8a7a5d418c0909ef0d7076ee267dcf987e67e019ca72",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/data/chunk-002/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/data/chunk-011/file-000.parquet",
+   "bytes": 81640679,
+   "sha256": "803f406ba5cf31562cbb54864299a1cdebc165263a44fab9d938db0ab38337c6",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/data/chunk-011/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/data/chunk-025/file-000.parquet",
+   "bytes": 80754048,
+   "sha256": "6ce7af4f0b91a803efa3cec8c06be6998c0d2939a6fd30a2fd35d7a4cb872053",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/data/chunk-025/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/data/chunk-067/file-000.parquet",
+   "bytes": 80747559,
+   "sha256": "2dc15a1d63f94ecc430127fef090656809c10a84feca2108460092068b01725e",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/data/chunk-067/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/data/chunk-070/file-000.parquet",
+   "bytes": 80702266,
+   "sha256": "af023b4c5164e8914b91eb9fb93d42c1ba0c3ba42069085cf9932bba744f9e81",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/data/chunk-070/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/meta/episodes/chunk-002/file-000.parquet",
+   "bytes": 59197,
+   "sha256": "6b6bc66e85cc871c149471c84cb2b3ef5bf10b24be50335c7e5b46eaa6219d72",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/meta/episodes/chunk-002/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/meta/episodes/chunk-011/file-000.parquet",
+   "bytes": 59043,
+   "sha256": "1dff7fd3c6fe406813e7eabd0706f08af67e1f0b4380ed7c82131b2521b4e331",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/meta/episodes/chunk-011/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/meta/episodes/chunk-012/file-000.parquet",
+   "bytes": 59219,
+   "sha256": "91b53e17956ce772f0daf4bed78793799b663edb0c2c84fcb708ea99465b1855",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/meta/episodes/chunk-012/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/meta/episodes/chunk-025/file-000.parquet",
+   "bytes": 58878,
+   "sha256": "e83a59055e4a0e64bf6443c43b32b5356a6b5706d1a2a0d8763dc710d37fe3aa",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/meta/episodes/chunk-025/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/meta/episodes/chunk-067/file-000.parquet",
+   "bytes": 59281,
+   "sha256": "b82b5ef486f527801a2f812b2cbbaf7f40f8c59988b51b3eaf874de15951d8be",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/meta/episodes/chunk-067/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/meta/episodes/chunk-070/file-000.parquet",
+   "bytes": 59012,
+   "sha256": "c5a5f2b4830cb6292c33c1fc29eb357d68154ebbd3208d271901e880138eb3d4",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/meta/episodes/chunk-070/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/meta/episodes/chunk-095/file-000.parquet",
+   "bytes": 58687,
+   "sha256": "a8d00b4f42fa644adda19f1f9300f84a14b1d351d2716e76b8b7c6049816a13c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/meta/episodes/chunk-095/file-000.parquet"
+  },
+  {
+   "path": "raw/demos/meta/info.json",
+   "bytes": 8978,
+   "sha256": "24c77f7a984bcee775e666203881a946b11a899f524fbc2405922b2109757874",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/meta/info.json"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-002/file-000.mp4",
+   "bytes": 176208640,
+   "sha256": "9240b70d2c9b2e8ce784377bd1efbdedb52e91140a94cc54cdcfcd4e7e9c7f9c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-002/file-000.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-002/file-001.mp4",
+   "bytes": 160065911,
+   "sha256": "d99cfedaf35f25ff1e3bd4c651955d6ebc8e916f72cdbdace21b74d0ecf335e4",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-002/file-001.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-002/file-002.mp4",
+   "bytes": 145273365,
+   "sha256": "3ad3753721830a449507b301874d49fdc6806c8a202ce9482119320e06072b85",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-002/file-002.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-002/file-003.mp4",
+   "bytes": 134612939,
+   "sha256": "1af359b556f95e74f90e5e265809daf12bf27e9ebeff732b8f485f138303a398",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-002/file-003.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-011/file-000.mp4",
+   "bytes": 185867047,
+   "sha256": "1fbe7553d16848d52dc426cf8f80d434f4f5e25297689f7a76d308820f99d917",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-011/file-000.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-011/file-001.mp4",
+   "bytes": 170079163,
+   "sha256": "154f4e7553b2d2855a7e3cd404f45682934325a9a8044ce0aa91860ae722afbd",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-011/file-001.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-011/file-002.mp4",
+   "bytes": 184721471,
+   "sha256": "9a4c01c6af43360c802b4afa8a9fb9ff51ba4f3da64738d32bf1d413fcee1f44",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-011/file-002.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-025/file-000.mp4",
+   "bytes": 204945751,
+   "sha256": "2ebaa7b8a588ac865f1df11ff3708be90821540e69368c7fb9d755745b72364c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-025/file-000.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-025/file-001.mp4",
+   "bytes": 181123644,
+   "sha256": "4ee944c6bbaf73f8c9b6453a0db5da758ec3c4ed607fa26f802507512c76d081",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-025/file-001.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-025/file-002.mp4",
+   "bytes": 205342448,
+   "sha256": "3196c6c2711c2a13444718acd3fe3acc26067d4678c9d96ef98a7d021606e153",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-025/file-002.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-025/file-003.mp4",
+   "bytes": 206084785,
+   "sha256": "622c949e458a6679cb9cef01f8b54d33c96a16ea9b99ff331d47d34eaf102f4c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-025/file-003.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-067/file-000.mp4",
+   "bytes": 188011309,
+   "sha256": "f48ff4b9b874facb75dcb698dcb3ba4546492b46ad8b51a68b1854d36046b0b2",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-067/file-000.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-067/file-001.mp4",
+   "bytes": 207003322,
+   "sha256": "105c3d9538d39fbed0746c50e2bc06059961ab3cdf00e085602f8e89ac7496e2",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-067/file-001.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-070/file-000.mp4",
+   "bytes": 158906693,
+   "sha256": "73bb4f4f49a05001d8996df6f27effc411dd515ab2d7ada1a628ab472dbac4d7",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-070/file-000.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-070/file-001.mp4",
+   "bytes": 185882152,
+   "sha256": "a7dc58bd12f8fc8397937daf442b6556c92d8725d69ab58c230436e6ff7f59f4",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-070/file-001.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.rgb.zed_link_camera_0/chunk-002/file-000.mp4",
+   "bytes": 181142362,
+   "sha256": "b97b0be7d0c5700d5d8369d1a22488fe4b4956d0c91d424ac074fd26022e95b5",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.rgb.zed_link_camera_0/chunk-002/file-000.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.rgb.zed_link_camera_0/chunk-002/file-001.mp4",
+   "bytes": 190328392,
+   "sha256": "92a256bd5a92d18363edf5cbe7e94c3a58256f863a71e05616668e8286d5bb3f",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.rgb.zed_link_camera_0/chunk-002/file-001.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.rgb.zed_link_camera_0/chunk-011/file-000.mp4",
+   "bytes": 191908089,
+   "sha256": "565c3ed40230e1b3228a679fa01db38534119636f8eda922c1d10b1e2850e3bc",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.rgb.zed_link_camera_0/chunk-011/file-000.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.rgb.zed_link_camera_0/chunk-011/file-001.mp4",
+   "bytes": 184358402,
+   "sha256": "9502180c83124670cf97b68e0bdba9b266aabdbc80f35246cb0a51d769214bc8",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.rgb.zed_link_camera_0/chunk-011/file-001.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.rgb.zed_link_camera_0/chunk-025/file-000.mp4",
+   "bytes": 198267651,
+   "sha256": "7d31d8ed49873c274493795da7ff34de0c583c5fcf74490880fe23f1fc39df3a",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.rgb.zed_link_camera_0/chunk-025/file-000.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.rgb.zed_link_camera_0/chunk-025/file-001.mp4",
+   "bytes": 195170605,
+   "sha256": "7b404f50250ef28bc7acc32a86669747af29c385afe7cbc5684c543ae5af03ec",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.rgb.zed_link_camera_0/chunk-025/file-001.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.rgb.zed_link_camera_0/chunk-067/file-000.mp4",
+   "bytes": 198038222,
+   "sha256": "d1bb8fe781da071a441184f99e223b40f2c4d45973c3724bc2b5c1c7891a576c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.rgb.zed_link_camera_0/chunk-067/file-000.mp4"
+  },
+  {
+   "path": "raw/demos/videos/observation.rgb.zed_link_camera_0/chunk-070/file-000.mp4",
+   "bytes": 204709054,
+   "sha256": "422eead5ea5a21bf73aac779e2b4fd331cbc61e426c8ffd06f3c41f8005f5bd9",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.rgb.zed_link_camera_0/chunk-070/file-000.mp4"
+  },
+  {
+   "path": "raw/rawdata/task-0002/episode_00020010.hdf5",
+   "bytes": 46880575,
+   "sha256": "05603b661525fd6b3b3060852c5bb7b0304dc5c2a82239fe0eb0836e949da384",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0002/episode_00020010.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0002/episode_00020020.hdf5",
+   "bytes": 47107540,
+   "sha256": "ac324718a8d935978e1fe9ef1493f0a54b5f3d6d755abd966930ae475b9ec5a5",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0002/episode_00020020.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0002/episode_00020030.hdf5",
+   "bytes": 39876958,
+   "sha256": "3a8fdde46c33a210c924b87d0d990ce533d72664a0229282476f4ced46b0d50b",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0002/episode_00020030.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0002/episode_00020040.hdf5",
+   "bytes": 39839820,
+   "sha256": "bca3b871741b9d923dbb3ceb37082642db18859d900988141b4dd59ce8402bf4",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0002/episode_00020040.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0002/episode_00020050.hdf5",
+   "bytes": 55217984,
+   "sha256": "3415c21bf42b174023b740a6cb65efe4c8e3adec1fc659d1451378708b5464bd",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0002/episode_00020050.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0002/episode_00020060.hdf5",
+   "bytes": 45218799,
+   "sha256": "74e5f5c1687780cb3a672e50ba7d0e0bf129bdec116a32cf56ccd1d6db70a54c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0002/episode_00020060.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0002/episode_00020070.hdf5",
+   "bytes": 103966772,
+   "sha256": "0df7f9b88bfd810c95e690ccd3f82938fed25edefd19ffbd7d70cac7786541ba",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0002/episode_00020070.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0002/episode_00020080.hdf5",
+   "bytes": 45086435,
+   "sha256": "2962dbc5fafe6695dccee781d77d35b9c9f41407698332ef5481044793773152",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0002/episode_00020080.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0011/episode_00110010.hdf5",
+   "bytes": 53726824,
+   "sha256": "cd9d1d54dec6b5780114f4d53f54fe72a96dafe01c40d060a298815b277ac6e0",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0011/episode_00110010.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0011/episode_00110020.hdf5",
+   "bytes": 60973116,
+   "sha256": "cbbf57ecc7c6df9dbe05e52ab28da10626cc8f2cab33854eea64aff674848f2d",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0011/episode_00110020.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0011/episode_00110030.hdf5",
+   "bytes": 83102353,
+   "sha256": "13e334bbea6c11718e82263e0080bb8e7a29638695c388839fcf3450f9fa2bb0",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0011/episode_00110030.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0011/episode_00110040.hdf5",
+   "bytes": 54287552,
+   "sha256": "f64918587126891f300bc4210d0e52cbab4ef5ad51fb0a56b013e8de88926245",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0011/episode_00110040.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0011/episode_00110050.hdf5",
+   "bytes": 73402850,
+   "sha256": "4a1d096334ef5a756d94684c5c09e06ed7563b23c37b1848fb747f29d4e7a15f",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0011/episode_00110050.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0011/episode_00110060.hdf5",
+   "bytes": 61068446,
+   "sha256": "2324cbeb7fdb3fe5e5d5029aef53676e7664e88a68f9a850745761e93b242399",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0011/episode_00110060.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0011/episode_00110070.hdf5",
+   "bytes": 71233534,
+   "sha256": "55adf5ae09b674a868ba602bc98f86e9996177746d83af345edcb0abf70b8de1",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0011/episode_00110070.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0011/episode_00110080.hdf5",
+   "bytes": 47353278,
+   "sha256": "ffdcc7789be8c2aef346be0057e85a0eaada446ef73445477903c847d1ca39c3",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0011/episode_00110080.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0025/episode_00250020.hdf5",
+   "bytes": 73902949,
+   "sha256": "110e80e536dd1668c35d7d956e42371cfde71521a188c27b5dc9ca2931db188a",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0025/episode_00250020.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0025/episode_00250030.hdf5",
+   "bytes": 75379169,
+   "sha256": "e5d531c6deced913023adaf42f4fb43461051d2e702afa99b231bea103d867d9",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0025/episode_00250030.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0025/episode_00250040.hdf5",
+   "bytes": 49844056,
+   "sha256": "edef096a929e80ae1396025a193b7f335c7e5be86a6bcc826c860757d741a6a9",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0025/episode_00250040.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0025/episode_00250050.hdf5",
+   "bytes": 47618926,
+   "sha256": "b9cf830f06a72b673e119c0089f878df654ea73a7beb529487ae09d84c601794",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0025/episode_00250050.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0025/episode_00250080.hdf5",
+   "bytes": 52814380,
+   "sha256": "b9c1d29c37e2bafaf28fd26c38c8b87aff81a47db053db312431edd12dd41f26",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0025/episode_00250080.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0025/episode_00250090.hdf5",
+   "bytes": 49665493,
+   "sha256": "3c3ab9de5a27420213b301638790c6e54f03921bd333bd93b2381008ff111685",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0025/episode_00250090.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0025/episode_00250100.hdf5",
+   "bytes": 106118544,
+   "sha256": "814b7f631990c5deea6dff81b86768a687e88e00bd7ef287803cba3b2b4b2f9d",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0025/episode_00250100.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0025/episode_00250110.hdf5",
+   "bytes": 97808385,
+   "sha256": "0819f34c2e3be0fe5e972a7920b9f1f935545f5b9c1a8f2f355b7a0ed979c3d9",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0025/episode_00250110.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0067/episode_00670010.hdf5",
+   "bytes": 48781738,
+   "sha256": "035a2c1b8e7f3235bd1358380c7fbbc52c68c20cc10ad05db20e047f848b9536",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0067/episode_00670010.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0067/episode_00670020.hdf5",
+   "bytes": 41174702,
+   "sha256": "bd01567fb1cba3a17b8b13aface9a63a0036c55d9dd57842d91a468c47a2385c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0067/episode_00670020.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0067/episode_00670030.hdf5",
+   "bytes": 46855010,
+   "sha256": "5528dbd4838d797c7fc4a4219293bbe3491c2953d9d0978d563a351ca9b41f77",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0067/episode_00670030.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0067/episode_00670040.hdf5",
+   "bytes": 48733006,
+   "sha256": "751d7b499dc1c6bff932b16c028d4da19bbdb25cb91bc2f7563eadd4fad0c6ed",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0067/episode_00670040.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0067/episode_00670050.hdf5",
+   "bytes": 44339472,
+   "sha256": "24017dda63a2e1d3713c5b8ad66fc518e7e87f5f01c2193a0e670158f1a0b4c2",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0067/episode_00670050.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0067/episode_00670070.hdf5",
+   "bytes": 38043486,
+   "sha256": "05e4f9ea24ab2c6bcd828de8e0b1a4880358ec1351021347282f8bca19a321c8",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0067/episode_00670070.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0067/episode_00670080.hdf5",
+   "bytes": 42788822,
+   "sha256": "b7acfcd038e50366e53cf504c843b3d08b8afaf07479212905ff9bb891c01b1d",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0067/episode_00670080.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0067/episode_00670100.hdf5",
+   "bytes": 49054589,
+   "sha256": "f8d40886eff3957457f71757d5e8c3c14d41f398bec3352588892043d98a9bbe",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0067/episode_00670100.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0070/episode_00700050.hdf5",
+   "bytes": 40780152,
+   "sha256": "7e4bffe03daa5238644dc7cbd4ebe511e30f2e231ef1af298dea71be85359d06",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0070/episode_00700050.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0070/episode_00700060.hdf5",
+   "bytes": 29224834,
+   "sha256": "c3b6969481b348030b1b665fc642be8a1f81e05c595966517214d4b0968e7900",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0070/episode_00700060.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0070/episode_00700070.hdf5",
+   "bytes": 20568793,
+   "sha256": "bf9d79d5f4ec6ea4a0ba8659c3306bd1ccb2d3d7f887ecb84adedafc6616aee1",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0070/episode_00700070.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0070/episode_00700110.hdf5",
+   "bytes": 53313876,
+   "sha256": "826c8f2e378293b64cc7287c917a7a6eec0a4d1f02d3d80cf6e2b308d05cb620",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0070/episode_00700110.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0070/episode_00700120.hdf5",
+   "bytes": 25951099,
+   "sha256": "b70429e3c2c60107c295b2a1a7b62c429141fbc9c28d69e4f2857980ce419dc1",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0070/episode_00700120.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0070/episode_00700140.hdf5",
+   "bytes": 92122018,
+   "sha256": "c5bbdc61ad6dea587dd4973c769b0809d39efa44cee8b058d2469b234232e41d",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0070/episode_00700140.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0070/episode_00700150.hdf5",
+   "bytes": 40240882,
+   "sha256": "185f6d45271ead4a279ec5ea23737523c595da4b69ebdd8b6091d24ef2897c16",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0070/episode_00700150.hdf5"
+  },
+  {
+   "path": "raw/rawdata/task-0070/episode_00700160.hdf5",
+   "bytes": 20047144,
+   "sha256": "13cb1ba13af458cdd707818dcc333775c34205645727e8bc96fe7b9002776dc1",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0070/episode_00700160.hdf5"
+  }
+ ],
+ "reused_from_pilot_readonly": [
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/info.json",
+   "bytes": 8978,
+   "sha256": "24c77f7a984bcee775e666203881a946b11a899f524fbc2405922b2109757874",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/meta/info.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/meta/episodes/chunk-008/file-000.parquet",
+   "bytes": 59255,
+   "sha256": "80c2ec3648ae467102e6ae1ec87ffab8373a7b9a8a69839225dbca2f5f5702be",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/meta/episodes/chunk-008/file-000.parquet"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/data/chunk-008/file-000.parquet",
+   "bytes": 77966392,
+   "sha256": "c6c70473d27d332609f0447a9c23c3de7a6ad1d643a71014f9f8c2da04203e43",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/data/chunk-008/file-000.parquet"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/videos/observation.rgb.zed_link_camera_0/chunk-008/file-000.mp4",
+   "bytes": 197178731,
+   "sha256": "3714808f32f7bd2e61652dd5ddbf456807b0cc3e78839e9fe523fa43160aac5b",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.rgb.zed_link_camera_0/chunk-008/file-000.mp4"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-008/file-000.mp4",
+   "bytes": 201663662,
+   "sha256": "bbe8a3042834839c44f7b726697ee9d6630c629faad182c45ab2014a44fa7ce8",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-008/file-000.mp4"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/videos/observation.depth_linear.zed_link_camera_0/chunk-008/file-001.mp4",
+   "bytes": 201481338,
+   "sha256": "0df5bf810b56fbb8e7b0b7f043fdd3eb9ea050bf6e2d8451fa1b53e3f90c15bb",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/videos/observation.depth_linear.zed_link_camera_0/chunk-008/file-001.mp4"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/splits.json",
+   "bytes": 217,
+   "sha256": "fa57d52b6cd22e8d206c5392843ffaf44eb4e1a66e77c09efa16498520925299",
+   "source": null
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/annotations/task-0008/episode_00080010.json",
+   "bytes": 10728,
+   "sha256": "682ff9993bdfa8ef25981c2a56ed408749e230fd3b70e1f5ba74b90dd64a742c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0008/episode_00080010.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/annotations/task-0008/episode_00080020.json",
+   "bytes": 10728,
+   "sha256": "e442d0ab0396913e24eac45be61898a7bd74e3dca9efb76680af424565b83874",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0008/episode_00080020.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/annotations/task-0008/episode_00080030.json",
+   "bytes": 9837,
+   "sha256": "1a7c76e8d140bc1eae8815072b5a79dccbaa87e47230d4f39c1bbb41d07729c4",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0008/episode_00080030.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/annotations/task-0008/episode_00080040.json",
+   "bytes": 9848,
+   "sha256": "db2c41da431dcc0538f4948b8f04bae231eb00df3eb21aaf22f06761a99002c6",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0008/episode_00080040.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/annotations/task-0008/episode_00080050.json",
+   "bytes": 9844,
+   "sha256": "7fe238983dbf7b1cdb241ab7f13392488c3ccdf9a1ee37cc7af13944f694ff30",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0008/episode_00080050.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/annotations/task-0008/episode_00080060.json",
+   "bytes": 9834,
+   "sha256": "9da4f2f2c55850e7ce6e852b0c062be89dc7ff006240a537b2249f524052f24d",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0008/episode_00080060.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/annotations/task-0008/episode_00080070.json",
+   "bytes": 9836,
+   "sha256": "4612320b067ad0ed7b5c7200b9848fda18e4dedf9565a4e06998574f30918663",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0008/episode_00080070.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/annotations/task-0008/episode_00080080.json",
+   "bytes": 9838,
+   "sha256": "19ef59eaa1586a64a59b7c7a7fa5d5c8382b36fda2bff06267914b37fc51a759",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0008/episode_00080080.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/annotations/task-0008/episode_00080090.json",
+   "bytes": 10733,
+   "sha256": "855aa8702fb66bd1d1930fb5a3f28a215e409708dd402455b7e7640ab46ccee6",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0008/episode_00080090.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/demos/annotations/task-0008/episode_00080110.json",
+   "bytes": 9858,
+   "sha256": "348d7142f37464baf91d8edef89d4b8306beb1257d52e23c4b357fac1d4658fe",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-demos/resolve/4f50b44796641a4d526a19d9aeadc8aa51e2f2c2/annotations/task-0008/episode_00080110.json"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/raw/episode_00080010.hdf5",
+   "bytes": 23208322,
+   "sha256": "8793942570ab788ccd7cd43a7e78bd037111b674797213d24238c2c9c7cc4ba5",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0008/episode_00080010.hdf5"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/raw/episode_00080020.hdf5",
+   "bytes": 32313721,
+   "sha256": "49d1ad96fe2b19fb19dcde4a3ead061576118e586953c6694180e08af5062c38",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0008/episode_00080020.hdf5"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/raw/episode_00080030.hdf5",
+   "bytes": 27384366,
+   "sha256": "87611e1fa8a10aa471b40d3ef63bd02765f16967d321d88c3c3a2aa6208594c7",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0008/episode_00080030.hdf5"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/raw/episode_00080040.hdf5",
+   "bytes": 98904998,
+   "sha256": "54ffaf845205f2c24ca53274da6116b474f9789e5b7cadd368fee35529670851",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0008/episode_00080040.hdf5"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/raw/episode_00080050.hdf5",
+   "bytes": 73779503,
+   "sha256": "71d69bd77189edee78b264c4761d28509a60eb3487e5801bf29b628a6c962978",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0008/episode_00080050.hdf5"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/raw/episode_00080060.hdf5",
+   "bytes": 35554697,
+   "sha256": "f1e2bf46026d19d99d14a871e4b03876fc2c10f592a0ccb94dad8cb576f8725e",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0008/episode_00080060.hdf5"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/raw/episode_00080070.hdf5",
+   "bytes": 28982693,
+   "sha256": "ad683e7640280461c6d362c8b37ba7399fc60e67da4de37b35b3fb18bcb64a27",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0008/episode_00080070.hdf5"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/raw/episode_00080080.hdf5",
+   "bytes": 35177006,
+   "sha256": "e0cf3c663f6b8ac7a07c7555e7b5a790bd064924b774806db69b2375d531f80c",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0008/episode_00080080.hdf5"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/raw/episode_00080090.hdf5",
+   "bytes": 30601262,
+   "sha256": "aa10539c7db7905702952555bd8592d48a8ae4cea07b74c0a077b2db9f30eb0e",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0008/episode_00080090.hdf5"
+  },
+  {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/predicate_training_pilot/data/raw/episode_00080110.hdf5",
+   "bytes": 77620476,
+   "sha256": "d80d0b34a24e1a79675db1cb21456477d4cda33f15945ee050be644840b1af84",
+   "source": "https://huggingface.co/datasets/behavior-1k/2026-challenge-rawdata/resolve/f9d2901112993d75684223820eec70722806c2c4/task-0008/episode_00080110.hdf5"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "samples.parquet",
+   "bytes": 1457753,
+   "sha256": "5f29bf01025100141d96492e15449d4375b527a7137e688a5f154146c7d15a73"
+  },
+  {
+   "path": "samples_extra.parquet",
+   "bytes": 8973450,
+   "sha256": "d7ba981076991b9216e072e445e60fda0c5c8cf9c88259de8cf00c2900b4ad05"
+  },
+  {
+   "path": "evidence/usd_open_meta_3.7.2rc1.json",
+   "bytes": 8352,
+   "sha256": "0c92eb616d79bed99d3e9f6d1c06b73c15bdd58a4860a1d11b1f2aeb6b675cbb"
+  },
+  {
+   "path": "evidence/usd_open_meta_local3.9.0.json",
+   "bytes": 13566,
+   "sha256": "5949e67090f714d912b27b19f3a92c92bcbaec5093099e1636e4620450226942"
+  }
+ ],
+ "total_downloaded_bytes": 6820623650
+}

@@ -1,0 +1,332 @@
+{
+  "seed": 42,
+  "source": {
+    "index_sha256": "6d530697950dd8fb2bfe2d850ce6b0c23aab4d5999c7acdd5560db0b9c66e541",
+    "joint_limits_sha256": "cc8b191d3f4bfa8682280af796a339eec642b965dd912052b0f82de1c47c0b87",
+    "target": "top_cabinet_tynnnw_1",
+    "joints": [
+      "j_leftdoor",
+      "j_rightdoor"
+    ],
+    "open_fraction": 0.05,
+    "threshold_radians": [
+      0.09599308222807723,
+      0.09599314214920175
+    ],
+    "image_shape_hwc": [
+      128,
+      128,
+      3
+    ]
+  },
+  "splits": {
+    "train": {
+      "n_episodes": 6,
+      "n_frames": 19275,
+      "class_counts": {
+        "left": {
+          "closed": 5242,
+          "open": 14033
+        },
+        "right": {
+          "closed": 3135,
+          "open": 16140
+        }
+      },
+      "episodes": [
+        {
+          "episode_index": 1600,
+          "raw_episode_id": 80010,
+          "task_instance_id": 1,
+          "frames": 2543,
+          "class_counts": {
+            "left": {
+              "closed": 502,
+              "open": 2041
+            },
+            "right": {
+              "closed": 681,
+              "open": 1862
+            }
+          },
+          "raw_transitions": {
+            "left": 2,
+            "right": 4
+          },
+          "frustum_center_frames": 1410,
+          "serialized_frames": 303,
+          "cabinet_limit_sensitive_frames": 2,
+          "image_file": "frames_00080010.npy",
+          "label_file": "labels_00080010.npz",
+          "label_sha256": "99d026a07d42e28df2975986eb47f310a1eeea66d9789234bcdb76dfa97cd17c"
+        },
+        {
+          "episode_index": 1602,
+          "raw_episode_id": 80030,
+          "task_instance_id": 3,
+          "frames": 2931,
+          "class_counts": {
+            "left": {
+              "closed": 879,
+              "open": 2052
+            },
+            "right": {
+              "closed": 626,
+              "open": 2305
+            }
+          },
+          "raw_transitions": {
+            "left": 2,
+            "right": 2
+          },
+          "frustum_center_frames": 1960,
+          "serialized_frames": 458,
+          "cabinet_limit_sensitive_frames": 2,
+          "image_file": "frames_00080030.npy",
+          "label_file": "labels_00080030.npz",
+          "label_sha256": "23b6a0fa3aa7a2cdeb40009550b408e56cf0d795ab54cc019e791921bec79334"
+        },
+        {
+          "episode_index": 1603,
+          "raw_episode_id": 80040,
+          "task_instance_id": 4,
+          "frames": 4345,
+          "class_counts": {
+            "left": {
+              "closed": 1284,
+              "open": 3061
+            },
+            "right": {
+              "closed": 461,
+              "open": 3884
+            }
+          },
+          "raw_transitions": {
+            "left": 2,
+            "right": 2
+          },
+          "frustum_center_frames": 2943,
+          "serialized_frames": 433,
+          "cabinet_limit_sensitive_frames": 12,
+          "image_file": "frames_00080040.npy",
+          "label_file": "labels_00080040.npz",
+          "label_sha256": "43bde542a2de6d6be10500a776dde39f87bc57fdd1d78829ca02bebdc30c9e85"
+        },
+        {
+          "episode_index": 1605,
+          "raw_episode_id": 80060,
+          "task_instance_id": 6,
+          "frames": 3128,
+          "class_counts": {
+            "left": {
+              "closed": 837,
+              "open": 2291
+            },
+            "right": {
+              "closed": 497,
+              "open": 2631
+            }
+          },
+          "raw_transitions": {
+            "left": 2,
+            "right": 2
+          },
+          "frustum_center_frames": 1855,
+          "serialized_frames": 602,
+          "cabinet_limit_sensitive_frames": 9,
+          "image_file": "frames_00080060.npy",
+          "label_file": "labels_00080060.npz",
+          "label_sha256": "46dc15a68044002cb505ff1e7c81b701de80755d51618a466fd97f4ddca0e92f"
+        },
+        {
+          "episode_index": 1606,
+          "raw_episode_id": 80070,
+          "task_instance_id": 7,
+          "frames": 2892,
+          "class_counts": {
+            "left": {
+              "closed": 727,
+              "open": 2165
+            },
+            "right": {
+              "closed": 475,
+              "open": 2417
+            }
+          },
+          "raw_transitions": {
+            "left": 2,
+            "right": 2
+          },
+          "frustum_center_frames": 1722,
+          "serialized_frames": 439,
+          "cabinet_limit_sensitive_frames": 5,
+          "image_file": "frames_00080070.npy",
+          "label_file": "labels_00080070.npz",
+          "label_sha256": "9b94882ab00916b8c74002f0e64a8fd0423867b52b2042ee8a5bdad36d5fb665"
+        },
+        {
+          "episode_index": 1607,
+          "raw_episode_id": 80080,
+          "task_instance_id": 8,
+          "frames": 3436,
+          "class_counts": {
+            "left": {
+              "closed": 1013,
+              "open": 2423
+            },
+            "right": {
+              "closed": 395,
+              "open": 3041
+            }
+          },
+          "raw_transitions": {
+            "left": 2,
+            "right": 2
+          },
+          "frustum_center_frames": 2591,
+          "serialized_frames": 435,
+          "cabinet_limit_sensitive_frames": 3,
+          "image_file": "frames_00080080.npy",
+          "label_file": "labels_00080080.npz",
+          "label_sha256": "e1877340878b4bc64cc721215da34cbef3578047d4df0a6e230191dae83a93d8"
+        }
+      ]
+    },
+    "validation": {
+      "n_episodes": 2,
+      "n_frames": 8711,
+      "class_counts": {
+        "left": {
+          "closed": 2733,
+          "open": 5978
+        },
+        "right": {
+          "closed": 1064,
+          "open": 7647
+        }
+      },
+      "episodes": [
+        {
+          "episode_index": 1604,
+          "raw_episode_id": 80050,
+          "task_instance_id": 5,
+          "frames": 3470,
+          "class_counts": {
+            "left": {
+              "closed": 1109,
+              "open": 2361
+            },
+            "right": {
+              "closed": 552,
+              "open": 2918
+            }
+          },
+          "raw_transitions": {
+            "left": 2,
+            "right": 2
+          },
+          "frustum_center_frames": 2236,
+          "serialized_frames": 356,
+          "cabinet_limit_sensitive_frames": 9,
+          "image_file": "frames_00080050.npy",
+          "label_file": "labels_00080050.npz",
+          "label_sha256": "bb44941a2873796bcf01c23e63683334258350510cc6823509bda9e6a369c972"
+        },
+        {
+          "episode_index": 1609,
+          "raw_episode_id": 80110,
+          "task_instance_id": 11,
+          "frames": 5241,
+          "class_counts": {
+            "left": {
+              "closed": 1624,
+              "open": 3617
+            },
+            "right": {
+              "closed": 512,
+              "open": 4729
+            }
+          },
+          "raw_transitions": {
+            "left": 2,
+            "right": 2
+          },
+          "frustum_center_frames": 4058,
+          "serialized_frames": 672,
+          "cabinet_limit_sensitive_frames": 4,
+          "image_file": "frames_00080110.npy",
+          "label_file": "labels_00080110.npz",
+          "label_sha256": "80fc948f862106e8fd69b7f9bcc2b550a2a6ef54c5ce1ec43ea0b6ec4dcef182"
+        }
+      ]
+    },
+    "test": {
+      "n_episodes": 2,
+      "n_frames": 6130,
+      "class_counts": {
+        "left": {
+          "closed": 1090,
+          "open": 5040
+        },
+        "right": {
+          "closed": 1790,
+          "open": 4340
+        }
+      },
+      "episodes": [
+        {
+          "episode_index": 1601,
+          "raw_episode_id": 80020,
+          "task_instance_id": 2,
+          "frames": 2765,
+          "class_counts": {
+            "left": {
+              "closed": 473,
+              "open": 2292
+            },
+            "right": {
+              "closed": 904,
+              "open": 1861
+            }
+          },
+          "raw_transitions": {
+            "left": 2,
+            "right": 2
+          },
+          "frustum_center_frames": 1853,
+          "serialized_frames": 322,
+          "cabinet_limit_sensitive_frames": 1,
+          "image_file": "frames_00080020.npy",
+          "label_file": "labels_00080020.npz",
+          "label_sha256": "41d803768f7303be7fceb533f67143032a271f41b0d110f9b15e4e3aa86c9dcc"
+        },
+        {
+          "episode_index": 1608,
+          "raw_episode_id": 80090,
+          "task_instance_id": 9,
+          "frames": 3365,
+          "class_counts": {
+            "left": {
+              "closed": 617,
+              "open": 2748
+            },
+            "right": {
+              "closed": 886,
+              "open": 2479
+            }
+          },
+          "raw_transitions": {
+            "left": 2,
+            "right": 2
+          },
+          "frustum_center_frames": 1816,
+          "serialized_frames": 537,
+          "cabinet_limit_sensitive_frames": 4,
+          "image_file": "frames_00080090.npy",
+          "label_file": "labels_00080090.npz",
+          "label_sha256": "6833b1e8253e8b798ceb5f5677d8efbbbde4cd932eb3015a115b4cf81f7813f2"
+        }
+      ]
+    }
+  }
+}

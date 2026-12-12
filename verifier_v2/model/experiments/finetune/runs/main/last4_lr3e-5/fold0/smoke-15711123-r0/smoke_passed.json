@@ -1,0 +1,106 @@
+{
+  "cache_definition": {
+    "encoder_revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+    "image_size": 384,
+    "layout": "uint8 [n,3,384,384] CHW",
+    "max_rows": 0,
+    "n_rows": 62037,
+    "plan_sha256": "cc6ff6bdba7e6593207a81c82ded4ff3e3dc803ef7312e9a286362824d9a913f",
+    "unit_frames": 64
+  },
+  "checks": {
+    "step0_cosine_fp32": {
+      "max_abs_diff": 3.6954879760742188e-06,
+      "mean": 1.0,
+      "min": 0.9999998807907104
+    },
+    "step0_cosine_run_precision": {
+      "max_abs_diff": 0.013536036014556885,
+      "mean": 0.9999960064888,
+      "min": 0.9999768733978271
+    }
+  },
+  "device": "cuda",
+  "eval": {
+    "batch": 64,
+    "img_per_s": 101.12937283676855,
+    "max_reserved_gib_after_eval": 8.3046875,
+    "rows": 256
+  },
+  "gpu": {
+    "capability": [
+      7,
+      5
+    ],
+    "name": "Quadro RTX 5000",
+    "total_gib": 15.55499267578125
+  },
+  "passed": "2026-12-01 20:24:30",
+  "runtime": {
+    "PIL": "11.3.0",
+    "av": "15.1.0",
+    "cuda_available": true,
+    "cudnn": 90701,
+    "gpu": "Quadro RTX 5000",
+    "hostname": "gn-16-26-00",
+    "huggingface_hub": "0.34.4",
+    "numpy": "1.26.0",
+    "pandas": "2.3.3",
+    "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.39",
+    "pyarrow": "25.0.1",
+    "python": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+    "safetensors": "0.8.0",
+    "sentencepiece": "0.2.0",
+    "tokenizers": "0.21.1",
+    "torch": "2.7.0+cu128",
+    "torch_cuda_build": "12.8",
+    "transformers": "4.53.2"
+  },
+  "train": {
+    "amp": true,
+    "batch": 32,
+    "img_per_s_median": 81.9250753144192,
+    "losses": [
+      0.11429236084222794,
+      6.790592193603516,
+      4.291073322296143,
+      5.373063087463379,
+      5.524783611297607,
+      8.080607414245605,
+      4.154961585998535,
+      0.24586984515190125,
+      1.1816484928131104,
+      2.646824359893799,
+      2.003007411956787,
+      0.943623960018158,
+      0.5260553359985352,
+      0.15600521862506866,
+      1.7873554229736328,
+      0.8211065530776978,
+      0.585874080657959,
+      0.4021987318992615,
+      0.38671064376831055,
+      0.5929059982299805,
+      0.5870502591133118,
+      1.1168177127838135,
+      0.6818556785583496,
+      0.5496143102645874,
+      0.5756917595863342,
+      0.4475039839744568,
+      1.5719072818756104,
+      0.31380894780158997,
+      0.255402147769928,
+      1.038401484489441
+    ],
+    "max_allocated_gib": 6.466752529144287,
+    "max_reserved_gib": 7.35546875,
+    "steps": 30,
+    "steps_with_nonfinite_grad": 4
+  },
+  "trainable": {
+    "backbone_params": 35440128,
+    "head_init_from_baseline": true,
+    "n_frozen_layers": 8,
+    "vision_params": 93176064
+  }
+}

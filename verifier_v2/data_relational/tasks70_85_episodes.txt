@@ -1,0 +1,12 @@
+85 raw/rawdata/task-0085/episode_00850010.hdf5
+70 ../data/raw/rawdata/task-0070/episode_00700050.hdf5
+85 raw/rawdata/task-0085/episode_00850050.hdf5
+70 ../data/raw/rawdata/task-0070/episode_00700060.hdf5
+85 raw/rawdata/task-0085/episode_00850060.hdf5
+70 ../data/raw/rawdata/task-0070/episode_00700070.hdf5
+85 raw/rawdata/task-0085/episode_00850070.hdf5
+70 ../data/raw/rawdata/task-0070/episode_00700110.hdf5
+70 ../data/raw/rawdata/task-0070/episode_00700120.hdf5
+70 ../data/raw/rawdata/task-0070/episode_00700140.hdf5
+70 ../data/raw/rawdata/task-0070/episode_00700150.hdf5
+70 ../data/raw/rawdata/task-0070/episode_00700160.hdf5

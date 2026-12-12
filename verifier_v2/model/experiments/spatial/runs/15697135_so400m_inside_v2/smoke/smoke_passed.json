@@ -1,0 +1,124 @@
+{
+  "batch_size_probe": 32,
+  "checks": {
+    "bitwise_repeatable": true,
+    "cell_means_consistent_maxabs": "skipped: 27x27 patches not divisible by 4 (adaptive bins overlap)",
+    "counterparts": {
+      "the carving knife is inside the sink": [
+        null,
+        "the carving knife is not inside the sink"
+      ],
+      "the mango is inside the fridge": [
+        null,
+        "the mango is not inside the fridge"
+      ],
+      "the plate is inside the microwave": [
+        null,
+        "the plate is not inside the microwave"
+      ],
+      "the pomegranate is inside the fridge": [
+        null,
+        "the pomegranate is not inside the fridge"
+      ],
+      "the tupperware is inside the cabinet": [
+        null,
+        "the tupperware is not inside the cabinet"
+      ],
+      "the tupperware is inside the fridge": [
+        null,
+        "the tupperware is not inside the fridge"
+      ]
+    },
+    "cuda_matmul": true,
+    "cuda_total_gib": 15.55499267578125,
+    "fp16_cast_finite": true,
+    "fp16_cast_max_rel_err": 0.00034995711757801473,
+    "grid_absmax": {
+      "grid2x2": 41.650699615478516,
+      "grid4x4": 51.6096076965332
+    },
+    "grid_shapes": {
+      "grid2x2": [
+        8,
+        4,
+        1152
+      ],
+      "grid4x4": [
+        8,
+        16,
+        1152
+      ]
+    },
+    "grids_finite": true,
+    "head_attn_cells_grid2": {
+      "grads_finite": true,
+      "loss": 0.6929705739021301,
+      "seeded_step_bitwise_repeatable": true
+    },
+    "head_attn_cells_grid4": {
+      "grads_finite": true,
+      "loss": 0.6932836174964905,
+      "seeded_step_bitwise_repeatable": true
+    },
+    "head_linear_concat_grid2": {
+      "grads_finite": true,
+      "loss": 0.7518767714500427,
+      "seeded_step_bitwise_repeatable": true
+    },
+    "head_linear_concat_grid4": {
+      "grads_finite": true,
+      "loss": 0.6434616446495056,
+      "seeded_step_bitwise_repeatable": true
+    },
+    "patch_tokens_shape": [
+      8,
+      729,
+      1152
+    ],
+    "pooled_finite": true,
+    "pooled_vs_get_image_features_maxabs": 0.0,
+    "probe_cuda_max_allocated_gib": 6.003321647644043,
+    "probe_cuda_max_reserved_gib": 6.57421875,
+    "probe_ru_maxrss_gib": 4.371128082275391,
+    "probe_seconds": 3.101745843887329,
+    "text_finite": true
+  },
+  "determinism": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "deterministic_algorithms": true,
+    "seed": 0,
+    "tf32": false,
+    "warn_only": false
+  },
+  "determinism_warnings": [],
+  "device": "cuda",
+  "encoder": {
+    "logit_bias": -16.54642105102539,
+    "logit_scale": 4.721466541290283,
+    "model_id": "google/siglip-so400m-patch14-384",
+    "revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3"
+  },
+  "failures": [],
+  "n_samples": 8,
+  "runtime": {
+    "PIL": "11.3.0",
+    "av": "15.1.0",
+    "cuda_available": true,
+    "cudnn": 90701,
+    "gpu": "Quadro RTX 5000",
+    "hostname": "gn-16-30-00",
+    "huggingface_hub": "0.34.4",
+    "numpy": "1.26.0",
+    "pandas": "2.3.3",
+    "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.39",
+    "pyarrow": "25.0.1",
+    "python": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+    "safetensors": "0.8.0",
+    "sentencepiece": "0.2.0",
+    "tokenizers": "0.21.1",
+    "torch": "2.7.0+cu128",
+    "torch_cuda_build": "12.8",
+    "transformers": "4.53.2"
+  },
+  "seconds": 30.79595708847046
+}

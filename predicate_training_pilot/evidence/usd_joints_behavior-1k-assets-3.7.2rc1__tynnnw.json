@@ -1,0 +1,33 @@
+{
+ "asset": "data/asset_versions/behavior-1k-assets-3.7.2rc1__tynnnw.encrypted.usd",
+ "joints": [
+  {
+   "path": "/tynnnw/base_link/j_leftdoor",
+   "name": "j_leftdoor",
+   "type": "PhysicsRevoluteJoint",
+   "physics:lowerLimit": 0.0,
+   "physics:upperLimit": 110.00001525878906,
+   "physics:axis": "Z",
+   "body0": [
+    "/tynnnw/base_link"
+   ],
+   "body1": [
+    "/tynnnw/leftdoor"
+   ]
+  },
+  {
+   "path": "/tynnnw/base_link/j_rightdoor",
+   "name": "j_rightdoor",
+   "type": "PhysicsRevoluteJoint",
+   "physics:lowerLimit": 0.0,
+   "physics:upperLimit": 110.00000762939453,
+   "physics:axis": "Z",
+   "body0": [
+    "/tynnnw/base_link"
+   ],
+   "body1": [
+    "/tynnnw/rightdoor"
+   ]
+  }
+ ]
+}

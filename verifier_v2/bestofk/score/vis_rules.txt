@@ -1,0 +1,43 @@
+srun: job 15798462 queued and waiting for resources
+srun: job 15798462 has been allocated resources
+  print(pd.DataFrame({c: r.groupby("task").apply(lambda g: (g[c] == g.end).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: r.groupby("task").apply(lambda g: (g[c] == g.end).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: r.groupby("task").apply(lambda g: (g[c] == g.end).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: r.groupby("task").apply(lambda g: (g[c] == g.end).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: r.groupby("task").apply(lambda g: (g[c] == g.end).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: r.groupby("task").apply(lambda g: (g[c] == g.end).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: r.groupby("task").apply(lambda g: (g[c] == g.end).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: r.groupby("task").apply(lambda g: (g[c] == g.end).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: r.groupby("task").apply(lambda g: (g[c] == g.end).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: t.groupby("task").apply(lambda g: (g[c] == 1).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: t.groupby("task").apply(lambda g: (g[c] == 1).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: t.groupby("task").apply(lambda g: (g[c] == 1).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: t.groupby("task").apply(lambda g: (g[c] == 1).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: t.groupby("task").apply(lambda g: (g[c] == 1).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: t.groupby("task").apply(lambda g: (g[c] == 1).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: t.groupby("task").apply(lambda g: (g[c] == 1).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: t.groupby("task").apply(lambda g: (g[c] == 1).mean()) for c in cols}).round(3).T.to_string())
+  print(pd.DataFrame({c: t.groupby("task").apply(lambda g: (g[c] == 1).mean()) for c in cols}).round(3).T.to_string())
+fraction of atom-episodes where an ORACLE classifier (simulator truth on the frames the rule reads) gets the end state right
+task            picking_up_toys  picking_up_trash  preparing_lunch_box  turning_on_radio
+lastK1_maj                1.000             1.000                1.000             1.000
+lastvisK1_maj             1.000             1.000                1.000             1.000
+prereg1                   0.896             0.989                0.797             1.000
+lastK3_maj                1.000             0.994                1.000             0.703
+lastvisK3_maj             1.000             0.994                1.000             0.703
+prereg3                   0.896             0.983                0.797             0.703
+lastK10_maj               1.000             0.994                1.000             0.703
+lastvisK10_maj            1.000             0.994                1.000             0.703
+prereg10                  0.896             0.983                0.797             0.703
+
+ same, only atoms TRUE at end (recall of the rule):
+task            picking_up_toys  picking_up_trash  preparing_lunch_box  turning_on_radio
+lastK1_maj                1.000             1.000                 1.00               1.0
+lastvisK1_maj             1.000             1.000                 1.00               1.0
+prereg1                   0.643             0.931                 0.41               1.0
+lastK3_maj                1.000             0.966                 1.00               0.0
+lastvisK3_maj             1.000             0.966                 1.00               0.0
+prereg3                   0.643             0.897                 0.41               0.0
+lastK10_maj               1.000             0.966                 1.00               0.0
+lastvisK10_maj            1.000             0.966                 1.00               0.0
+prereg10                  0.643             0.897                 0.41               0.0

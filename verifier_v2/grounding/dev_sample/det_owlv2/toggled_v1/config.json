@@ -1,0 +1,22 @@
+{
+ "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "prompts": [
+  "fax machine",
+  "microwave",
+  "modem",
+  "radio"
+ ],
+ "frames_sha256": "39946d13c4434d08972111c312dd6ed955565aef61610864a4842f0d8169c9c0",
+ "n_frames": 80,
+ "chunk_frames": 20,
+ "score_floor": 0.01,
+ "top_k": 10,
+ "nms_iou": 0.5,
+ "owl_template": "a photo of a {}",
+ "fp16": false,
+ "samples": {
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/toggled_v1/samples.parquet": "6ef453ca3378100345f6c7af9f3ff8b0ae3fc3abaa8790d9fefe85885c58fb60"
+ },
+ "rows": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/dev_sample/rows_toggled_v1.parquet"
+}

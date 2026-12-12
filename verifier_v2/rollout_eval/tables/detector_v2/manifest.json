@@ -1,0 +1,15 @@
+{
+ "source_table": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/tables/oracle_v2",
+ "cache": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/detections/oracle_v2",
+ "tau": 0.01,
+ "pair_rule": "top1",
+ "n_rows": 296394,
+ "n_no_detection": 30580,
+ "n_detector_missing": 0,
+ "sha256": {
+  "detector_extra.parquet": "e928ad768cf68cd311445c550c1cf3acf625805ec5e526b2c6e960ebae69610f",
+  "episodes.parquet": "96d01215b6f3e57772c79c770fced4f3cd0b9cac2e5a758a7b00c2b9145cdef3",
+  "samples.parquet": "f845a6ad5ce498295eff21ce108e06680996fae2c4fda172104fedba70f6e5e4",
+  "samples_extra.parquet": "16319c938bd6797ff32570b160566377a1e0a108bba9d0402abbfed2fa30c1d1"
+ }
+}

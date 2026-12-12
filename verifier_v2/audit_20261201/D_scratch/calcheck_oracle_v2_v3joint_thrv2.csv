@@ -1,0 +1,20 @@
+predicate,group,method,thr,vis_neg,FPR_v2,FPR_cal,pos,TP_v2,TP_cal,AUROC_raw,AUROC_cal
+inside,clearing_food_from_table_into_fridge,b_start_K20,4.182,752,0.0,0.012,0,0,0,,
+inside,picking_up_trash,b_start_K20,4.182,98842,0.024,0.264,11066,1241,4116,0.704,0.624
+inside,"('clearing_food_from_table_into_fridge', 'clearing_food_from_table_into_fridge_pilot')",b_start_K20,4.182,752,0.0,0.012,0,0,0,,
+inside,"('picking_up_trash', 'picking_up_trash_sel1')",b_start_K20,4.182,20307,0.035,0.493,973,26,290,0.47,0.425
+inside,"('picking_up_trash', 'picking_up_trash_sel2')",b_start_K20,4.182,6580,0.002,0.328,33,0,33,0.902,0.937
+inside,"('picking_up_trash', 'picking_up_trash_sel3')",b_start_K20,4.182,7513,0.024,0.06,2704,686,630,0.859,0.805
+inside,"('picking_up_trash', 'picking_up_trash_sel4')",b_start_K20,4.182,10811,0.042,0.222,0,0,0,,
+inside,"('picking_up_trash', 'picking_up_trash_sel5')",b_start_K20,4.182,13490,0.047,0.146,0,0,0,,
+inside,"('picking_up_trash', 'picking_up_trash_sel6')",b_start_K20,4.182,16972,0.013,0.447,2619,442,1458,0.779,0.604
+inside,"('picking_up_trash', 'picking_up_trash_sel7')",b_start_K20,4.182,12968,0.008,0.075,1444,62,534,0.746,0.797
+inside,"('picking_up_trash', 'picking_up_trash_sel8')",b_start_K20,4.182,10201,0.001,0.051,3293,25,1171,0.698,0.746
+open,clearing_food_from_table_into_fridge,b_start_K20,4.425,195,0.159,0.677,0,0,0,,
+open,"('clearing_food_from_table_into_fridge', 'clearing_food_from_table_into_fridge_pilot')",b_start_K20,4.425,195,0.159,0.677,0,0,0,,
+toggled_on,turning_on_radio,b_start_K3,7.1,17021,0.662,0.144,7,5,0,0.512,0.58
+toggled_on,"('turning_on_radio', 'turning_on_radio_sel1')",b_start_K3,7.1,2058,0.663,0.065,3,3,0,0.674,0.815
+toggled_on,"('turning_on_radio', 'turning_on_radio_sel2')",b_start_K3,7.1,3039,0.663,0.002,2,1,0,0.373,0.408
+toggled_on,"('turning_on_radio', 'turning_on_radio_sel3')",b_start_K3,7.1,4838,0.692,0.252,1,1,0,0.711,0.593
+toggled_on,"('turning_on_radio', 'turning_on_radio_sel4')",b_start_K3,7.1,4102,0.575,0.138,0,0,0,,
+toggled_on,"('turning_on_radio', 'turning_on_radio_sel5')",b_start_K3,7.1,2984,0.734,0.179,1,0,0,0.048,0.661

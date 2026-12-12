@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "cuda_matmul": true,
+    "encoder_forward_bitwise_repeatable": true,
+    "encoder_forward_finite": true,
+    "linear": {
+      "checkpoint_roundtrip_identical": true,
+      "grads_finite": true,
+      "loss": 0.6907752156257629,
+      "params_changed": true,
+      "seeded_step_bitwise_repeatable": true
+    },
+    "mlp": {
+      "checkpoint_roundtrip_identical": true,
+      "grads_finite": true,
+      "loss": 0.6919934749603271,
+      "params_changed": true,
+      "seeded_step_bitwise_repeatable": true
+    }
+  },
+  "determinism": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "deterministic_algorithms": true,
+    "seed": 0,
+    "tf32": false,
+    "warn_only": false
+  },
+  "determinism_warnings": [],
+  "device": "cuda",
+  "encoder": {
+    "logit_bias": -12.933440208435059,
+    "logit_scale": 4.768828868865967,
+    "model_id": "google/siglip-base-patch16-384",
+    "revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+    "tiny_random": false
+  },
+  "failures": [],
+  "label_counts": {
+    "0": 4,
+    "1": 4
+  },
+  "n_samples": 8,
+  "runtime": {
+    "PIL": "11.3.0",
+    "av": "15.1.0",
+    "cuda_available": true,
+    "cudnn": 90701,
+    "gpu": "Quadro RTX 5000",
+    "hostname": "gn-16-26-00",
+    "huggingface_hub": "0.34.4",
+    "numpy": "1.26.0",
+    "pandas": "2.3.3",
+    "platform": "Linux-5.14.0-741.29.1.el9_9.0.1.x86_64-x86_64-with-glibc2.39",
+    "pyarrow": "25.0.1",
+    "python": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+    "safetensors": "0.8.0",
+    "sentencepiece": "0.2.0",
+    "tokenizers": "0.21.1",
+    "torch": "2.7.0+cu128",
+    "torch_cuda_build": "12.8",
+    "transformers": "4.53.2"
+  },
+  "seconds": 37.559054374694824
+}

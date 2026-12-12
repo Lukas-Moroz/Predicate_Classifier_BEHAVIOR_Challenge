@@ -1,0 +1,224 @@
+{
+ "protocol": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/PROTOCOL_V3.md",
+ "rule": "v3_joint rule on the union (DESIGN.md)",
+ "smoke": false,
+ "inputs": {
+  "v3_joint": {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/v3_joint/selection.json",
+   "sha256": "7a3269254c7e3e4354973146e24fd93743ca984c4b1dc25434b79f11cc1e6001"
+  },
+  "siglip-base-p16-384": {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial_loto/runs/siglip-base-p16-384/selection.json",
+   "sha256": "d3528da9d4ad5fda6dfb693beee402698b617c4556fcc6e592abd8ef83080795"
+  },
+  "siglip-so400m-p14-384": {
+   "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial_loto/runs/siglip-so400m-p14-384/selection.json",
+   "sha256": "3a7c49a077923816be483a4ae893bd4d58ff36e03253bed0ed44deddab2a4cee"
+  }
+ },
+ "chosen": {
+  "source": "siglip-so400m-p14-384",
+  "config_id": "GC_mlp64_do0.5_wd0.01_ep20",
+  "config": {
+   "dropout": 0.5,
+   "epochs": 20,
+   "head": "mlp64",
+   "hidden": 64,
+   "id": "GC_mlp64_do0.5_wd0.01_ep20",
+   "input": "GC",
+   "weight_decay": 0.01
+  },
+  "macro_bacc": 0.726832622936782,
+  "macro_auroc": 0.8385545413348804,
+  "thresholds_logit": {
+   "inside": 0.6893146634101868,
+   "open": -4.94966983795166,
+   "toggled_on": -6.521060466766357
+  },
+  "per_predicate": {
+   "inside": {
+    "mean_fold_bacc": 0.700358409996278,
+    "mean_fold_auroc": 0.7742077388629532,
+    "n_folds": 6
+   },
+   "open": {
+    "mean_fold_bacc": 0.7445191062086368,
+    "mean_fold_auroc": 0.885536886565022,
+    "n_folds": 5
+   },
+   "toggled_on": {
+    "mean_fold_bacc": 0.735620352605431,
+    "mean_fold_auroc": 0.8559189985766661,
+    "n_folds": 3
+   }
+  }
+ },
+ "n_tied_primary": 7,
+ "tied_primary": [
+  [
+   "siglip-so400m-p14-384",
+   "G_mlp64_do0.5_wd0.0001_ep20"
+  ],
+  [
+   "siglip-so400m-p14-384",
+   "GC_mlp64_do0.5_wd0.01_ep5"
+  ],
+  [
+   "siglip-so400m-p14-384",
+   "GC_mlp64_do0.5_wd0.0001_ep5"
+  ],
+  [
+   "siglip-so400m-p14-384",
+   "GC_mlp256_do0.5_wd0.01_ep5"
+  ],
+  [
+   "siglip-so400m-p14-384",
+   "GC_mlp64_do0.5_wd0.01_ep20"
+  ],
+  [
+   "siglip-so400m-p14-384",
+   "GC_mlp256_do0.5_wd0.0001_ep5"
+  ],
+  [
+   "siglip-so400m-p14-384",
+   "GC_mlp64_do0.5_wd0.0001_ep20"
+  ]
+ ],
+ "n_tied_after_auroc": 2,
+ "tied_after_auroc": [
+  [
+   "siglip-so400m-p14-384",
+   "GC_mlp64_do0.5_wd0.01_ep20"
+  ],
+  [
+   "siglip-so400m-p14-384",
+   "GC_mlp64_do0.5_wd0.0001_ep20"
+  ]
+ ],
+ "exact_auroc_reading": [
+  "siglip-so400m-p14-384",
+  "GC_mlp64_do0.5_wd0.01_ep20"
+ ],
+ "top20": [
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "G_mlp64_do0.5_wd0.0001_ep20",
+   "macro_bacc": 0.7282837459929126,
+   "macro_auroc": 0.8321442700259314
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp64_do0.5_wd0.01_ep5",
+   "macro_bacc": 0.7277876806729434,
+   "macro_auroc": 0.8201911599412499
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp64_do0.5_wd0.0001_ep5",
+   "macro_bacc": 0.7276170182388059,
+   "macro_auroc": 0.8199369205594866
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp256_do0.5_wd0.01_ep5",
+   "macro_bacc": 0.7269368826672421,
+   "macro_auroc": 0.821676596417396
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp64_do0.5_wd0.01_ep20",
+   "macro_bacc": 0.726832622936782,
+   "macro_auroc": 0.8385545413348804
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp256_do0.5_wd0.0001_ep5",
+   "macro_bacc": 0.7260114980386078,
+   "macro_auroc": 0.8220659545880619
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp64_do0.5_wd0.0001_ep20",
+   "macro_bacc": 0.7247859132561048,
+   "macro_auroc": 0.8357717773362245
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp256_do0.2_wd0.01_ep20",
+   "macro_bacc": 0.7232769198912764,
+   "macro_auroc": 0.8243321229884448
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "G_mlp64_do0.5_wd0.01_ep20",
+   "macro_bacc": 0.7222887241850443,
+   "macro_auroc": 0.8308123109198088
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp256_do0.5_wd0.0001_ep20",
+   "macro_bacc": 0.721414346045568,
+   "macro_auroc": 0.8291466488763977
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp256_do0.5_wd0.01_ep20",
+   "macro_bacc": 0.7210469653073882,
+   "macro_auroc": 0.8323153511865354
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp256_do0.2_wd0.0001_ep20",
+   "macro_bacc": 0.7209791452934956,
+   "macro_auroc": 0.8230868095088207
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp256_do0.2_wd0.01_ep5",
+   "macro_bacc": 0.7209671144638204,
+   "macro_auroc": 0.8201628081165852
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "G_mlp256_do0.5_wd0.0001_ep20",
+   "macro_bacc": 0.7208364048781837,
+   "macro_auroc": 0.8430058121427589
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp256_do0.2_wd0.0001_ep5",
+   "macro_bacc": 0.7199992120140878,
+   "macro_auroc": 0.8202383750650849
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp64_do0.2_wd0.0001_ep5",
+   "macro_bacc": 0.7186188886408486,
+   "macro_auroc": 0.8136586694662791
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_mlp64_do0.2_wd0.01_ep5",
+   "macro_bacc": 0.7183437820198008,
+   "macro_auroc": 0.8143473782126341
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_linear_wd0.0001_ep20",
+   "macro_bacc": 0.7171176791879234,
+   "macro_auroc": 0.7894915237535923
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "GC_linear_wd0.01_ep20",
+   "macro_bacc": 0.7170364049496007,
+   "macro_auroc": 0.7895798070077252
+  },
+  {
+   "source": "siglip-so400m-p14-384",
+   "config_id": "G_mlp64_do0.2_wd0.01_ep20",
+   "macro_bacc": 0.716532661848463,
+   "macro_auroc": 0.8295605141197595
+  }
+ ]
+}

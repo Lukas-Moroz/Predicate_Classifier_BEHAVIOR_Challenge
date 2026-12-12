@@ -1,0 +1,209 @@
+{
+  "absmax_this_invocation": {
+    "global": 7.801408290863037,
+    "grid2x2": 26.375,
+    "grid4x4": 32.3125
+  },
+  "config": {
+    "batch_size": 8,
+    "chunk_units": 4,
+    "determinism": "strict",
+    "device": "cpu",
+    "encoder_json": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/runs/cpu_verify_20261130-202939/B_open_hard/code/ENCODER.json",
+    "feature_root": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/features",
+    "fp16_autocast": false,
+    "log_every": 2000,
+    "max_per_split": 0,
+    "num_threads": 10,
+    "print_dir": false,
+    "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet",
+    "seed": 0,
+    "stride": 1,
+    "subset": 40,
+    "tiny_random": false,
+    "unit_frames": 512,
+    "workers": 2
+  },
+  "counterpart_ext_texts": [
+    "the cabinet is closed",
+    "the fridge is closed",
+    "the microwave is closed"
+  ],
+  "counterpart_texts": [
+    "the cabinet is closed",
+    "the fridge is closed",
+    "the microwave is closed"
+  ],
+  "data_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet",
+  "data_sha256": "9fef69e4b599e89256345f590bc2cd389524e19da204ce9c15c48adb2637164f",
+  "definition": {
+    "arrays": {
+      "global": "global.npy float32 (N, D)",
+      "grid2x2": "grid2x2.npy float16 (N, 4, Dv)",
+      "grid4x4": "grid4x4.npy float16 (N, 16, Dv)"
+    },
+    "chunk_units": 4,
+    "data_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet",
+    "data_sha256": "9fef69e4b599e89256345f590bc2cd389524e19da204ce9c15c48adb2637164f",
+    "dims": {
+      "D": 768,
+      "Dv": 768,
+      "patch_grid": 24
+    },
+    "encoder": {
+      "model_id": "google/siglip-base-patch16-384",
+      "revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+      "sha256": {
+        ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+        "README.md": "a1ea3e03026b4071058bee78858cc252da335bd6461ce6faab2514d2fad01af8",
+        "config.json": "bd23a8a92607ff1ebdd84b625772246d9b0160d0a7f4b63bde2bd3ae1baa21de",
+        "model.safetensors": "f273e98edc393ec5ffea71518b0c9ab4b0e8dd2be43affb22d49ff659fb28605",
+        "preprocessor_config.json": "f59da2f87c3cd079bd4f8f3037e81b277c60c498e279a8020331f67a5a3157e8",
+        "special_tokens_map.json": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+        "spiece.model": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+        "tokenizer.json": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+        "tokenizer_config.json": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb"
+      }
+    },
+    "encoder_tag": "siglip-base-p16-384",
+    "format_version": 1,
+    "fp16_autocast": false,
+    "grids": [
+      2,
+      4
+    ],
+    "n_chunks": 3,
+    "n_units": 9,
+    "sample_ids_sha256": "9746a72c0773c3373f13d2a96ca27727bb92e771d4f974baea4eb265d6e318d6",
+    "selection": {
+      "max_per_split": 0,
+      "rows_in_table": 94753,
+      "rows_selected": 40,
+      "seed": 0,
+      "stride": 1,
+      "subset": 40
+    },
+    "tiny_random": false,
+    "unit_frames": 512
+  },
+  "determinism": {
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "deterministic_algorithms": true,
+    "seed": 0,
+    "tf32": false,
+    "warn_only": false
+  },
+  "encoder": {
+    "attention": "eager",
+    "class": "SiglipModel",
+    "encoder_json_sha256": "4aee3376413e21a436d117fda7e1db4573cb124246e7aa7d6e58ea5c1d48dbf5",
+    "image_embedding": "SiglipModel.get_image_features (attention-pooled, pre-normalisation)",
+    "logit_bias": -12.933440208435059,
+    "logit_scale": 4.768828868865967,
+    "model_id": "google/siglip-base-patch16-384",
+    "precision": "float32",
+    "processor": {
+      "_processor_class": "SiglipProcessor",
+      "do_convert_rgb": null,
+      "do_normalize": true,
+      "do_rescale": true,
+      "do_resize": true,
+      "image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "image_processor_type": "SiglipImageProcessor",
+      "image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "resample": 3,
+      "rescale_factor": 0.00392156862745098,
+      "size": {
+        "height": 384,
+        "width": 384
+      }
+    },
+    "revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+    "sha256": {
+      ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "README.md": "a1ea3e03026b4071058bee78858cc252da335bd6461ce6faab2514d2fad01af8",
+      "config.json": "bd23a8a92607ff1ebdd84b625772246d9b0160d0a7f4b63bde2bd3ae1baa21de",
+      "model.safetensors": "f273e98edc393ec5ffea71518b0c9ab4b0e8dd2be43affb22d49ff659fb28605",
+      "preprocessor_config.json": "f59da2f87c3cd079bd4f8f3037e81b277c60c498e279a8020331f67a5a3157e8",
+      "special_tokens_map.json": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+      "spiece.model": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+      "tokenizer.json": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+      "tokenizer_config.json": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb"
+    },
+    "snapshot_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/encoder/hf_cache/hub/models--google--siglip-base-patch16-384/snapshots/41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+    "text_embedding": "SiglipModel.get_text_features (padding=max_length, max_length=64)",
+    "tiny_random": false,
+    "tokenizer_class": "SiglipTokenizer",
+    "transformers": "4.53.2",
+    "transformers_file": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/encoder/overlay_site/transformers/__init__.py"
+  },
+  "file_sha256": {
+    "features.pt": "0fd63884e5b244a4e8f81eebff22851f645d27c8ef9647b289da910616578f88",
+    "global": "2061286c139b90cf5d16867eea66142af815b82cd80e4e81315338dde6174987",
+    "grid2x2": "7cc021d2a213499c7d68d7fac353999a6a5d3da55ac8d65c86b2845665b9673e",
+    "grid4x4": "91a10e30efa471f4a708e6cbbfeffcbc52d1137ab6089fd8497723e64ef73fa6"
+  },
+  "grids": {
+    "grid2x2": {
+      "cells": 4,
+      "file": "grid2x2.npy",
+      "order": "row-major from top-left"
+    },
+    "grid4x4": {
+      "cells": 16,
+      "file": "grid4x4.npy",
+      "order": "row-major from top-left"
+    }
+  },
+  "logit_bias": -12.933440208435059,
+  "logit_scale_exp": 117.78122389950803,
+  "n_rows": 40,
+  "patch_grid": 24,
+  "query_texts": [
+    "the cabinet is open",
+    "the fridge is open",
+    "the microwave is open"
+  ],
+  "resumed_from_existing_chunks": false,
+  "runtime": {
+    "PIL": "11.3.0",
+    "av": "15.1.0",
+    "cuda_available": false,
+    "hostname": "cn-03-33-01",
+    "huggingface_hub": "0.34.4",
+    "numpy": "1.26.0",
+    "pandas": "2.3.3",
+    "platform": "Linux-5.14.0-741.22.1.el9_9.0.1.x86_64-x86_64-with-glibc2.39",
+    "pyarrow": "25.0.1",
+    "python": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+    "safetensors": "0.8.0",
+    "sentencepiece": "0.2.0",
+    "tokenizers": "0.21.1",
+    "torch": "2.7.0+cu128",
+    "torch_cuda_build": "12.8",
+    "transformers": "4.53.2"
+  },
+  "seconds_this_invocation": 227.43519353866577,
+  "selection": {
+    "max_per_split": 0,
+    "rows_in_table": 94753,
+    "rows_selected": 40,
+    "seed": 0,
+    "stride": 1,
+    "subset": 40
+  },
+  "slurm_job_id": null,
+  "timing_this_invocation": {
+    "encoder_seconds": 152.52637386322021,
+    "image_seconds": 158.14711833000183,
+    "new_rows": 40
+  }
+}

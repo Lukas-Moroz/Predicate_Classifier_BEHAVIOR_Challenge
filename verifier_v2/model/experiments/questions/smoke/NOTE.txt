@@ -1,0 +1,1 @@
+smoke: killed after 1 fit (A0 mlp64 task62 bacc path OK); outputs in smoke/ not used

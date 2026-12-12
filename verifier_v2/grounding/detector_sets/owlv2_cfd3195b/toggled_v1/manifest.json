@@ -1,0 +1,40 @@
+{
+ "source_samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/toggled_v1/samples.parquet",
+ "source_sha256": "6ef453ca3378100345f6c7af9f3ff8b0ae3fc3abaa8790d9fefe85885c58fb60",
+ "rows_filter": null,
+ "cache": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/cache/owlv2_cfd3195b/toggled_v1",
+ "cache_config": {
+  "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "prompts": [
+   "fax machine",
+   "microwave",
+   "modem",
+   "radio"
+  ],
+  "frames_sha256": "283df79db48f8711f42a42455cbe77c65b2396fd03f10f28034f01d7b037ad0e",
+  "n_frames": 9905,
+  "chunk_frames": 1000,
+  "score_floor": 0.01,
+  "top_k": 10,
+  "nms_iou": 0.5,
+  "owl_template": "a photo of a {}",
+  "fp16": false,
+  "samples": {
+   "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/toggled_v1/samples.parquet": "6ef453ca3378100345f6c7af9f3ff8b0ae3fc3abaa8790d9fefe85885c58fb60"
+  },
+  "rows": null
+ },
+ "tau": 0.01,
+ "pair_rule": "top1",
+ "selection_file": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/dev_sample/eval/summary.json",
+ "n_rows": 9905,
+ "n_no_detection": 45,
+ "n_no_detection_full": 45,
+ "n_detector_missing": 0,
+ "flag_separator": "|",
+ "output_sha256": {
+  "detector_extra.parquet": "8581d1da27731dc46b9b3223748c84595144c043da54484b9e21a64b1d44af62",
+  "samples.parquet": "77044bf2a8e3e061efa9565d05c0998950633f651b1234f9c4872b7e866755ca"
+ }
+}

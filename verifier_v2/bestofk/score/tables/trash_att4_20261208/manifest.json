@@ -1,0 +1,41 @@
+{
+ "args": {
+  "out": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/trash_att4_20261208",
+  "n": "10",
+  "only": "['picking_up_trash_att4/']",
+  "procs": "16"
+ },
+ "n_rows": 1370,
+ "n_visible_rows": 520,
+ "n_episodes": 20,
+ "by_task": {
+  "picking_up_trash": 20
+ },
+ "episodes": [
+  "picking_up_trash_att4/picking_up_trash_301_0",
+  "picking_up_trash_att4/picking_up_trash_302_0",
+  "picking_up_trash_att4/picking_up_trash_303_0",
+  "picking_up_trash_att4/picking_up_trash_304_0",
+  "picking_up_trash_att4/picking_up_trash_305_0",
+  "picking_up_trash_att4/picking_up_trash_306_0",
+  "picking_up_trash_att4/picking_up_trash_307_0",
+  "picking_up_trash_att4/picking_up_trash_308_0",
+  "picking_up_trash_att4/picking_up_trash_309_0",
+  "picking_up_trash_att4/picking_up_trash_310_0",
+  "picking_up_trash_att4/picking_up_trash_311_0",
+  "picking_up_trash_att4/picking_up_trash_312_0",
+  "picking_up_trash_att4/picking_up_trash_313_0",
+  "picking_up_trash_att4/picking_up_trash_314_0",
+  "picking_up_trash_att4/picking_up_trash_315_0",
+  "picking_up_trash_att4/picking_up_trash_316_0",
+  "picking_up_trash_att4/picking_up_trash_317_0",
+  "picking_up_trash_att4/picking_up_trash_318_0",
+  "picking_up_trash_att4/picking_up_trash_319_0",
+  "picking_up_trash_att4/picking_up_trash_320_0"
+ ],
+ "sha256": {
+  "samples.parquet": "41310d8df1f9d21bd62da30f1305d44dc3c4702a790b616a600b49e3dc7afeb5",
+  "samples_extra.parquet": "f85b7f0d757c815b030d7549f19232b4ee6459450baedc1507c93c9ff072054b",
+  "episodes.parquet": "00015487c8588433cb003f704acf63a50cd8bf811167297c43681b478069bd00"
+ }
+}

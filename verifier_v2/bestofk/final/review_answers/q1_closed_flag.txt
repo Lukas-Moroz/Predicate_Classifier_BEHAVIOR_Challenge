@@ -1,0 +1,7 @@
+                           inside_rows  container_closed_label1  not_visible
+task_name                                                                   
+collecting_childrens_toys        11264                        0         8000
+picking_up_toys                   9231                        0         5712
+picking_up_trash                  5460                        0         3350
+preparing_lunch_box              10606                        0         7167
+sorting_vegetables               30901                        0        20987

@@ -1,0 +1,21 @@
+{
+ "frames": 34116,
+ "target_center_in_frame": 21678,
+ "target_bbox_w128_median_when_in_frame": 90.8,
+ "target_bbox_h128_median_when_in_frame": 49.4,
+ "door_edge_disp128_at_threshold": {
+  "0.1": 0.68,
+  "0.5": 1.33,
+  "0.9": 2.72
+ },
+ "frac_in_frame_with_threshold_disp_lt_1px": 0.309,
+ "frac_in_frame_with_threshold_disp_lt_2px": 0.751,
+ "distractor_center_in_frame": 14195,
+ "both_cabinets_center_in_frame": 9771,
+ "mid_task_target_open_frames_with_distractor_in_frame": 8702,
+ "by_split_distractor_in_frame": {
+  "train": 8685,
+  "test": 4117,
+  "val": 1393
+ }
+}

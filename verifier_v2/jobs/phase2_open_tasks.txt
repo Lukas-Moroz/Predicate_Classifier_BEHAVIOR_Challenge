@@ -1,0 +1,10 @@
+# category:development task for one-episode proof
+oven:49
+washer:31
+toolbox:19
+laptop:29
+door:13
+car:13
+sliding_door:27
+recycling_bin:61
+# Countertop is first documented in reserved task 85. Add a development recording with a grounded flip-up target before proof.

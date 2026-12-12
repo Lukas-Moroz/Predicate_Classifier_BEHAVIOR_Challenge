@@ -1,0 +1,3 @@
+sample_id,args_sim,label_sim,pred_sim,pred_det,logit_sim,logit_det,crop_x0_sim,crop_x0_det,crop_y0_sim,crop_y0_det,crop_x1_sim,crop_x1_det,crop_y1_sim,crop_y1_det
+"roll|picking_up_trash_sel6|picking_up_trash_309_0|003282|inside|can_of_soda_114,trash_can_116","can_of_soda_114,trash_can_116",0,0,1,-0.3119148910045624,2.936946392059326,227,333,341,506,557,411,720,601
+"roll|picking_up_trash_sel6|picking_up_trash_309_0|003282|inside|can_of_soda_113,trash_can_116","can_of_soda_113,trash_can_116",1,1,1,0.19381506741046906,2.936946392059326,239,333,369,506,552,411,720,601

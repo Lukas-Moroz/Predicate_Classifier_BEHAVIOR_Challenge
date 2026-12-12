@@ -1,0 +1,39 @@
+{
+ "source_samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet",
+ "source_sha256": "9fef69e4b599e89256345f590bc2cd389524e19da204ce9c15c48adb2637164f",
+ "rows_filter": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/cpu_verify/rows/rows_open_hard.parquet",
+ "cache": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/cpu_verify/attempt1_failed_flags_attr_bug/cache/open_hard",
+ "cache_config": {
+  "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "prompts": [
+   "cabinet",
+   "fridge",
+   "microwave"
+  ],
+  "frames_sha256": "e1ba8befea190846f6379532495c4e730005078ee32b5576d231c33821e0655c",
+  "n_frames": 11,
+  "chunk_frames": 8,
+  "score_floor": 0.01,
+  "top_k": 10,
+  "nms_iou": 0.5,
+  "owl_template": "a photo of a {}",
+  "fp16": false,
+  "samples": {
+   "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet": "9fef69e4b599e89256345f590bc2cd389524e19da204ce9c15c48adb2637164f"
+  },
+  "rows": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/cpu_verify/rows/rows_open_hard.parquet"
+ },
+ "tau": 0.01,
+ "pair_rule": "top1",
+ "selection_file": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/dev_sample/eval/summary.json",
+ "n_rows": 20,
+ "n_no_detection": 0,
+ "n_no_detection_full": 0,
+ "n_detector_missing": 0,
+ "flag_separator": ",",
+ "output_sha256": {
+  "detector_extra.parquet": "38acda7eeeb54ca5450290f82a42a321a1520cda95d9a67922b429316d4c93dc",
+  "samples.parquet": "91f71f28dfeb0b724e466af131b2038f74f11181ee003a208dbbd9da68a2053e"
+ }
+}

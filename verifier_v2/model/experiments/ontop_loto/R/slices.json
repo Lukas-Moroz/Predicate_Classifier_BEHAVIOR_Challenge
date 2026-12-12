@@ -1,0 +1,185 @@
+{
+ "arm": "R",
+ "selected": "A_linear_wd0.01_ep5",
+ "thresholds_logit": {
+  "nextto": 0.3493533134460449,
+  "ontop": -0.2690429389476776,
+  "touching": -0.3624782860279083
+ },
+ "slices": {
+  "ontop|task67": {
+   "fold_note": "clean-truth test (plates/sink)",
+   "usable_primary": {
+    "n": 5446,
+    "n_pos": 1101,
+    "bacc": 0.6081965448295252,
+    "auroc": 0.7187557289168023,
+    "pred_pos_rate": 0.06077855306647081
+   },
+   "stable_truth": {
+    "n": 5263,
+    "n_pos": 1009,
+    "bacc": 0.6186561193732198,
+    "auroc": 0.7325527702487672,
+    "pred_pos_rate": 0.06289188675660269
+   },
+   "conflicting_referent": {
+    "n": 452,
+    "n_pos": 226,
+    "bacc": 0.5088495575221239,
+    "auroc": 0.63680593625186,
+    "pred_pos_rate": 0.008849557522123894
+   },
+   "not_visible": {
+    "n": 367,
+    "n_pos": 337,
+    "bacc": 0.9406528189910979,
+    "auroc": 0.9481701285855588,
+    "pred_pos_rate": 0.8092643051771117
+   }
+  },
+  "ontop|task70": {
+   "fold_note": "UNSTABLE-truth test (chicken/plate, ontop flickers while carried)",
+   "usable_primary": {
+    "n": 12256,
+    "n_pos": 6101,
+    "bacc": 0.5315032719596513,
+    "auroc": 0.542332754708148,
+    "pred_pos_rate": 0.9647519582245431
+   },
+   "stable_truth": {
+    "n": 5757,
+    "n_pos": 2840,
+    "bacc": 0.5668030293519775,
+    "auroc": 0.6059847083874519,
+    "pred_pos_rate": 0.9287823519194025
+   },
+   "conflicting_referent": {
+    "n": 0
+   },
+   "not_visible": {
+    "n": 2014,
+    "n_pos": 1240,
+    "bacc": 0.7041343669250646,
+    "auroc": 0.9333062432274736,
+    "pred_pos_rate": 0.843098311817279
+   }
+  },
+  "nextto|task67": {
+   "fold_note": "clean-truth test (plates/sink)",
+   "usable_primary": {
+    "n": 5029,
+    "n_pos": 1737,
+    "bacc": 0.5208189494463646,
+    "auroc": 0.5755345559549817,
+    "pred_pos_rate": 0.12069994034599324
+   },
+   "stable_truth": {
+    "n": 3796,
+    "n_pos": 1228,
+    "bacc": 0.5321363156666362,
+    "auroc": 0.5969242468060926,
+    "pred_pos_rate": 0.09984193888303478
+   },
+   "conflicting_referent": {
+    "n": 1124,
+    "n_pos": 562,
+    "bacc": 0.5008896797153025,
+    "auroc": 0.5145182431833437,
+    "pred_pos_rate": 0.541814946619217
+   },
+   "not_visible": {
+    "n": 367,
+    "n_pos": 203,
+    "bacc": 0.5368106452000481,
+    "auroc": 0.5249008770875886,
+    "pred_pos_rate": 0.888283378746594
+   }
+  },
+  "nextto|task70": {
+   "fold_note": "UNSTABLE-truth test (chicken/plate, ontop flickers while carried)",
+   "usable_primary": {
+    "n": 12256,
+    "n_pos": 11541,
+    "bacc": 0.7781784977002029,
+    "auroc": 0.8268385803608055,
+    "pred_pos_rate": 0.9504732375979112
+   },
+   "stable_truth": {
+    "n": 12220,
+    "n_pos": 11511,
+    "bacc": 0.7805826008825311,
+    "auroc": 0.829830030734078,
+    "pred_pos_rate": 0.9503273322422259
+   },
+   "conflicting_referent": {
+    "n": 0
+   },
+   "not_visible": {
+    "n": 2014,
+    "n_pos": 1273,
+    "bacc": 0.7361673414304993,
+    "auroc": 0.9330282319491399,
+    "pred_pos_rate": 0.8262164846077458
+   }
+  },
+  "touching|task67": {
+   "fold_note": "clean-truth test (plates/sink)",
+   "usable_primary": {
+    "n": 5395,
+    "n_pos": 1240,
+    "bacc": 0.5785150032995614,
+    "auroc": 0.6952317456620473,
+    "pred_pos_rate": 0.038739573679332714
+   },
+   "stable_truth": {
+    "n": 5192,
+    "n_pos": 1138,
+    "bacc": 0.5856380428364704,
+    "auroc": 0.7102974085348671,
+    "pred_pos_rate": 0.04025423728813559
+   },
+   "conflicting_referent": {
+    "n": 504,
+    "n_pos": 252,
+    "bacc": 0.5,
+    "auroc": 0.6366606827916351,
+    "pred_pos_rate": 0.0
+   },
+   "not_visible": {
+    "n": 367,
+    "n_pos": 337,
+    "bacc": 0.9347181008902077,
+    "auroc": 0.9484668644906034,
+    "pred_pos_rate": 0.7983651226158038
+   }
+  },
+  "touching|task70": {
+   "fold_note": "UNSTABLE-truth test (chicken/plate, ontop flickers while carried)",
+   "usable_primary": {
+    "n": 12256,
+    "n_pos": 6101,
+    "bacc": 0.5302193338748985,
+    "auroc": 0.5425096843268292,
+    "pred_pos_rate": 0.9696475195822454
+   },
+   "stable_truth": {
+    "n": 5757,
+    "n_pos": 2840,
+    "bacc": 0.563764141241001,
+    "auroc": 0.6061856914541759,
+    "pred_pos_rate": 0.9353830119854091
+   },
+   "conflicting_referent": {
+    "n": 0
+   },
+   "not_visible": {
+    "n": 2014,
+    "n_pos": 1240,
+    "bacc": 0.6782945736434108,
+    "auroc": 0.9331499541552055,
+    "pred_pos_rate": 0.8629592850049652
+   }
+  }
+ }
+}

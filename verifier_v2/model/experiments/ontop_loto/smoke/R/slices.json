@@ -1,0 +1,185 @@
+{
+ "arm": "R",
+ "selected": "A_linear_wd0.0001_ep5",
+ "thresholds_logit": {
+  "nextto": -0.02569998987019062,
+  "ontop": -0.029440518468618393,
+  "touching": -0.0018215570598840714
+ },
+ "slices": {
+  "ontop|task67": {
+   "fold_note": "clean-truth test (plates/sink)",
+   "usable_primary": {
+    "n": 46,
+    "n_pos": 6,
+    "bacc": 0.5125,
+    "auroc": 0.3,
+    "pred_pos_rate": 0.9782608695652174
+   },
+   "stable_truth": {
+    "n": 45,
+    "n_pos": 6,
+    "bacc": 0.5128205128205128,
+    "auroc": 0.3076923076923077,
+    "pred_pos_rate": 0.9777777777777777
+   },
+   "conflicting_referent": {
+    "n": 4,
+    "n_pos": 4,
+    "bacc": null,
+    "auroc": NaN,
+    "pred_pos_rate": 0.75
+   },
+   "not_visible": {
+    "n": 3,
+    "n_pos": 2,
+    "bacc": 0.5,
+    "auroc": 0.0,
+    "pred_pos_rate": 1.0
+   }
+  },
+  "ontop|task70": {
+   "fold_note": "UNSTABLE-truth test (chicken/plate, ontop flickers while carried)",
+   "usable_primary": {
+    "n": 36,
+    "n_pos": 19,
+    "bacc": 0.6826625386996904,
+    "auroc": 0.6780185758513931,
+    "pred_pos_rate": 0.7222222222222222
+   },
+   "stable_truth": {
+    "n": 22,
+    "n_pos": 12,
+    "bacc": 0.7083333333333333,
+    "auroc": 0.8,
+    "pred_pos_rate": 0.7272727272727273
+   },
+   "conflicting_referent": {
+    "n": 0
+   },
+   "not_visible": {
+    "n": 14,
+    "n_pos": 10,
+    "bacc": 0.525,
+    "auroc": 0.425,
+    "pred_pos_rate": 0.7857142857142857
+   }
+  },
+  "nextto|task67": {
+   "fold_note": "clean-truth test (plates/sink)",
+   "usable_primary": {
+    "n": 44,
+    "n_pos": 21,
+    "bacc": 0.6118012422360248,
+    "auroc": 0.5010351966873706,
+    "pred_pos_rate": 0.45454545454545453
+   },
+   "stable_truth": {
+    "n": 37,
+    "n_pos": 18,
+    "bacc": 0.6491228070175439,
+    "auroc": 0.5087719298245614,
+    "pred_pos_rate": 0.5135135135135135
+   },
+   "conflicting_referent": {
+    "n": 7,
+    "n_pos": 4,
+    "bacc": 0.5416666666666666,
+    "auroc": 0.6666666666666666,
+    "pred_pos_rate": 0.7142857142857143
+   },
+   "not_visible": {
+    "n": 3,
+    "n_pos": 2,
+    "bacc": 0.25,
+    "auroc": 0.5,
+    "pred_pos_rate": 0.6666666666666666
+   }
+  },
+  "nextto|task70": {
+   "fold_note": "UNSTABLE-truth test (chicken/plate, ontop flickers while carried)",
+   "usable_primary": {
+    "n": 36,
+    "n_pos": 31,
+    "bacc": 0.6193548387096774,
+    "auroc": 0.5806451612903226,
+    "pred_pos_rate": 0.8055555555555556
+   },
+   "stable_truth": {
+    "n": 36,
+    "n_pos": 31,
+    "bacc": 0.6193548387096774,
+    "auroc": 0.5806451612903226,
+    "pred_pos_rate": 0.8055555555555556
+   },
+   "conflicting_referent": {
+    "n": 0
+   },
+   "not_visible": {
+    "n": 14,
+    "n_pos": 10,
+    "bacc": 0.55,
+    "auroc": 0.5,
+    "pred_pos_rate": 0.5714285714285714
+   }
+  },
+  "touching|task67": {
+   "fold_note": "clean-truth test (plates/sink)",
+   "usable_primary": {
+    "n": 46,
+    "n_pos": 10,
+    "bacc": 0.5361111111111111,
+    "auroc": 0.29444444444444445,
+    "pred_pos_rate": 0.043478260869565216
+   },
+   "stable_truth": {
+    "n": 44,
+    "n_pos": 9,
+    "bacc": 0.5412698412698412,
+    "auroc": 0.32063492063492066,
+    "pred_pos_rate": 0.045454545454545456
+   },
+   "conflicting_referent": {
+    "n": 4,
+    "n_pos": 4,
+    "bacc": null,
+    "auroc": NaN,
+    "pred_pos_rate": 0.0
+   },
+   "not_visible": {
+    "n": 3,
+    "n_pos": 2,
+    "bacc": 0.5,
+    "auroc": 1.0,
+    "pred_pos_rate": 0.0
+   }
+  },
+  "touching|task70": {
+   "fold_note": "UNSTABLE-truth test (chicken/plate, ontop flickers while carried)",
+   "usable_primary": {
+    "n": 36,
+    "n_pos": 19,
+    "bacc": 0.5139318885448916,
+    "auroc": 0.39009287925696595,
+    "pred_pos_rate": 0.25
+   },
+   "stable_truth": {
+    "n": 22,
+    "n_pos": 12,
+    "bacc": 0.475,
+    "auroc": 0.2916666666666667,
+    "pred_pos_rate": 0.2727272727272727
+   },
+   "conflicting_referent": {
+    "n": 0
+   },
+   "not_visible": {
+    "n": 14,
+    "n_pos": 10,
+    "bacc": 0.525,
+    "auroc": 0.375,
+    "pred_pos_rate": 0.2857142857142857
+   }
+  }
+ }
+}

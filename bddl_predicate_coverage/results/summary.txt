@@ -1,0 +1,53 @@
+BDDL goal-predicate coverage | 100 challenge tasks | problem0.bddl | domain behavior-1k
+Parsed OK: 100/100 | tasks with other errors: 0 | silent goal truncations: 1 | warnings: 15 (see parse_errors.csv)
+  TRUNCATED loading_the_car: evaluator ignores (not (open ?car.n.01_1)) -> evaluator needs inside, full file needs inside+open
+Goal predicate types used: 15 of 26 domain predicates | templates: 358 | grounded atom leaves: 860 (830 distinct)
+Operators (tasks using): and 19, or 7, not 37, imply 0, forall 54, exists 30, forn 4, forpairs 8, fornpairs 0
+Complexity flags (tasks): existence_predicate 9, forn_exact_count 4, forn_semantics_change_coverage 1, goal_clause_dropped_by_parser 1, negation 37, nested_quantifiers 16, object_level_disjunction_only 32, pairwise_matching 8, type_level_disjunction 1
+
+Predicate frequency (tasks | +templates/-templates | arity):
+   1. inside       54 tasks | +114 -9   | arity 2  (negative-only in 1 tasks)
+   2. ontop        40 tasks | +81  -0   | arity 2
+   3. open         22 tasks | +0   -27  | arity 1  (negative-only in 22 tasks)
+   4. nextto       16 tasks | +36  -0   | arity 2
+   5. covered      13 tasks | +3   -17  | arity 2  (negative-only in 11 tasks)
+   6. real          9 tasks | +21  -3   | arity 1
+   7. toggled_on    7 tasks | +5   -3   | arity 1  (negative-only in 2 tasks)
+   8. cooked        6 tasks | +7   -0   | arity 1
+   9. contains      4 tasks | +4   -2   | arity 2  (negative-only in 1 tasks)
+  10. attached      4 tasks | +4   -0   | arity 2
+  11. under         4 tasks | +4   -0   | arity 2
+  12. touching      3 tasks | +9   -2   | arity 2
+  13. frozen        2 tasks | +1   -2   | arity 1  (negative-only in 1 tasks)
+  14. on_fire       1 tasks | +2   -0   | arity 1
+  15. filled        1 tasks | +2   -0   | arity 2
+  Unused in challenge goals: broken, draped, folded, future, grasped, hot, inroom, insource, overlaid, saturated, unfolded
+
+Best k-sets (full syntactic | full logical | partial | template coverage):
+  k=1: inside                                                19 |  19 |  35 | 34.36%
+  k=2: inside+ontop                                          33 |  33 |  40 | 56.98%
+  k=3: inside+ontop+open                                     47 |  47 |  28 | 64.53%
+  k=4: covered+inside+ontop+open                             59 |  59 |  27 | 70.11%
+  k=5: covered+inside+nextto+ontop+open                      68 |  69 |  21 | 80.17%
+  k=6: covered+inside+nextto+ontop+open+toggled_on           73 |  74 |  18 |  82.4%  (2 sets tied)
+Smallest set with >= 20 fully covered tasks (syntactic): k=2, 9 set(s): inside+ontop (33); covered+inside (30); inside+open (27); attached+inside (23); inside+toggled_on (21); inside+nextto (20) ...
+Smallest set with >= 20 fully covered tasks (logical): k=2, 9 set(s): inside+ontop (33); covered+inside (30); inside+open (27); attached+inside (23); inside+toggled_on (21); inside+nextto (20) ...
+
+Proposed inside+nextto+ontop+open: full syntactic 55, full logical 56, partial 23, untouched 22, template coverage 74.58%
+  Rank among 1365 4-sets: 1 strictly better, 1 tied (syntactic)
+  Unique contribution (tasks lost if removed, syntactic/logical): inside 45/45, nextto 8/9, ontop 26/27, open 15/15
+  Member polarity (+templates/-templates, negative-only tasks): inside +114/-9 (1), nextto +36/-0 (0), ontop +81/-0 (0), open +0/-27 (22)
+  Best additions (gain syntactic/logical): covered +13/+13, cooked +5/+5, toggled_on +5/+5, attached +4/+4, real +4/+4
+  Best single swaps: -nextto +covered -> 59, -open +covered -> 52, -nextto +cooked -> 52, -nextto +attached -> 51
+  Fully covered tasks: 7 scenes, 15 room types, 144 goal object categories, 47 receptacle categories, median 4 templates/task
+  IDs: assembling_gift_baskets, boxing_books_up_for_storage, boxing_food_after_dinner, bringing_in_wood, bringing_paper_to_recycling, bringing_water, can_meat, carrying_in_groceries, carrying_out_garden_furniture, clean_up_broken_glass, clean_up_your_desk, cleaning_up_branches_and_twigs, cleaning_up_plates_and_food, clearing_food_from_table_into_fridge, collecting_aluminum_cans, collecting_childrens_toys, composting_waste, dispose_of_batteries, dispose_of_glass, freeze_fruit, hiding_Easter_eggs, laying_tile_floors, loading_the_car, make_gift_bags_for_baby_showers, make_rose_centerpieces, moving_boxes_to_storage, organizing_art_supplies, organizing_school_stuff, outfit_a_basic_toolbox, packing_meal_for_delivery, picking_up_toys, picking_up_trash, preparing_lunch_box, put_together_a_basic_pruning_kit, putting_away_Halloween_decorations, putting_away_toys, putting_dirty_dishes_in_sink, putting_dishes_away_after_cleaning, re_shelving_library_books, rearrange_your_room, rearranging_kitchen_furniture, set_up_a_coffee_station_in_your_kitchen, setting_the_table, setup_a_bar_for_a_cocktail_party, sorting_books_on_shelf, sorting_bottles_cans_and_paper, sorting_vegetables, store_batteries, store_honey, store_produce, storing_food, tidying_bathroom, tidying_bedroom, tidying_living_room, unloading_the_car
+  Logical-only (sound verifier via one branch): putting_up_Christmas_decorations_inside
+
+Sensitivity to dropped goal clauses (full syntactic: evaluator view -> including dropped clauses):
+  inside+nextto+ontop+open                             55 -> 55
+  inside                                               19 -> 18
+  inside+ontop                                         33 -> 32
+  inside+ontop+open                                    47 -> 47
+  covered+inside+ontop+open                            59 -> 59
+  covered+inside+nextto+ontop+open                     68 -> 68
+  covered+inside+nextto+ontop+open+toggled_on          73 -> 73

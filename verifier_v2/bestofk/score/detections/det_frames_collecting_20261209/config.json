@@ -1,0 +1,24 @@
+{
+ "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "prompts": [
+  "board game",
+  "bookcase",
+  "dice",
+  "teddy bear",
+  "toy train"
+ ],
+ "frames_sha256": "40c633655ce133f3531e4297639b287faa5926163f55d8ce2603eb8cd61cd282",
+ "n_frames": 32759,
+ "chunk_frames": 500,
+ "score_floor": 0.01,
+ "top_k": 10,
+ "nms_iou": 0.5,
+ "owl_template": "a photo of a {}",
+ "fp16": false,
+ "samples": {
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/det_frames_collecting_20261209/samples.parquet": "35a5239c17e8c26df7038cca7b8b2f05406930de9b6066cb0b1b820da1300548"
+ },
+ "rows": null,
+ "source": "rollout_eval/detect_jpeg.py (JPEG frames; video_path=image_path, decode_frame=0)"
+}

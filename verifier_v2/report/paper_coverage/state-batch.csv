@@ -1,0 +1,9 @@
+predicate,task,episodes,rows,positive_rows,negative_rows,unknown_rows,pool_rows,pool_positive_rows,pool_negative_rows,pool_unknown_rows
+frozen,47,20,29840,0,29840,0,28394,0,28394,0
+frozen,70,20,27746,7195,20551,0,25959,6825,19134,0
+toggled_on,0,20,5562,1536,4026,0,5303,1449,3854,0
+toggled_on,30,20,16785,5845,10940,0,16785,5845,10940,0
+toggled_on,66,20,27220,18634,8586,0,27220,18634,8586,0
+toggled_on,70,20,14575,721,13854,0,13658,683,12975,0
+toggled_on,77,20,5388,855,4533,0,5153,818,4335,0
+toggled_on,92,20,9025,1975,7050,0,9025,1975,7050,0

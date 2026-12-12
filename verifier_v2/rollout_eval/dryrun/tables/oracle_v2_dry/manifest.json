@@ -1,0 +1,41 @@
+{
+ "args": {
+  "out": "dryrun/tables/oracle_v2_dry",
+  "runs_dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/runs",
+  "include_partial": false,
+  "max_frames_per_episode": 0,
+  "last_frames": 40,
+  "only": [
+   "turning_on_radio_sel3",
+   "turning_on_radio_sel4",
+   "picking_up_trash_sel2",
+   "picking_up_trash_sel3",
+   "picking_up_trash_sel4"
+  ]
+ },
+ "n_rows": 1040,
+ "n_episodes": 14,
+ "sha256": {
+  "samples.parquet": "5e3dc2fce4101977f6d0b4473330130079666e2dd37b5714739a2b78895d1b0f",
+  "samples_extra.parquet": "7f87ac7e26f4b54e61d69352cb034c85a9825c56fb86de911b1da84a7e20d465",
+  "episodes.parquet": "18def0a515cd46b43d61e4996e7a0a5cf25dd0d438f903a0abacfd58fa30a3e3"
+ },
+ "partial_episodes_skipped": [
+  "picking_up_trash_sel2/picking_up_trash_302_0.partial-20261201T041246",
+  "picking_up_trash_sel2/picking_up_trash_302_0.partial-20261201T042607",
+  "picking_up_trash_sel2/picking_up_trash_303_0",
+  "picking_up_trash_sel2/picking_up_trash_303_0.partial-20261201T044331",
+  "picking_up_trash_sel2/picking_up_trash_303_0.partial-20261201T044638",
+  "picking_up_trash_sel2/picking_up_trash_303_0.partial-20261201T045913",
+  "picking_up_trash_sel2/picking_up_trash_305_0.partial-20261201T050644",
+  "picking_up_trash_sel2/picking_up_trash_305_0.partial-20261201T050655",
+  "picking_up_trash_sel2/picking_up_trash_306_0.partial-20261201T054313",
+  "picking_up_trash_sel2/picking_up_trash_306_0.partial-20261201T054717",
+  "picking_up_trash_sel2/picking_up_trash_307_0.partial-20261201T060708",
+  "picking_up_trash_sel2/picking_up_trash_307_0.partial-20261201T063153",
+  "picking_up_trash_sel3/picking_up_trash_311_0",
+  "picking_up_trash_sel4/picking_up_trash_317_0",
+  "turning_on_radio_sel4/turning_on_radio_313_0",
+  "turning_on_radio_sel4/turning_on_radio_313_0.partial-20261201T071516"
+ ]
+}

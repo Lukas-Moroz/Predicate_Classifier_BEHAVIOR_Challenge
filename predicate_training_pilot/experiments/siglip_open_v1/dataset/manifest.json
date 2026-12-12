@@ -1,0 +1,135 @@
+{
+  "splits": {
+    "train": [
+      1600,
+      1601,
+      1603,
+      1605,
+      1606,
+      1609
+    ],
+    "val": [
+      1604
+    ],
+    "test": [
+      1602,
+      1607,
+      1608
+    ]
+  },
+  "counts": {
+    "test": {
+      "all": {
+        "open": 8415,
+        "closed": 1317
+      },
+      "visible_clean": {
+        "open": 5207,
+        "closed": 1133
+      },
+      "door_skill_clean": {
+        "open": 2611,
+        "closed": 577
+      }
+    },
+    "train": {
+      "all": {
+        "open": 18488,
+        "closed": 2426
+      },
+      "visible_clean": {
+        "open": 11979,
+        "closed": 1772
+      },
+      "door_skill_clean": {
+        "open": 5998,
+        "closed": 1189
+      }
+    },
+    "val": {
+      "all": {
+        "open": 2918,
+        "closed": 552
+      },
+      "visible_clean": {
+        "open": 1873,
+        "closed": 350
+      },
+      "door_skill_clean": {
+        "open": 792,
+        "closed": 156
+      }
+    }
+  },
+  "calibration": [
+    [
+      306.0,
+      0.0,
+      360.0
+    ],
+    [
+      0.0,
+      306.0,
+      360.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "native_resolution": [
+    720,
+    720
+  ],
+  "rgb_hz": 30,
+  "sample_hz": 10,
+  "state_offset": -2,
+  "oracle_crop": "Fixed cabinet body and closed-door envelope, 25% projected padding",
+  "frame_table_sha256": "4bd306e0f22756341ff2556a1f19c7ee1e08057e58863ee6d9a39ac7aa3c8adb",
+  "input_sha256": {
+    "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/top_cabinet/tynnnw/misc/metadata.json": "67c72ca1b63efebd168275e92a919debfbad225a862ff0d87a5e8d982a92bd40",
+    "data/demos/meta/episodes/chunk-008/file-000.parquet": "80c2ec3648ae467102e6ae1ec87ffab8373a7b9a8a69839225dbca2f5f5702be",
+    "data/demos/data/chunk-008/file-000.parquet": "c6c70473d27d332609f0447a9c23c3de7a6ad1d643a71014f9f8c2da04203e43",
+    "evidence/validation_v2/usd_joint_frames_tynnnw.json": "e210f7eff8492d80f4473b3395b8c2ebdf08cd04891e04b4f746d6502ef1052b",
+    "evidence/joint_limits.json": "cc8b191d3f4bfa8682280af796a339eec642b965dd912052b0f82de1c47c0b87",
+    "data/splits.json": "fa57d52b6cd22e8d206c5392843ffaf44eb4e1a66e77c09efa16498520925299",
+    "data/demos/videos/observation.rgb.zed_link_camera_0/chunk-008/file-000.mp4": "3714808f32f7bd2e61652dd5ddbf456807b0cc3e78839e9fe523fa43160aac5b",
+    "data/dataset/index_qc.parquet": "6367372bcdc23ae6c24315ad7b4f0cc5e73b262853da111129c2b9fa94cc8829",
+    "data/dataset/manifest.json": "b4c6ea27adfd5ed47b79f6ca9b26503c5d1ec1bb462f7bdafacb6b9b3870b234",
+    "scripts/build_dataset.py": "837d6c8b19bfb445d0f52d57f65ea3f9bd164e8e460246c310c8a3f65fa65708",
+    "scripts/depth_geometry_check.py": "ef4c95b52c99e40012de278f1da84de86401d7ca0f11f4b82aef7e228e67aaca",
+    "evidence/alignment_visual_base.jsonl": "94cfc757244388f115fa63707afb7e2c10b7a487393b6315197239913b9bed01",
+    "evidence/alignment_visual_cabinet.jsonl": "819df96aa4a987ed00c6053e0dc7c63aad5ca7af943bb61b356342000f0f0cee",
+    "data/raw/episode_00080010.hdf5": "8793942570ab788ccd7cd43a7e78bd037111b674797213d24238c2c9c7cc4ba5",
+    "data/dataset/labels_00080010.npz": "99d026a07d42e28df2975986eb47f310a1eeea66d9789234bcdb76dfa97cd17c",
+    "data/demos/annotations/task-0008/episode_00080010.json": "682ff9993bdfa8ef25981c2a56ed408749e230fd3b70e1f5ba74b90dd64a742c",
+    "data/raw/episode_00080020.hdf5": "49d1ad96fe2b19fb19dcde4a3ead061576118e586953c6694180e08af5062c38",
+    "data/dataset/labels_00080020.npz": "41d803768f7303be7fceb533f67143032a271f41b0d110f9b15e4e3aa86c9dcc",
+    "data/demos/annotations/task-0008/episode_00080020.json": "e442d0ab0396913e24eac45be61898a7bd74e3dca9efb76680af424565b83874",
+    "data/raw/episode_00080030.hdf5": "87611e1fa8a10aa471b40d3ef63bd02765f16967d321d88c3c3a2aa6208594c7",
+    "data/dataset/labels_00080030.npz": "23b6a0fa3aa7a2cdeb40009550b408e56cf0d795ab54cc019e791921bec79334",
+    "data/demos/annotations/task-0008/episode_00080030.json": "1a7c76e8d140bc1eae8815072b5a79dccbaa87e47230d4f39c1bbb41d07729c4",
+    "data/raw/episode_00080040.hdf5": "54ffaf845205f2c24ca53274da6116b474f9789e5b7cadd368fee35529670851",
+    "data/dataset/labels_00080040.npz": "43bde542a2de6d6be10500a776dde39f87bc57fdd1d78829ca02bebdc30c9e85",
+    "data/demos/annotations/task-0008/episode_00080040.json": "db2c41da431dcc0538f4948b8f04bae231eb00df3eb21aaf22f06761a99002c6",
+    "data/raw/episode_00080050.hdf5": "71d69bd77189edee78b264c4761d28509a60eb3487e5801bf29b628a6c962978",
+    "data/dataset/labels_00080050.npz": "bb44941a2873796bcf01c23e63683334258350510cc6823509bda9e6a369c972",
+    "data/demos/annotations/task-0008/episode_00080050.json": "7fe238983dbf7b1cdb241ab7f13392488c3ccdf9a1ee37cc7af13944f694ff30",
+    "data/raw/episode_00080060.hdf5": "f1e2bf46026d19d99d14a871e4b03876fc2c10f592a0ccb94dad8cb576f8725e",
+    "data/dataset/labels_00080060.npz": "46dc15a68044002cb505ff1e7c81b701de80755d51618a466fd97f4ddca0e92f",
+    "data/demos/annotations/task-0008/episode_00080060.json": "9da4f2f2c55850e7ce6e852b0c062be89dc7ff006240a537b2249f524052f24d",
+    "data/raw/episode_00080070.hdf5": "ad683e7640280461c6d362c8b37ba7399fc60e67da4de37b35b3fb18bcb64a27",
+    "data/dataset/labels_00080070.npz": "9b94882ab00916b8c74002f0e64a8fd0423867b52b2042ee8a5bdad36d5fb665",
+    "data/demos/annotations/task-0008/episode_00080070.json": "4612320b067ad0ed7b5c7200b9848fda18e4dedf9565a4e06998574f30918663",
+    "data/raw/episode_00080080.hdf5": "e0cf3c663f6b8ac7a07c7555e7b5a790bd064924b774806db69b2375d531f80c",
+    "data/dataset/labels_00080080.npz": "e1877340878b4bc64cc721215da34cbef3578047d4df0a6e230191dae83a93d8",
+    "data/demos/annotations/task-0008/episode_00080080.json": "19ef59eaa1586a64a59b7c7a7fa5d5c8382b36fda2bff06267914b37fc51a759",
+    "data/raw/episode_00080090.hdf5": "aa10539c7db7905702952555bd8592d48a8ae4cea07b74c0a077b2db9f30eb0e",
+    "data/dataset/labels_00080090.npz": "6833b1e8253e8b798ceb5f5677d8efbbbde4cd932eb3015a115b4cf81f7813f2",
+    "data/demos/annotations/task-0008/episode_00080090.json": "855aa8702fb66bd1d1930fb5a3f28a215e409708dd402455b7e7640ab46ccee6",
+    "data/raw/episode_00080110.hdf5": "d80d0b34a24e1a79675db1cb21456477d4cda33f15945ee050be644840b1af84",
+    "data/dataset/labels_00080110.npz": "80fc948f862106e8fd69b7f9bcc2b550a2a6ef54c5ce1ec43ea0b6ec4dcef182",
+    "data/demos/annotations/task-0008/episode_00080110.json": "348d7142f37464baf91d8edef89d4b8306beb1257d52e23c4b357fac1d4658fe"
+  }
+}

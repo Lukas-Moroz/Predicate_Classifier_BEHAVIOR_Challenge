@@ -1,0 +1,15 @@
+# generated 2026-11-29T05:26:28Z; dagger tree is not a git repo (snapshot); openpi HEAD 73eb79a
+558f18094a4305bfe1deeb77cb133939473b9742f365242c874513331b3e8ced  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/OmniGibson/omnigibson/eval/eval.py
+26c90b2ae3f1af44b54aa3bddae03710c173d42909c3369eba0a976d31d7f0ae  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/OmniGibson/omnigibson/eval/evaluator.py
+6cf50127c909cd97d898c1961bebe69d43bcc1b70070291d4a719ff07ffed88e  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/rewind.py
+439274ff48f0b0d4b572ead45de60eab8f39d93745e818b6f29458b1d73ce994  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/auto_phase_oracle.py
+28d234521d8abe63f18081f575928fc4731c0c709a6474da6075566e76e0abce  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/intervention.py
+3a8ced22e3bb37d5cbba8da09c0df2b87b0fd8f36a803ef759c43677af7cb665  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/phase_oracle.py
+f5d8d5f4593235e9460f09d32fa3c29311c6c00a4a4753554676151cbebf3b60  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/BEHAVIOR_2026_NOTES.md
+47e4c0ed6716f556f038776531d3518f13ed0b17d2dbabefc320efb70329d05c  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/expand_sg_state_to_256.py
+e9ccdd78cc15cf7fce2182357cac27b339247007af88286d41b37cfe9676b725  /mnt/lustre/koa/scratch/lmoroz/openpi-comet-b1k/src/openpi/policies/b1k_policy.py
+7afc9498628d3295e3360a7b37eec81e98f82b4cce862409d957af3f78437779  /mnt/lustre/koa/scratch/lmoroz/openpi-comet-b1k/src/openpi/shared/eval_b1k_wrapper.py
+659aceb8e8f404cabb00b3697f474b068254e1245c544ffab73c0f64947334d3  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/OmniGibson/omnigibson/eval/utils/eval_utils.py
+998826feedcf8c28208681a809cbf4500d3da0cbf1f6d07a7384627e09726271  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/OmniGibson/omnigibson/robots/robot.py
+## og/src evaluator.py (pi0.5 runs) vs dagger evaluator.py
+26c90b2ae3f1af44b54aa3bddae03710c173d42909c3369eba0a976d31d7f0ae  /mnt/lustre/koa/scratch/lmoroz/og/src/OmniGibson/omnigibson/eval/evaluator.py

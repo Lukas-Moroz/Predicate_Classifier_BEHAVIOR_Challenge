@@ -1,0 +1,134 @@
+{
+  "model_id": "google/siglip-so400m-patch14-384",
+  "revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+  "snapshot_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/hf_cache/hub/models--google--siglip-so400m-patch14-384/snapshots/9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+  "hf_cache_root": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/hf_cache",
+  "hf_hub_cache": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/hf_cache/hub",
+  "sha256": {
+    ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+    "README.md": "96a172e58539296eadb939acf544287c14e20a0a426fbbff116518c2c8024a8b",
+    "config.json": "adc04928d8fd19a61822584fe0cf2e813e5ebac17f3e49fb1ea096860ae6457b",
+    "model.safetensors": "ea2abad2b7f8a9c1aa5e49a244d5d57ffa71c56f720c94bc5d240ef4d6e1d94a",
+    "preprocessor_config.json": "f59da2f87c3cd079bd4f8f3037e81b277c60c498e279a8020331f67a5a3157e8",
+    "special_tokens_map.json": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+    "spiece.model": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+    "tokenizer.json": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+    "tokenizer_config.json": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb"
+  },
+  "file_sizes": {
+    ".gitattributes": 1519,
+    "README.md": 4321,
+    "config.json": 576,
+    "model.safetensors": 3511950624,
+    "preprocessor_config.json": 368,
+    "special_tokens_map.json": 409,
+    "spiece.model": 798330,
+    "tokenizer.json": 2399357,
+    "tokenizer_config.json": 711
+  },
+  "upstream_lfs_sha256_matched": [
+    "model.safetensors",
+    "spiece.model"
+  ],
+  "image_size": 384,
+  "embed_dim": 1152,
+  "text_max_length": 64,
+  "text_padding": "max_length (64); SigLIP was trained this way",
+  "overlay_packages": [
+    {
+      "package": "transformers",
+      "version": "4.53.2",
+      "host_path": "/mnt/lustre/koa/scratch/lmoroz/og/pi05/openpi-comet-b1k/.venv/lib/python3.11/site-packages/transformers",
+      "dist_info": "/mnt/lustre/koa/scratch/lmoroz/og/pi05/openpi-comet-b1k/.venv/lib/python3.11/site-packages/transformers-4.53.2.dist-info",
+      "container_path": "/siglip-deps/transformers",
+      "overlay_link": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/encoder/overlay_site/transformers"
+    },
+    {
+      "package": "huggingface_hub",
+      "version": "0.34.4",
+      "host_path": "/mnt/lustre/koa/scratch/lmoroz/og/pi05/openpi-comet-b1k/.venv/lib/python3.11/site-packages/huggingface_hub",
+      "dist_info": "/mnt/lustre/koa/scratch/lmoroz/og/pi05/openpi-comet-b1k/.venv/lib/python3.11/site-packages/huggingface_hub-0.34.4.dist-info",
+      "container_path": "/siglip-deps/huggingface_hub",
+      "overlay_link": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/encoder/overlay_site/huggingface_hub"
+    },
+    {
+      "package": "tokenizers",
+      "version": "0.21.1",
+      "host_path": "/mnt/lustre/koa/scratch/lmoroz/og/pi05/openpi-comet-b1k/.venv/lib/python3.11/site-packages/tokenizers",
+      "dist_info": "/mnt/lustre/koa/scratch/lmoroz/og/pi05/openpi-comet-b1k/.venv/lib/python3.11/site-packages/tokenizers-0.21.1.dist-info",
+      "container_path": "/siglip-deps/tokenizers",
+      "overlay_link": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/encoder/overlay_site/tokenizers"
+    },
+    {
+      "package": "sentencepiece",
+      "version": "0.2.0",
+      "host_path": "/mnt/lustre/koa/scratch/lmoroz/og/pi05/openpi-comet-b1k/.venv/lib/python3.11/site-packages/sentencepiece",
+      "dist_info": "/mnt/lustre/koa/scratch/lmoroz/og/pi05/openpi-comet-b1k/.venv/lib/python3.11/site-packages/sentencepiece-0.2.0.dist-info",
+      "container_path": "/siglip-deps/sentencepiece",
+      "overlay_link": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/encoder/overlay_site/sentencepiece"
+    }
+  ],
+  "container": {
+    "sif": "/mnt/lustre/koa/scratch/lmoroz/og/behavior.sif",
+    "python": "/opt/conda/envs/behavior/bin/python",
+    "env_sh": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/encoder/env.sh",
+    "env_overlay": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/encoders/env_so400m.sh"
+  },
+  "offline_load_verified": true,
+  "load_check": {
+    "cpu_s_per_image_batch1_median": 4.933627636986785,
+    "cpu_s_per_image_batch8": 4.20912156412669,
+    "cpu_threads": 12,
+    "dtype": "float32",
+    "dummy_logits": [
+      -15.124086380004883,
+      -13.906994819641113
+    ],
+    "embed_dim": 1152,
+    "finite": true,
+    "image_processor": {
+      "mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "resample": 3,
+      "size": {
+        "height": 384,
+        "width": 384
+      },
+      "std": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "image_size": 384,
+    "logit_bias": -16.54642105102539,
+    "logit_scale_exp": 112.33287272335518,
+    "logit_scale_raw": 4.721466541290283,
+    "model_class": "SiglipModel",
+    "model_load_s": 0.6663085879990831,
+    "ok": true,
+    "params": {
+      "text": 449734896,
+      "total": 877960498,
+      "vision": 428225600
+    },
+    "patch_size": 14,
+    "processor_class": "SiglipProcessor",
+    "snapshot_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/hf_cache/hub/models--google--siglip-so400m-patch14-384/snapshots/9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+    "text_embed_dim": 1152,
+    "text_max_length": 64,
+    "tokenizer_class": "SiglipTokenizer",
+    "versions": {
+      "PIL": "11.3.0",
+      "huggingface_hub": "0.34.4",
+      "numpy": "1.26.0",
+      "sentencepiece": "0.2.0",
+      "tokenizers": "0.21.1",
+      "torch": "2.7.0+cu128",
+      "transformers": "4.53.2"
+    }
+  }
+}

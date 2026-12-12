@@ -1,0 +1,60 @@
+[
+  {
+    "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data/raw/rawdata/task-0070/episode_00700050.hdf5",
+    "versions": {
+      "omnigibson": {
+        "version": "3.8.0",
+        "git_hash": null
+      },
+      "bddl": {
+        "version": "3.7.0"
+      },
+      "behavior-1k-assets": {
+        "version": "3.7.2rc1"
+      },
+      "omnigibson-robot-assets": {
+        "version": "3.8.2"
+      }
+    },
+    "demo_group": "demo_1",
+    "scene": "house_double_floor_lower",
+    "outcome": "task_success",
+    "task": 70,
+    "instance": "bread_slice.n.01_1",
+    "split": "test_episode",
+    "transition_rows": [
+      1989
+    ],
+    "raw_episode_id": 700050,
+    "threshold_c": 0.0
+  },
+  {
+    "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data/raw/rawdata/task-0070/episode_00700050.hdf5",
+    "versions": {
+      "omnigibson": {
+        "version": "3.8.0",
+        "git_hash": null
+      },
+      "bddl": {
+        "version": "3.7.0"
+      },
+      "behavior-1k-assets": {
+        "version": "3.7.2rc1"
+      },
+      "omnigibson-robot-assets": {
+        "version": "3.8.2"
+      }
+    },
+    "demo_group": "demo_1",
+    "scene": "house_double_floor_lower",
+    "outcome": "task_success",
+    "task": 70,
+    "instance": "chicken_breast.n.02_1",
+    "split": "test_episode",
+    "transition_rows": [
+      1989
+    ],
+    "raw_episode_id": 700050,
+    "threshold_c": 0.0
+  }
+]

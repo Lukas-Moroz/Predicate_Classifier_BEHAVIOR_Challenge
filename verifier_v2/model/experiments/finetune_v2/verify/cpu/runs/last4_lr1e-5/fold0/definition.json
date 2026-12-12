@@ -1,0 +1,37 @@
+{
+  "amp": false,
+  "batch": 4,
+  "cache_definition": {
+    "encoder_revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+    "image_size": 384,
+    "layout": "uint8 [n,3,384,384] CHW",
+    "max_rows": 40,
+    "n_rows": 40,
+    "plan_sha256": "58f2d30ea10d211bb923a7d19864a9404d8511b012bf8df3e46abac7d106dba3",
+    "unit_frames": 64
+  },
+  "code_sha256": "d7bf921b4ad26fffdf4c1665c4be4c8b1d85b2b04e9fa3381c8d9ce585a20322",
+  "config": {
+    "blocks": 4,
+    "lr_backbone": 1e-05,
+    "lr_head": 0.0001
+  },
+  "config_id": "last4_lr1e-5",
+  "epochs": 3,
+  "fixed": {
+    "batch_size": 32,
+    "grad_clip": 1.0,
+    "head": {
+      "dropout": 0.5,
+      "hidden": 256
+    },
+    "seed": 0,
+    "warmup_steps": 100,
+    "weight_decay": 0.01
+  },
+  "fold": 0,
+  "head_init_sha256": "7ca7d6ab91d200626793b49e97896f07b5367b772049ec2a1d85e8e42f1df702",
+  "n_test": 9,
+  "n_train": 31,
+  "subset_sha256": "58f2d30ea10d211bb923a7d19864a9404d8511b012bf8df3e46abac7d106dba3"
+}

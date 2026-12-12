@@ -1,0 +1,29 @@
+{
+ "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "prompts": [
+  "board game",
+  "bottle of tea",
+  "chocolate chip cookie",
+  "club sandwich",
+  "fridge",
+  "half apple",
+  "jigsaw puzzle",
+  "packing box",
+  "tennis ball",
+  "toy box"
+ ],
+ "frames_sha256": "bfb6085a00e80b091fb3d028ffaa8540bce7e6e849c3efeb478f04c34c82376c",
+ "n_frames": 24363,
+ "chunk_frames": 500,
+ "score_floor": 0.01,
+ "top_k": 10,
+ "nms_iou": 0.5,
+ "owl_template": "a photo of a {}",
+ "fp16": false,
+ "samples": {
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/det_frames_b2_20261207/samples.parquet": "0c723e5e211d1924db6e0f3d8ef5f4632935cab34fd01183013f9a1f02b4a5b3"
+ },
+ "rows": null,
+ "source": "rollout_eval/detect_jpeg.py (JPEG frames; video_path=image_path, decode_frame=0)"
+}

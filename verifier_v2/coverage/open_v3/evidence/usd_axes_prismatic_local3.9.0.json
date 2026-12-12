@@ -1,0 +1,753 @@
+{
+ "bamfsz": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/bottom_cabinet/bamfsz/usd/bamfsz.encrypted.usd",
+  "encrypted_md5": "062a2c0ebc0c7c75ed9168a00c33fd7a",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "openable_joint_ids",
+   "orientations"
+  ],
+  "openable_joint_ids": {
+   "0": "j_link_1",
+   "2": "j_link_2",
+   "4": "j_link_3",
+   "6": "j_link_4"
+  },
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/bamfsz/joints/j_link_1",
+    "name": "j_link_1",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.3603561222553253,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/bamfsz/base_link"
+    ],
+    "body1": [
+     "/bamfsz/link_1"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/bamfsz/joints/j_link_2",
+    "name": "j_link_2",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.3603561222553253,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/bamfsz/base_link"
+    ],
+    "body1": [
+     "/bamfsz/link_2"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/bamfsz/joints/j_link_3",
+    "name": "j_link_3",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.36035609245300293,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/bamfsz/base_link"
+    ],
+    "body1": [
+     "/bamfsz/link_3"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/bamfsz/joints/j_link_4",
+    "name": "j_link_4",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.3603561222553253,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/bamfsz/base_link"
+    ],
+    "body1": [
+     "/bamfsz/link_4"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   }
+  ]
+ },
+ "jhymlr": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/bottom_cabinet/jhymlr/usd/jhymlr.encrypted.usd",
+  "encrypted_md5": "88cc1c6a55d330cd43e2af45fda456ee",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "openable_joint_ids",
+   "orientations"
+  ],
+  "openable_joint_ids": {
+   "0": "j_link_0",
+   "10": "j_link_5",
+   "2": "j_link_1",
+   "4": "j_link_2",
+   "6": "j_link_3",
+   "8": "j_link_4"
+  },
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/jhymlr/joints/j_link_0",
+    "name": "j_link_0",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.20061302185058594,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/jhymlr/base_link"
+    ],
+    "body1": [
+     "/jhymlr/link_0"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/jhymlr/joints/j_link_1",
+    "name": "j_link_1",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.20061302185058594,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/jhymlr/base_link"
+    ],
+    "body1": [
+     "/jhymlr/link_1"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/jhymlr/joints/j_link_2",
+    "name": "j_link_2",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.20061302185058594,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/jhymlr/base_link"
+    ],
+    "body1": [
+     "/jhymlr/link_2"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/jhymlr/joints/j_link_3",
+    "name": "j_link_3",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.20061302185058594,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/jhymlr/base_link"
+    ],
+    "body1": [
+     "/jhymlr/link_3"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/jhymlr/joints/j_link_4",
+    "name": "j_link_4",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.20061302185058594,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/jhymlr/base_link"
+    ],
+    "body1": [
+     "/jhymlr/link_4"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/jhymlr/joints/j_link_5",
+    "name": "j_link_5",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.20061302185058594,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/jhymlr/base_link"
+    ],
+    "body1": [
+     "/jhymlr/link_5"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   }
+  ]
+ },
+ "slgzfc": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/bottom_cabinet/slgzfc/usd/slgzfc.encrypted.usd",
+  "encrypted_md5": "a4e83c82e596ecd5899d93f665d90883",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "openable_joint_ids",
+   "orientations"
+  ],
+  "openable_joint_ids": {
+   "0": "j_link_1",
+   "2": "j_link_2",
+   "4": "j_link_3",
+   "6": "j_link_4"
+  },
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/slgzfc/joints/j_link_1",
+    "name": "j_link_1",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.3903714418411255,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/slgzfc/base_link"
+    ],
+    "body1": [
+     "/slgzfc/link_1"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/slgzfc/joints/j_link_2",
+    "name": "j_link_2",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.3903714418411255,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/slgzfc/base_link"
+    ],
+    "body1": [
+     "/slgzfc/link_2"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/slgzfc/joints/j_link_3",
+    "name": "j_link_3",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.3903714418411255,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/slgzfc/base_link"
+    ],
+    "body1": [
+     "/slgzfc/link_3"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   },
+   {
+    "path": "/slgzfc/joints/j_link_4",
+    "name": "j_link_4",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.3903714418411255,
+    "physics:axis": "X",
+    "physics:localRot0": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/slgzfc/base_link"
+    ],
+    "body1": [
+     "/slgzfc/link_4"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   }
+  ]
+ }
+}

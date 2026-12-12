@@ -1,0 +1,1351 @@
+{
+  "set": [
+    "inside",
+    "nextto",
+    "ontop",
+    "open"
+  ],
+  "coverage": {
+    "predicates": [
+      "inside",
+      "nextto",
+      "ontop",
+      "open"
+    ],
+    "k": 4,
+    "n_full_syntactic": 55,
+    "n_full_logical": 56,
+    "n_partial": 23,
+    "n_untouched": 22,
+    "template_coverage_pct": 74.58,
+    "mean_task_template_coverage_pct": 68.25,
+    "grounded_atom_coverage_pct": 79.42,
+    "full_syntactic_task_ids": [
+      "assembling_gift_baskets",
+      "boxing_books_up_for_storage",
+      "boxing_food_after_dinner",
+      "bringing_in_wood",
+      "bringing_paper_to_recycling",
+      "bringing_water",
+      "can_meat",
+      "carrying_in_groceries",
+      "carrying_out_garden_furniture",
+      "clean_up_broken_glass",
+      "clean_up_your_desk",
+      "cleaning_up_branches_and_twigs",
+      "cleaning_up_plates_and_food",
+      "clearing_food_from_table_into_fridge",
+      "collecting_aluminum_cans",
+      "collecting_childrens_toys",
+      "composting_waste",
+      "dispose_of_batteries",
+      "dispose_of_glass",
+      "freeze_fruit",
+      "hiding_Easter_eggs",
+      "laying_tile_floors",
+      "loading_the_car",
+      "make_gift_bags_for_baby_showers",
+      "make_rose_centerpieces",
+      "moving_boxes_to_storage",
+      "organizing_art_supplies",
+      "organizing_school_stuff",
+      "outfit_a_basic_toolbox",
+      "packing_meal_for_delivery",
+      "picking_up_toys",
+      "picking_up_trash",
+      "preparing_lunch_box",
+      "put_together_a_basic_pruning_kit",
+      "putting_away_Halloween_decorations",
+      "putting_away_toys",
+      "putting_dirty_dishes_in_sink",
+      "putting_dishes_away_after_cleaning",
+      "re_shelving_library_books",
+      "rearrange_your_room",
+      "rearranging_kitchen_furniture",
+      "set_up_a_coffee_station_in_your_kitchen",
+      "setting_the_table",
+      "setup_a_bar_for_a_cocktail_party",
+      "sorting_books_on_shelf",
+      "sorting_bottles_cans_and_paper",
+      "sorting_vegetables",
+      "store_batteries",
+      "store_honey",
+      "store_produce",
+      "storing_food",
+      "tidying_bathroom",
+      "tidying_bedroom",
+      "tidying_living_room",
+      "unloading_the_car"
+    ],
+    "logical_only_task_ids": [
+      "putting_up_Christmas_decorations_inside"
+    ],
+    "partial_task_ids": [
+      "canning_food",
+      "chop_an_onion",
+      "clean_your_rusty_garden_tools",
+      "cook_a_brisket",
+      "cook_a_frozen_pie",
+      "cook_bacon",
+      "cook_broccolini",
+      "cook_brussels_sprouts",
+      "freeze_pies",
+      "getting_organized_for_work",
+      "halve_an_egg",
+      "installing_a_fax_machine",
+      "installing_a_modem",
+      "installing_a_scanner",
+      "make_pizza",
+      "polishing_shoes",
+      "putting_shoes_on_rack",
+      "putting_up_Christmas_decorations_inside",
+      "setting_mousetraps",
+      "setting_the_fire",
+      "slicing_vegetables",
+      "sorting_household_items",
+      "thawing_frozen_food"
+    ]
+  },
+  "polarity_of_members": {
+    "inside": {
+      "n_tasks": 54,
+      "positive_templates": 114,
+      "negative_templates": 9,
+      "n_tasks_negative_only": 1
+    },
+    "nextto": {
+      "n_tasks": 16,
+      "positive_templates": 36,
+      "negative_templates": 0,
+      "n_tasks_negative_only": 0
+    },
+    "ontop": {
+      "n_tasks": 40,
+      "positive_templates": 81,
+      "negative_templates": 0,
+      "n_tasks_negative_only": 0
+    },
+    "open": {
+      "n_tasks": 22,
+      "positive_templates": 0,
+      "negative_templates": 27,
+      "n_tasks_negative_only": 22
+    }
+  },
+  "unique_contribution": {
+    "inside": {
+      "tasks_lost_if_removed_syntactic": 45,
+      "tasks_lost_if_removed_logical": 45,
+      "tasks_lost_ids": [
+        "assembling_gift_baskets",
+        "boxing_books_up_for_storage",
+        "boxing_food_after_dinner",
+        "bringing_paper_to_recycling",
+        "can_meat",
+        "carrying_in_groceries",
+        "clean_up_broken_glass",
+        "clean_up_your_desk",
+        "cleaning_up_branches_and_twigs",
+        "cleaning_up_plates_and_food",
+        "clearing_food_from_table_into_fridge",
+        "collecting_aluminum_cans",
+        "collecting_childrens_toys",
+        "composting_waste",
+        "dispose_of_batteries",
+        "dispose_of_glass",
+        "freeze_fruit",
+        "hiding_Easter_eggs",
+        "loading_the_car",
+        "make_gift_bags_for_baby_showers",
+        "make_rose_centerpieces",
+        "organizing_art_supplies",
+        "organizing_school_stuff",
+        "outfit_a_basic_toolbox",
+        "packing_meal_for_delivery",
+        "picking_up_toys",
+        "picking_up_trash",
+        "preparing_lunch_box",
+        "put_together_a_basic_pruning_kit",
+        "putting_away_Halloween_decorations",
+        "putting_away_toys",
+        "putting_dirty_dishes_in_sink",
+        "putting_dishes_away_after_cleaning",
+        "re_shelving_library_books",
+        "rearranging_kitchen_furniture",
+        "setup_a_bar_for_a_cocktail_party",
+        "sorting_books_on_shelf",
+        "sorting_bottles_cans_and_paper",
+        "sorting_vegetables",
+        "store_batteries",
+        "store_honey",
+        "store_produce",
+        "storing_food",
+        "tidying_bathroom",
+        "tidying_living_room"
+      ]
+    },
+    "nextto": {
+      "tasks_lost_if_removed_syntactic": 8,
+      "tasks_lost_if_removed_logical": 9,
+      "tasks_lost_ids": [
+        "hiding_Easter_eggs",
+        "laying_tile_floors",
+        "putting_away_Halloween_decorations",
+        "set_up_a_coffee_station_in_your_kitchen",
+        "setting_the_table",
+        "setup_a_bar_for_a_cocktail_party",
+        "tidying_bedroom",
+        "unloading_the_car"
+      ]
+    },
+    "ontop": {
+      "tasks_lost_if_removed_syntactic": 26,
+      "tasks_lost_if_removed_logical": 27,
+      "tasks_lost_ids": [
+        "boxing_food_after_dinner",
+        "bringing_in_wood",
+        "bringing_water",
+        "carrying_out_garden_furniture",
+        "clean_up_your_desk",
+        "cleaning_up_branches_and_twigs",
+        "cleaning_up_plates_and_food",
+        "dispose_of_batteries",
+        "hiding_Easter_eggs",
+        "laying_tile_floors",
+        "make_gift_bags_for_baby_showers",
+        "make_rose_centerpieces",
+        "moving_boxes_to_storage",
+        "organizing_art_supplies",
+        "organizing_school_stuff",
+        "outfit_a_basic_toolbox",
+        "packing_meal_for_delivery",
+        "put_together_a_basic_pruning_kit",
+        "rearrange_your_room",
+        "set_up_a_coffee_station_in_your_kitchen",
+        "setting_the_table",
+        "setup_a_bar_for_a_cocktail_party",
+        "sorting_books_on_shelf",
+        "tidying_bathroom",
+        "tidying_bedroom",
+        "tidying_living_room"
+      ]
+    },
+    "open": {
+      "tasks_lost_if_removed_syntactic": 15,
+      "tasks_lost_if_removed_logical": 15,
+      "tasks_lost_ids": [
+        "boxing_food_after_dinner",
+        "bringing_paper_to_recycling",
+        "bringing_water",
+        "can_meat",
+        "carrying_in_groceries",
+        "clean_up_your_desk",
+        "cleaning_up_plates_and_food",
+        "clearing_food_from_table_into_fridge",
+        "freeze_fruit",
+        "outfit_a_basic_toolbox",
+        "preparing_lunch_box",
+        "put_together_a_basic_pruning_kit",
+        "putting_away_Halloween_decorations",
+        "putting_dishes_away_after_cleaning",
+        "rearranging_kitchen_furniture"
+      ]
+    }
+  },
+  "marginal_additions": [
+    {
+      "add": "covered",
+      "gain_syntactic": 13,
+      "gain_logical": 13,
+      "new_task_ids": [
+        "clean_a_keyboard",
+        "clean_a_patio",
+        "clean_a_trumpet",
+        "clean_boxing_gloves",
+        "clean_your_rusty_garden_tools",
+        "polishing_shoes",
+        "scrubbing_bathroom_floor",
+        "spraying_for_bugs",
+        "spraying_fruit_trees",
+        "sweeping_garage",
+        "vacuuming_floors",
+        "wash_a_baseball_cap",
+        "wash_dog_toys"
+      ]
+    },
+    {
+      "add": "cooked",
+      "gain_syntactic": 5,
+      "gain_logical": 5,
+      "new_task_ids": [
+        "cook_a_brisket",
+        "cook_a_frozen_pie",
+        "cook_bacon",
+        "cook_broccolini",
+        "cook_hot_dogs"
+      ]
+    },
+    {
+      "add": "toggled_on",
+      "gain_syntactic": 5,
+      "gain_logical": 5,
+      "new_task_ids": [
+        "installing_a_fax_machine",
+        "installing_a_modem",
+        "installing_a_scanner",
+        "turning_on_radio",
+        "turning_out_all_lights_before_sleep"
+      ]
+    },
+    {
+      "add": "attached",
+      "gain_syntactic": 4,
+      "gain_logical": 4,
+      "new_task_ids": [
+        "attach_a_camera_to_a_tripod",
+        "hanging_pictures",
+        "installing_smoke_detectors",
+        "make_cabinet_doors"
+      ]
+    },
+    {
+      "add": "real",
+      "gain_syntactic": 4,
+      "gain_logical": 4,
+      "new_task_ids": [
+        "chopping_wood",
+        "halve_an_egg",
+        "make_pizza",
+        "slicing_vegetables"
+      ]
+    },
+    {
+      "add": "under",
+      "gain_syntactic": 3,
+      "gain_logical": 3,
+      "new_task_ids": [
+        "getting_organized_for_work",
+        "setting_mousetraps",
+        "sorting_household_items"
+      ]
+    },
+    {
+      "add": "touching",
+      "gain_syntactic": 2,
+      "gain_logical": 2,
+      "new_task_ids": [
+        "putting_shoes_on_rack",
+        "stacking_wood"
+      ]
+    },
+    {
+      "add": "frozen",
+      "gain_syntactic": 1,
+      "gain_logical": 1,
+      "new_task_ids": [
+        "freeze_pies"
+      ]
+    },
+    {
+      "add": "contains",
+      "gain_syntactic": 0,
+      "gain_logical": 0,
+      "new_task_ids": []
+    },
+    {
+      "add": "filled",
+      "gain_syntactic": 0,
+      "gain_logical": 0,
+      "new_task_ids": []
+    },
+    {
+      "add": "on_fire",
+      "gain_syntactic": 0,
+      "gain_logical": 0,
+      "new_task_ids": []
+    }
+  ],
+  "best_single_swaps": [
+    {
+      "drop": "nextto",
+      "add": "covered",
+      "n_full_syntactic": 59,
+      "n_full_logical": 59
+    },
+    {
+      "drop": "open",
+      "add": "covered",
+      "n_full_syntactic": 52,
+      "n_full_logical": 53
+    },
+    {
+      "drop": "nextto",
+      "add": "cooked",
+      "n_full_syntactic": 52,
+      "n_full_logical": 52
+    },
+    {
+      "drop": "nextto",
+      "add": "attached",
+      "n_full_syntactic": 51,
+      "n_full_logical": 51
+    },
+    {
+      "drop": "nextto",
+      "add": "real",
+      "n_full_syntactic": 51,
+      "n_full_logical": 51
+    },
+    {
+      "drop": "nextto",
+      "add": "toggled_on",
+      "n_full_syntactic": 50,
+      "n_full_logical": 50
+    },
+    {
+      "drop": "nextto",
+      "add": "touching",
+      "n_full_syntactic": 48,
+      "n_full_logical": 49
+    },
+    {
+      "drop": "nextto",
+      "add": "frozen",
+      "n_full_syntactic": 48,
+      "n_full_logical": 48
+    }
+  ],
+  "partial_tasks_missing_predicates": [
+    {
+      "task_id": "canning_food",
+      "missing": [
+        "contains",
+        "filled",
+        "real"
+      ],
+      "has": [
+        "inside",
+        "open"
+      ]
+    },
+    {
+      "task_id": "chop_an_onion",
+      "missing": [
+        "contains",
+        "real"
+      ],
+      "has": [
+        "inside"
+      ]
+    },
+    {
+      "task_id": "clean_your_rusty_garden_tools",
+      "missing": [
+        "covered"
+      ],
+      "has": [
+        "inside",
+        "open"
+      ]
+    },
+    {
+      "task_id": "cook_a_brisket",
+      "missing": [
+        "cooked"
+      ],
+      "has": [
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "cook_a_frozen_pie",
+      "missing": [
+        "cooked"
+      ],
+      "has": [
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "cook_bacon",
+      "missing": [
+        "cooked"
+      ],
+      "has": [
+        "open"
+      ]
+    },
+    {
+      "task_id": "cook_broccolini",
+      "missing": [
+        "cooked"
+      ],
+      "has": [
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "cook_brussels_sprouts",
+      "missing": [
+        "cooked",
+        "real"
+      ],
+      "has": [
+        "inside",
+        "open"
+      ]
+    },
+    {
+      "task_id": "freeze_pies",
+      "missing": [
+        "frozen"
+      ],
+      "has": [
+        "inside",
+        "open"
+      ]
+    },
+    {
+      "task_id": "getting_organized_for_work",
+      "missing": [
+        "under"
+      ],
+      "has": [
+        "nextto",
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "halve_an_egg",
+      "missing": [
+        "real"
+      ],
+      "has": [
+        "inside",
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "installing_a_fax_machine",
+      "missing": [
+        "toggled_on"
+      ],
+      "has": [
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "installing_a_modem",
+      "missing": [
+        "toggled_on"
+      ],
+      "has": [
+        "nextto",
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "installing_a_scanner",
+      "missing": [
+        "toggled_on"
+      ],
+      "has": [
+        "nextto"
+      ]
+    },
+    {
+      "task_id": "make_pizza",
+      "missing": [
+        "real"
+      ],
+      "has": [
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "polishing_shoes",
+      "missing": [
+        "covered"
+      ],
+      "has": [
+        "nextto",
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "putting_shoes_on_rack",
+      "missing": [
+        "touching"
+      ],
+      "has": [
+        "nextto"
+      ]
+    },
+    {
+      "task_id": "putting_up_Christmas_decorations_inside",
+      "missing": [
+        "touching",
+        "under"
+      ],
+      "has": [
+        "nextto",
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "setting_mousetraps",
+      "missing": [
+        "under"
+      ],
+      "has": [
+        "nextto",
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "setting_the_fire",
+      "missing": [
+        "on_fire",
+        "toggled_on"
+      ],
+      "has": [
+        "inside",
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "slicing_vegetables",
+      "missing": [
+        "real"
+      ],
+      "has": [
+        "open"
+      ]
+    },
+    {
+      "task_id": "sorting_household_items",
+      "missing": [
+        "under"
+      ],
+      "has": [
+        "inside",
+        "nextto",
+        "ontop"
+      ]
+    },
+    {
+      "task_id": "thawing_frozen_food",
+      "missing": [
+        "frozen",
+        "toggled_on"
+      ],
+      "has": [
+        "inside",
+        "ontop",
+        "open"
+      ]
+    }
+  ],
+  "missing_predicate_frequency_among_partial": {
+    "real": 6,
+    "cooked": 5,
+    "toggled_on": 5,
+    "under": 4,
+    "contains": 2,
+    "covered": 2,
+    "frozen": 2,
+    "touching": 2,
+    "filled": 1,
+    "on_fire": 1
+  },
+  "partial_tasks_missing_exactly_one": {
+    "cooked": 4,
+    "real": 3,
+    "toggled_on": 3,
+    "under": 3,
+    "covered": 2,
+    "frozen": 1,
+    "touching": 1
+  },
+  "rank_among_same_size_sets": {
+    "n_sets": 1365,
+    "n_strictly_better_syntactic": 1,
+    "n_tied_syntactic_incl_self": 1
+  },
+  "diversity_of_fully_covered": {
+    "n_tasks": 55,
+    "n_scene_models": 7,
+    "scene_models": {
+      "house_single_floor": 18,
+      "house_double_floor_lower": 17,
+      "house_double_floor_upper": 5,
+      "restaurant_diner": 5,
+      "Rs_int": 4,
+      "hotel_suite_large": 4,
+      "office_cubicles_right": 2
+    },
+    "n_room_types": 15,
+    "room_types": {
+      "kitchen": 24,
+      "living_room": 18,
+      "bedroom": 8,
+      "dining_room": 6,
+      "corridor": 5,
+      "garage": 5,
+      "garden": 5,
+      "bathroom": 4,
+      "entryway": 4,
+      "childs_room": 3,
+      "bar": 1,
+      "copy_room": 1,
+      "private_office": 1,
+      "shared_office": 1,
+      "utility_room": 1
+    },
+    "families": {
+      "rearrangement": 40,
+      "rearrangement_with_articulation": 15
+    },
+    "n_goal_object_categories": 144,
+    "n_manipulated_categories": 120,
+    "n_receptacle_categories": 47,
+    "top_receptacles_by_task_count": {
+      "cabinet.n.01": 7,
+      "floor.n.01": 7,
+      "ashcan.n.01": 6,
+      "electric_refrigerator.n.01": 6,
+      "bookcase.n.01": 5,
+      "coffee_table.n.01": 4,
+      "sink.n.01": 4,
+      "bed.n.01": 3,
+      "bucket.n.01": 3,
+      "desk.n.01": 3,
+      "tupperware.n.01": 3,
+      "carryall.n.01": 2
+    },
+    "median_templates_per_task": 4,
+    "median_grounded_atoms_per_task": 6,
+    "median_demo_duration": 358,
+    "max_demo_duration": 869
+  },
+  "best_same_size_alternatives": [
+    {
+      "set": [
+        "covered",
+        "inside",
+        "ontop",
+        "open"
+      ],
+      "n_full_syntactic": 59,
+      "n_full_logical": 59,
+      "n_partial": 27,
+      "template_coverage_pct": 70.11,
+      "full_syntactic_task_ids": [
+        "assembling_gift_baskets",
+        "boxing_books_up_for_storage",
+        "boxing_food_after_dinner",
+        "bringing_in_wood",
+        "bringing_paper_to_recycling",
+        "bringing_water",
+        "can_meat",
+        "carrying_in_groceries",
+        "carrying_out_garden_furniture",
+        "clean_a_keyboard",
+        "clean_a_patio",
+        "clean_a_trumpet",
+        "clean_boxing_gloves",
+        "clean_up_broken_glass",
+        "clean_up_your_desk",
+        "clean_your_rusty_garden_tools",
+        "cleaning_up_branches_and_twigs",
+        "cleaning_up_plates_and_food",
+        "clearing_food_from_table_into_fridge",
+        "collecting_aluminum_cans",
+        "collecting_childrens_toys",
+        "composting_waste",
+        "dispose_of_batteries",
+        "dispose_of_glass",
+        "freeze_fruit",
+        "loading_the_car",
+        "make_gift_bags_for_baby_showers",
+        "make_rose_centerpieces",
+        "moving_boxes_to_storage",
+        "organizing_art_supplies",
+        "organizing_school_stuff",
+        "outfit_a_basic_toolbox",
+        "packing_meal_for_delivery",
+        "picking_up_toys",
+        "picking_up_trash",
+        "preparing_lunch_box",
+        "put_together_a_basic_pruning_kit",
+        "putting_away_toys",
+        "putting_dirty_dishes_in_sink",
+        "putting_dishes_away_after_cleaning",
+        "re_shelving_library_books",
+        "rearrange_your_room",
+        "rearranging_kitchen_furniture",
+        "scrubbing_bathroom_floor",
+        "sorting_books_on_shelf",
+        "sorting_bottles_cans_and_paper",
+        "sorting_vegetables",
+        "spraying_for_bugs",
+        "spraying_fruit_trees",
+        "store_batteries",
+        "store_honey",
+        "store_produce",
+        "storing_food",
+        "sweeping_garage",
+        "tidying_bathroom",
+        "tidying_living_room",
+        "vacuuming_floors",
+        "wash_a_baseball_cap",
+        "wash_dog_toys"
+      ],
+      "diversity_of_fully_covered": {
+        "n_tasks": 59,
+        "n_scene_models": 7,
+        "scene_models": {
+          "house_single_floor": 20,
+          "house_double_floor_lower": 18,
+          "house_double_floor_upper": 7,
+          "Rs_int": 4,
+          "hotel_suite_large": 4,
+          "restaurant_diner": 4,
+          "office_cubicles_right": 2
+        },
+        "n_room_types": 14,
+        "room_types": {
+          "kitchen": 22,
+          "living_room": 16,
+          "bedroom": 9,
+          "garden": 8,
+          "dining_room": 5,
+          "garage": 5,
+          "bathroom": 4,
+          "corridor": 4,
+          "entryway": 4,
+          "utility_room": 4,
+          "childs_room": 3,
+          "private_office": 2,
+          "copy_room": 1,
+          "shared_office": 1
+        },
+        "families": {
+          "rearrangement": 33,
+          "rearrangement_with_articulation": 14,
+          "substance_or_cleaning": 12
+        },
+        "n_goal_object_categories": 136,
+        "n_manipulated_categories": 102,
+        "n_receptacle_categories": 35,
+        "top_receptacles_by_task_count": {
+          "ashcan.n.01": 6,
+          "cabinet.n.01": 6,
+          "electric_refrigerator.n.01": 6,
+          "floor.n.01": 6,
+          "bookcase.n.01": 5,
+          "coffee_table.n.01": 4,
+          "sink.n.01": 4,
+          "desk.n.01": 3,
+          "toolbox.n.01": 3,
+          "tupperware.n.01": 3,
+          "bed.n.01": 2,
+          "bucket.n.01": 2
+        },
+        "median_templates_per_task": 2,
+        "median_grounded_atoms_per_task": 5,
+        "median_demo_duration": 328,
+        "max_demo_duration": 869
+      }
+    },
+    {
+      "set": [
+        "covered",
+        "inside",
+        "nextto",
+        "ontop"
+      ],
+      "n_full_syntactic": 52,
+      "n_full_logical": 53,
+      "n_partial": 35,
+      "template_coverage_pct": 72.63,
+      "full_syntactic_task_ids": [
+        "assembling_gift_baskets",
+        "boxing_books_up_for_storage",
+        "bringing_in_wood",
+        "carrying_out_garden_furniture",
+        "clean_a_keyboard",
+        "clean_a_patio",
+        "clean_a_trumpet",
+        "clean_boxing_gloves",
+        "clean_up_broken_glass",
+        "cleaning_up_branches_and_twigs",
+        "collecting_aluminum_cans",
+        "collecting_childrens_toys",
+        "composting_waste",
+        "dispose_of_batteries",
+        "dispose_of_glass",
+        "hiding_Easter_eggs",
+        "laying_tile_floors",
+        "loading_the_car",
+        "make_gift_bags_for_baby_showers",
+        "make_rose_centerpieces",
+        "moving_boxes_to_storage",
+        "organizing_art_supplies",
+        "organizing_school_stuff",
+        "packing_meal_for_delivery",
+        "picking_up_toys",
+        "picking_up_trash",
+        "polishing_shoes",
+        "putting_away_toys",
+        "putting_dirty_dishes_in_sink",
+        "re_shelving_library_books",
+        "rearrange_your_room",
+        "scrubbing_bathroom_floor",
+        "set_up_a_coffee_station_in_your_kitchen",
+        "setting_the_table",
+        "setup_a_bar_for_a_cocktail_party",
+        "sorting_books_on_shelf",
+        "sorting_bottles_cans_and_paper",
+        "sorting_vegetables",
+        "spraying_for_bugs",
+        "spraying_fruit_trees",
+        "store_batteries",
+        "store_honey",
+        "store_produce",
+        "storing_food",
+        "sweeping_garage",
+        "tidying_bathroom",
+        "tidying_bedroom",
+        "tidying_living_room",
+        "unloading_the_car",
+        "vacuuming_floors",
+        "wash_a_baseball_cap",
+        "wash_dog_toys"
+      ],
+      "diversity_of_fully_covered": {
+        "n_tasks": 52,
+        "n_scene_models": 7,
+        "scene_models": {
+          "house_double_floor_lower": 14,
+          "house_single_floor": 14,
+          "house_double_floor_upper": 7,
+          "hotel_suite_large": 5,
+          "restaurant_diner": 5,
+          "Rs_int": 4,
+          "office_cubicles_right": 3
+        },
+        "n_room_types": 15,
+        "room_types": {
+          "living_room": 16,
+          "kitchen": 13,
+          "bedroom": 11,
+          "garden": 7,
+          "bathroom": 5,
+          "corridor": 5,
+          "dining_room": 5,
+          "entryway": 4,
+          "garage": 4,
+          "utility_room": 3,
+          "childs_room": 2,
+          "private_office": 2,
+          "bar": 1,
+          "copy_room": 1,
+          "shared_office": 1
+        },
+        "families": {
+          "rearrangement": 40,
+          "substance_or_cleaning": 12
+        },
+        "n_goal_object_categories": 124,
+        "n_manipulated_categories": 89,
+        "n_receptacle_categories": 43,
+        "top_receptacles_by_task_count": {
+          "ashcan.n.01": 6,
+          "floor.n.01": 6,
+          "bookcase.n.01": 4,
+          "bed.n.01": 3,
+          "bucket.n.01": 3,
+          "cabinet.n.01": 3,
+          "coffee_table.n.01": 3,
+          "carryall.n.01": 2,
+          "countertop.n.01": 2,
+          "desk.n.01": 2,
+          "lawn.n.01": 2,
+          "sack.n.01": 2
+        },
+        "median_templates_per_task": 2.0,
+        "median_grounded_atoms_per_task": 4.0,
+        "median_demo_duration": 326.5,
+        "max_demo_duration": 869
+      }
+    },
+    {
+      "set": [
+        "cooked",
+        "inside",
+        "ontop",
+        "open"
+      ],
+      "n_full_syntactic": 52,
+      "n_full_logical": 52,
+      "n_partial": 24,
+      "template_coverage_pct": 66.48,
+      "full_syntactic_task_ids": [
+        "assembling_gift_baskets",
+        "boxing_books_up_for_storage",
+        "boxing_food_after_dinner",
+        "bringing_in_wood",
+        "bringing_paper_to_recycling",
+        "bringing_water",
+        "can_meat",
+        "carrying_in_groceries",
+        "carrying_out_garden_furniture",
+        "clean_up_broken_glass",
+        "clean_up_your_desk",
+        "cleaning_up_branches_and_twigs",
+        "cleaning_up_plates_and_food",
+        "clearing_food_from_table_into_fridge",
+        "collecting_aluminum_cans",
+        "collecting_childrens_toys",
+        "composting_waste",
+        "cook_a_brisket",
+        "cook_a_frozen_pie",
+        "cook_bacon",
+        "cook_broccolini",
+        "cook_hot_dogs",
+        "dispose_of_batteries",
+        "dispose_of_glass",
+        "freeze_fruit",
+        "loading_the_car",
+        "make_gift_bags_for_baby_showers",
+        "make_rose_centerpieces",
+        "moving_boxes_to_storage",
+        "organizing_art_supplies",
+        "organizing_school_stuff",
+        "outfit_a_basic_toolbox",
+        "packing_meal_for_delivery",
+        "picking_up_toys",
+        "picking_up_trash",
+        "preparing_lunch_box",
+        "put_together_a_basic_pruning_kit",
+        "putting_away_toys",
+        "putting_dirty_dishes_in_sink",
+        "putting_dishes_away_after_cleaning",
+        "re_shelving_library_books",
+        "rearrange_your_room",
+        "rearranging_kitchen_furniture",
+        "sorting_books_on_shelf",
+        "sorting_bottles_cans_and_paper",
+        "sorting_vegetables",
+        "store_batteries",
+        "store_honey",
+        "store_produce",
+        "storing_food",
+        "tidying_bathroom",
+        "tidying_living_room"
+      ],
+      "diversity_of_fully_covered": {
+        "n_tasks": 52,
+        "n_scene_models": 7,
+        "scene_models": {
+          "house_single_floor": 17,
+          "house_double_floor_lower": 15,
+          "restaurant_diner": 6,
+          "house_double_floor_upper": 5,
+          "Rs_int": 4,
+          "hotel_suite_large": 4,
+          "office_cubicles_right": 1
+        },
+        "n_room_types": 14,
+        "room_types": {
+          "kitchen": 27,
+          "living_room": 16,
+          "bedroom": 7,
+          "dining_room": 5,
+          "corridor": 4,
+          "entryway": 4,
+          "garage": 4,
+          "garden": 4,
+          "bathroom": 3,
+          "childs_room": 3,
+          "copy_room": 1,
+          "private_office": 1,
+          "shared_office": 1,
+          "utility_room": 1
+        },
+        "families": {
+          "rearrangement": 33,
+          "rearrangement_with_articulation": 14,
+          "thermal": 5
+        },
+        "n_goal_object_categories": 131,
+        "n_manipulated_categories": 105,
+        "n_receptacle_categories": 40,
+        "top_receptacles_by_task_count": {
+          "ashcan.n.01": 6,
+          "cabinet.n.01": 6,
+          "electric_refrigerator.n.01": 6,
+          "floor.n.01": 6,
+          "bookcase.n.01": 5,
+          "coffee_table.n.01": 4,
+          "sink.n.01": 4,
+          "desk.n.01": 3,
+          "tupperware.n.01": 3,
+          "bed.n.01": 2,
+          "bucket.n.01": 2,
+          "carryall.n.01": 2
+        },
+        "median_templates_per_task": 3.0,
+        "median_grounded_atoms_per_task": 6.0,
+        "median_demo_duration": 332.5,
+        "max_demo_duration": 869
+      }
+    },
+    {
+      "set": [
+        "inside",
+        "ontop",
+        "open",
+        "real"
+      ],
+      "n_full_syntactic": 51,
+      "n_full_logical": 51,
+      "n_partial": 27,
+      "template_coverage_pct": 71.23,
+      "full_syntactic_task_ids": [
+        "assembling_gift_baskets",
+        "boxing_books_up_for_storage",
+        "boxing_food_after_dinner",
+        "bringing_in_wood",
+        "bringing_paper_to_recycling",
+        "bringing_water",
+        "can_meat",
+        "carrying_in_groceries",
+        "carrying_out_garden_furniture",
+        "chopping_wood",
+        "clean_up_broken_glass",
+        "clean_up_your_desk",
+        "cleaning_up_branches_and_twigs",
+        "cleaning_up_plates_and_food",
+        "clearing_food_from_table_into_fridge",
+        "collecting_aluminum_cans",
+        "collecting_childrens_toys",
+        "composting_waste",
+        "dispose_of_batteries",
+        "dispose_of_glass",
+        "freeze_fruit",
+        "halve_an_egg",
+        "loading_the_car",
+        "make_gift_bags_for_baby_showers",
+        "make_pizza",
+        "make_rose_centerpieces",
+        "moving_boxes_to_storage",
+        "organizing_art_supplies",
+        "organizing_school_stuff",
+        "outfit_a_basic_toolbox",
+        "packing_meal_for_delivery",
+        "picking_up_toys",
+        "picking_up_trash",
+        "preparing_lunch_box",
+        "put_together_a_basic_pruning_kit",
+        "putting_away_toys",
+        "putting_dirty_dishes_in_sink",
+        "putting_dishes_away_after_cleaning",
+        "re_shelving_library_books",
+        "rearrange_your_room",
+        "rearranging_kitchen_furniture",
+        "slicing_vegetables",
+        "sorting_books_on_shelf",
+        "sorting_bottles_cans_and_paper",
+        "sorting_vegetables",
+        "store_batteries",
+        "store_honey",
+        "store_produce",
+        "storing_food",
+        "tidying_bathroom",
+        "tidying_living_room"
+      ],
+      "diversity_of_fully_covered": {
+        "n_tasks": 51,
+        "n_scene_models": 7,
+        "scene_models": {
+          "house_single_floor": 17,
+          "house_double_floor_lower": 16,
+          "house_double_floor_upper": 5,
+          "Rs_int": 4,
+          "hotel_suite_large": 4,
+          "restaurant_diner": 4,
+          "office_cubicles_right": 1
+        },
+        "n_room_types": 14,
+        "room_types": {
+          "kitchen": 25,
+          "living_room": 16,
+          "bedroom": 7,
+          "dining_room": 5,
+          "garden": 5,
+          "corridor": 4,
+          "entryway": 4,
+          "garage": 4,
+          "bathroom": 3,
+          "childs_room": 3,
+          "copy_room": 1,
+          "private_office": 1,
+          "shared_office": 1,
+          "utility_room": 1
+        },
+        "families": {
+          "rearrangement": 33,
+          "rearrangement_with_articulation": 14,
+          "transformation": 4
+        },
+        "n_goal_object_categories": 130,
+        "n_manipulated_categories": 102,
+        "n_receptacle_categories": 36,
+        "top_receptacles_by_task_count": {
+          "ashcan.n.01": 6,
+          "cabinet.n.01": 6,
+          "electric_refrigerator.n.01": 6,
+          "floor.n.01": 6,
+          "bookcase.n.01": 5,
+          "sink.n.01": 5,
+          "coffee_table.n.01": 4,
+          "desk.n.01": 3,
+          "tupperware.n.01": 3,
+          "bed.n.01": 2,
+          "bucket.n.01": 2,
+          "carryall.n.01": 2
+        },
+        "median_templates_per_task": 4,
+        "median_grounded_atoms_per_task": 6,
+        "median_demo_duration": 358,
+        "max_demo_duration": 869
+      }
+    }
+  ],
+  "smallest_set_meeting_20_syntactic": {
+    "k": 2,
+    "best_set": [
+      "inside",
+      "ontop"
+    ],
+    "n_full_syntactic": 33,
+    "n_sets_meeting": 9,
+    "diversity_of_fully_covered": {
+      "n_tasks": 33,
+      "n_scene_models": 7,
+      "scene_models": {
+        "house_double_floor_lower": 8,
+        "house_single_floor": 7,
+        "house_double_floor_upper": 5,
+        "Rs_int": 4,
+        "hotel_suite_large": 4,
+        "restaurant_diner": 4,
+        "office_cubicles_right": 1
+      },
+      "n_room_types": 13,
+      "room_types": {
+        "living_room": 15,
+        "kitchen": 11,
+        "bedroom": 7,
+        "corridor": 4,
+        "dining_room": 4,
+        "entryway": 4,
+        "bathroom": 3,
+        "garden": 3,
+        "childs_room": 2,
+        "garage": 2,
+        "copy_room": 1,
+        "private_office": 1,
+        "shared_office": 1
+      },
+      "families": {
+        "rearrangement": 33
+      },
+      "n_goal_object_categories": 87,
+      "n_manipulated_categories": 69,
+      "n_receptacle_categories": 28,
+      "top_receptacles_by_task_count": {
+        "ashcan.n.01": 6,
+        "floor.n.01": 5,
+        "bookcase.n.01": 4,
+        "cabinet.n.01": 3,
+        "coffee_table.n.01": 3,
+        "bed.n.01": 2,
+        "bucket.n.01": 2,
+        "carryall.n.01": 2,
+        "desk.n.01": 2,
+        "sack.n.01": 2,
+        "sink.n.01": 2,
+        "storage_container.n.01": 2
+      },
+      "median_templates_per_task": 2,
+      "median_grounded_atoms_per_task": 5,
+      "median_demo_duration": 337,
+      "max_demo_duration": 869
+    }
+  },
+  "smallest_set_meeting_20_logical": {
+    "k": 2,
+    "best_set": [
+      "inside",
+      "ontop"
+    ],
+    "n_full_logical": 33,
+    "n_sets_meeting": 9,
+    "diversity_of_fully_covered": {
+      "n_tasks": 33,
+      "n_scene_models": 7,
+      "scene_models": {
+        "house_double_floor_lower": 8,
+        "house_single_floor": 7,
+        "house_double_floor_upper": 5,
+        "Rs_int": 4,
+        "hotel_suite_large": 4,
+        "restaurant_diner": 4,
+        "office_cubicles_right": 1
+      },
+      "n_room_types": 13,
+      "room_types": {
+        "living_room": 15,
+        "kitchen": 11,
+        "bedroom": 7,
+        "corridor": 4,
+        "dining_room": 4,
+        "entryway": 4,
+        "bathroom": 3,
+        "garden": 3,
+        "childs_room": 2,
+        "garage": 2,
+        "copy_room": 1,
+        "private_office": 1,
+        "shared_office": 1
+      },
+      "families": {
+        "rearrangement": 33
+      },
+      "n_goal_object_categories": 87,
+      "n_manipulated_categories": 69,
+      "n_receptacle_categories": 28,
+      "top_receptacles_by_task_count": {
+        "ashcan.n.01": 6,
+        "floor.n.01": 5,
+        "bookcase.n.01": 4,
+        "cabinet.n.01": 3,
+        "coffee_table.n.01": 3,
+        "bed.n.01": 2,
+        "bucket.n.01": 2,
+        "carryall.n.01": 2,
+        "desk.n.01": 2,
+        "sack.n.01": 2,
+        "sink.n.01": 2,
+        "storage_container.n.01": 2
+      },
+      "median_templates_per_task": 2,
+      "median_grounded_atoms_per_task": 5,
+      "median_demo_duration": 337,
+      "max_demo_duration": 869
+    }
+  }
+}

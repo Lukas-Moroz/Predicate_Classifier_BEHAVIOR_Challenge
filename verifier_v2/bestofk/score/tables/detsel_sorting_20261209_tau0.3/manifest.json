@@ -1,0 +1,21 @@
+{
+ "source_table": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/detector_det_frames_sorting_20261209_tau0.3",
+ "n": 10,
+ "rows_in": 815490,
+ "rows_out": 9228,
+ "rows_out_detvis": 8130,
+ "atoms": 1170,
+ "atoms_never_detvis": 213,
+ "detvis_rate_by_task": {
+  "sorting_vegetables": 0.097
+ },
+ "oracle_vis_rate_by_task": {
+  "sorting_vegetables": 0.232
+ },
+ "sha256": {
+  "detector_extra.parquet": "7f62e1184691232e3ca722defa7449f313589930c615196cf31fd46ad698c5ba",
+  "episodes.parquet": "190f9d88a094745f77a36136b06c083b87d0eda90eb6502ae0535825b62cadb4",
+  "samples.parquet": "f64b38acf5676ac7e8a1926c1eb2a3feb914e20e9f5c0c78e3e778e6954a7480",
+  "samples_extra.parquet": "ec8b4c7c602f7ce41f49fb0aca3577315cb3e6825cdfdcf65abc27a60c25a981"
+ }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_state/raw/rawdata/task-0000/episode_00000010.hdf5",
+    "versions": {
+      "omnigibson": {
+        "version": "3.7.0-alpha",
+        "git_hash": "0dfaffe142fc89c0de5251128138190d0e62161b"
+      },
+      "bddl": {
+        "version": "3.7.0a0",
+        "git_hash": "0dfaffe142fc89c0de5251128138190d0e62161b"
+      },
+      "og_dataset": {
+        "version": "1.2.0rc21"
+      },
+      "assets": {
+        "version": null,
+        "git_hash": "0dfaffe142fc89c0de5251128138190d0e62161b"
+      }
+    },
+    "demo_group": "demo_0",
+    "scene": "house_double_floor_lower",
+    "outcome": null,
+    "task": 0,
+    "episode_id": 0,
+    "raw_episode_id": 10,
+    "split": "test_episode",
+    "video_start": 0,
+    "published_length": 1956,
+    "target": "radio_89",
+    "model": "wxnicr",
+    "raw_toggle_rows": [
+      1365
+    ],
+    "rows": 259,
+    "label_-1": 0,
+    "label_0": 172,
+    "label_1": 87
+  }
+]

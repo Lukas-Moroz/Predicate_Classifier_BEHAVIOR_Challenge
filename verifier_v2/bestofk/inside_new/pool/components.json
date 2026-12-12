@@ -1,0 +1,586 @@
+{
+ "stride": 4,
+ "components": [
+  {
+   "task": 1,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task1",
+   "rows_aligned": 9289,
+   "rows_kept": 2259,
+   "relabeled_truth": 1191,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 999,
+   "samples_sha256": "539bc81da388c6b1ed035b9463c5b5256e8f3723ec79dd818d67f58002ffa50d",
+   "end_check2": 1.0,
+   "asset_fallback_models": 48
+  },
+  {
+   "task": 3,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task3",
+   "rows_aligned": 12434,
+   "rows_kept": 3052,
+   "relabeled_truth": 2713,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 1228,
+   "samples_sha256": "ba0e4b088fc30bfed22dc26db23da50cbb607d4c428e55a63df88217126fc7b0",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 4,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task4",
+   "rows_aligned": 23027,
+   "rows_kept": 5596,
+   "relabeled_truth": 15433,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 2280,
+   "samples_sha256": "cfeb6aa9b73406d7c1ffd85ce9a48a3175182df1309dd779a0a6bdbe36f0fbd0",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 6,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task6",
+   "rows_aligned": 12266,
+   "rows_kept": 3085,
+   "relabeled_truth": 3043,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 2232,
+   "samples_sha256": "e133def0f476093136a42c15beedf49d611c3f18ab85d7113838765aac283901",
+   "end_check2": 1.0,
+   "asset_fallback_models": 77
+  },
+  {
+   "task": 7,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task7",
+   "rows_aligned": 27177,
+   "rows_kept": 6809,
+   "relabeled_truth": 5931,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 3315,
+   "samples_sha256": "1c11e5d04bd5db8eb723f677ac2cb7467aecfb6a4c8d081a0252e36f2bc3ccb2",
+   "end_check2": 1.0,
+   "asset_fallback_models": 77
+  },
+  {
+   "task": 8,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task8",
+   "rows_aligned": 6931,
+   "rows_kept": 1769,
+   "relabeled_truth": 1133,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 618,
+   "samples_sha256": "53af95f9b4e7cdb9e0187a5940a9f6aed6ae2e40a363de8c2853be802d8490ed",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 12,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task12",
+   "rows_aligned": 9889,
+   "rows_kept": 2515,
+   "relabeled_truth": 3203,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 1403,
+   "samples_sha256": "9b31ea74ec3c80dd3c7e8838a5e63b8a2a08349cc73c9b54a0351a7118efed28",
+   "end_check2": 1.0,
+   "asset_fallback_models": 48
+  },
+  {
+   "task": 13,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task13",
+   "rows_aligned": 9742,
+   "rows_kept": 2428,
+   "relabeled_truth": 5428,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 1102,
+   "samples_sha256": "bc5d0914d12a7b33c372bd7ed3fdf33ab1cdb1bc75f52293c37e28c4356ae6b3",
+   "end_check2": 1.0,
+   "asset_fallback_models": 77
+  },
+  {
+   "task": 14,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task14",
+   "rows_aligned": 12325,
+   "rows_kept": 3005,
+   "relabeled_truth": 5354,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 1335,
+   "samples_sha256": "4de1750f04e6237f42905e493ad4679461eb94e12c2d86246f55035061d71764",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 19,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task19",
+   "rows_aligned": 23855,
+   "rows_kept": 5915,
+   "relabeled_truth": 8592,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 2518,
+   "samples_sha256": "a06e442f4206c19ae72106e3ef7ce9b5fd783f9b404aca579d8327607cfb8fc5",
+   "end_check2": 1.0,
+   "asset_fallback_models": 84
+  },
+  {
+   "task": 20,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task20",
+   "rows_aligned": 98997,
+   "rows_kept": 24786,
+   "relabeled_truth": 36900,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 5114,
+   "samples_sha256": "080bce8cac25e67db314135f9da78db1604ba0889b210b0f32919376fc5064b0",
+   "end_check2": 1.0,
+   "asset_fallback_models": 91
+  },
+  {
+   "task": 21,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task21",
+   "rows_aligned": 52683,
+   "rows_kept": 13209,
+   "relabeled_truth": 4359,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 4599,
+   "samples_sha256": "e7c8ff3a81e3e20e42118ce96db4d3acf2c94e9c0e2717c7af620589ba90d8b5",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 24,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task24",
+   "rows_aligned": 127529,
+   "rows_kept": 31892,
+   "relabeled_truth": 38404,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 7374,
+   "samples_sha256": "d3d936c67cd7d997a84e56594676b7fa9beaa5d2d949b50f63074f1290bd9d33",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 25,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task25",
+   "rows_aligned": 31033,
+   "rows_kept": 7787,
+   "relabeled_truth": 5633,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 2108,
+   "samples_sha256": "19bbe620a9a65283b7a9955127a161c5174e55b27bfa694e941dc5304f0bb0d0",
+   "end_check2": 1.0,
+   "asset_fallback_models": 84
+  },
+  {
+   "task": 26,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task26",
+   "rows_aligned": 182249,
+   "rows_kept": 46040,
+   "relabeled_truth": 89439,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 8756,
+   "samples_sha256": "be054362db511f5218c41f7a5dd2b59b4932c7a0b0bcab4ba2e3d8a113bb9356",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 27,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task27",
+   "rows_aligned": 1543,
+   "rows_kept": 372,
+   "relabeled_truth": 606,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 185,
+   "samples_sha256": "2cb0f65227b0c9308c13f350cd6a523eeaced1239708b37653004f71f5556752",
+   "end_check2": 1.0,
+   "asset_fallback_models": 77
+  },
+  {
+   "task": 29,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task29",
+   "rows_aligned": 50783,
+   "rows_kept": 12802,
+   "relabeled_truth": 10153,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 6083,
+   "samples_sha256": "b20da5c53c104b42814f5484ac79a5cc93753814005b51f9a836f8c444fd43fc",
+   "end_check2": 1.0,
+   "asset_fallback_models": 91
+  },
+  {
+   "task": 30,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task30",
+   "rows_aligned": 5791,
+   "rows_kept": 1442,
+   "relabeled_truth": 554,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 774,
+   "samples_sha256": "cbaba9b66e539da512c9ba9a96bdc6adb8c75110b2cf0fadd8c658235fab1265",
+   "end_check2": 1.0,
+   "asset_fallback_models": 84
+  },
+  {
+   "task": 42,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task42",
+   "rows_aligned": 7848,
+   "rows_kept": 1998,
+   "relabeled_truth": 916,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 361,
+   "samples_sha256": "149259680a6eb9091a735645ad205a8bb76a7fd09ae02bca00c42596140d74fa",
+   "end_check2": 1.0,
+   "asset_fallback_models": 84
+  },
+  {
+   "task": 47,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task47",
+   "rows_aligned": 24046,
+   "rows_kept": 6081,
+   "relabeled_truth": 5627,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 2172,
+   "samples_sha256": "0945632e37d12686b5f60dd8cf0259a041ea933ebfd21607125b51b20eead52e",
+   "end_check2": 1.0,
+   "asset_fallback_models": 91
+  },
+  {
+   "task": 48,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task48",
+   "rows_aligned": 10331,
+   "rows_kept": 2563,
+   "relabeled_truth": 5758,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 1758,
+   "samples_sha256": "da113ac5e6d4dd9b2356e979ea42a2359de980a8ecdb1b882ea2b8554493d49b",
+   "end_check2": 1.0,
+   "asset_fallback_models": 98
+  },
+  {
+   "task": 55,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task55",
+   "rows_aligned": 14055,
+   "rows_kept": 3481,
+   "relabeled_truth": 1402,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 853,
+   "samples_sha256": "1385ed2271e7502582c560851f352f58ac420aa071202fbd114b59fac7295682",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 56,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task56",
+   "rows_aligned": 7481,
+   "rows_kept": 1847,
+   "relabeled_truth": 2369,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 821,
+   "samples_sha256": "0cc482ec64af308bfe9e37740f979f0bf58a1d9ca346ab92e506915dd0cf2d5f",
+   "end_check2": 1.0,
+   "asset_fallback_models": 91
+  },
+  {
+   "task": 59,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task59",
+   "rows_aligned": 7907,
+   "rows_kept": 1960,
+   "relabeled_truth": 4215,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 1166,
+   "samples_sha256": "072f60196b7726f4410021b8fd79586347080dbee092669cf12db4e180cbe95b",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 61,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task61",
+   "rows_aligned": 5362,
+   "rows_kept": 1324,
+   "relabeled_truth": 2246,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 288,
+   "samples_sha256": "4e6943a5dfb25cd785fcb43fe2f8c735090f3576deb331e2d449136f94fa4440",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 68,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task68",
+   "rows_aligned": 14464,
+   "rows_kept": 3747,
+   "relabeled_truth": 9812,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 1447,
+   "samples_sha256": "163fb669d6d1b60aa1d4cb7cbb4e41c18210cebfb29db4d3ea4bd672d2b8ba87",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 71,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task71",
+   "rows_aligned": 5064,
+   "rows_kept": 1228,
+   "relabeled_truth": 1409,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 784,
+   "samples_sha256": "3d40e2c336f937aad69c9b31f18e02140abd4d5534ab7a0c7cf7939e5f619194",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  },
+  {
+   "task": 73,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task73",
+   "rows_aligned": 25804,
+   "rows_kept": 6404,
+   "relabeled_truth": 12530,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 3088,
+   "samples_sha256": "e7d0ffcbee8cb607f84991da0a126a91b484fdcfa9611e7a5e506ef39801fa7b",
+   "end_check2": 1.0,
+   "asset_fallback_models": 77
+  },
+  {
+   "task": 81,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task81",
+   "rows_aligned": 34584,
+   "rows_kept": 8611,
+   "relabeled_truth": 20200,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 1585,
+   "samples_sha256": "0a1a970f3ad51807f763aa0947535cb9605dc7c5c22702c33e09e4f1f05ea61e",
+   "end_check2": 1.0,
+   "asset_fallback_models": 91
+  },
+  {
+   "task": 90,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task90",
+   "rows_aligned": 2370,
+   "rows_kept": 608,
+   "relabeled_truth": 1148,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 162,
+   "samples_sha256": "d06478cbef4b78ebf0e1998494e9795ee1c3b255a02ef3b62c306b10eef395f4",
+   "end_check2": 1.0,
+   "asset_fallback_models": 83
+  },
+  {
+   "task": 94,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task94",
+   "rows_aligned": 13063,
+   "rows_kept": 3125,
+   "relabeled_truth": 9719,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 2150,
+   "samples_sha256": "a44ae5a16c6fe3cec82d64bcb120f07049850a133420dac31d31745709418cd1",
+   "end_check2": 1.0,
+   "asset_fallback_models": 20
+  },
+  {
+   "task": 97,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task97",
+   "rows_aligned": 21766,
+   "rows_kept": 5393,
+   "relabeled_truth": 8894,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 1947,
+   "samples_sha256": "a534f7ce761b3969a28449fb4d1f5e47e8fe5a9be22bcedf1876bbb20cfba00c",
+   "end_check2": 1.0,
+   "asset_fallback_models": 14
+  },
+  {
+   "task": 99,
+   "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/labels/built/task99",
+   "rows_aligned": 41228,
+   "rows_kept": 10330,
+   "relabeled_truth": 11390,
+   "label_agreement_on_labelled": 1.0,
+   "positives_kept": 9408,
+   "samples_sha256": "8f0610fb2ac1fa1c61225e564bdf8f136e2dd6c971c3029eaf9721ee523d710f",
+   "end_check2": 1.0,
+   "asset_fallback_models": 105
+  }
+ ],
+ "skipped": {},
+ "split_overrides": [
+  {
+   "task": 3,
+   "episode": 602,
+   "builder_split": "train",
+   "adopted_split": "val",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 3,
+   "episode": 605,
+   "builder_split": "train",
+   "adopted_split": "test_episode",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 3,
+   "episode": 608,
+   "builder_split": "val",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 3,
+   "episode": 609,
+   "builder_split": "test_episode",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 12,
+   "episode": 2401,
+   "builder_split": "train",
+   "adopted_split": "val",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 12,
+   "episode": 2403,
+   "builder_split": "train",
+   "adopted_split": "test_episode",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 12,
+   "episode": 2408,
+   "builder_split": "val",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 12,
+   "episode": 2409,
+   "builder_split": "test_episode",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 14,
+   "episode": 2808,
+   "builder_split": "val",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 14,
+   "episode": 2809,
+   "builder_split": "test_episode",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 24,
+   "episode": 4802,
+   "builder_split": "train",
+   "adopted_split": "test_episode",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 24,
+   "episode": 4805,
+   "builder_split": "train",
+   "adopted_split": "val",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 24,
+   "episode": 4808,
+   "builder_split": "val",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 24,
+   "episode": 4809,
+   "builder_split": "test_episode",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 25,
+   "episode": 5008,
+   "builder_split": "val",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 25,
+   "episode": 5009,
+   "builder_split": "test_episode",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 30,
+   "episode": 6008,
+   "builder_split": "val",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 30,
+   "episode": 6009,
+   "builder_split": "test_episode",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 47,
+   "episode": 9400,
+   "builder_split": "train",
+   "adopted_split": "test_episode",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 47,
+   "episode": 9405,
+   "builder_split": "train",
+   "adopted_split": "val",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 47,
+   "episode": 9408,
+   "builder_split": "val",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 47,
+   "episode": 9409,
+   "builder_split": "test_episode",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 48,
+   "episode": 9603,
+   "builder_split": "train",
+   "adopted_split": "val",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 48,
+   "episode": 9605,
+   "builder_split": "train",
+   "adopted_split": "test_episode",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 48,
+   "episode": 9608,
+   "builder_split": "val",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  },
+  {
+   "task": 48,
+   "episode": 9609,
+   "builder_split": "test_episode",
+   "adopted_split": "train",
+   "from": "all_tasks_checkpoint_20261203/pool"
+  }
+ ]
+}

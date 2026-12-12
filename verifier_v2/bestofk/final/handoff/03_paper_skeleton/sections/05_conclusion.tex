@@ -1,0 +1,31 @@
+% ============================================================================================
+% CONCLUSION AND FUTURE WORK  (brief: 04_section_briefs/F_conclusion_and_future_work.md)
+% ============================================================================================
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+A predicate classifier trained only on demonstrations can choose better attempts of a generalist robot policy when it
+is shown the right objects: with simulator-pose crops it closed most of the gap to the best attempt on five household
+tasks, and the gain grew with the number of attempts. The main caveat is that an image-free rule using the same
+simulator poses does as well, so what the classifier contributes is the ability to read the goal from pixels. With an
+off-the-shelf detector in place of simulator poses, the gain was no longer distinguishable from zero at the threshold
+fixed in advance, and where a stricter threshold chosen afterwards restored it, classifier-free detector controls did
+as well on two of the four tasks. The next step is therefore localization that knows when an object is absent and
+keeps track of identical instances, not a better predicate classifier.
+
+\paragraph{Future work.} Each item addresses a failure we observed, in order of expected impact.
+\begin{enumerate}
+  \item \emph{Localization that knows when an object is absent and keeps instance identities.} At its pre-chosen
+        threshold the detector reports both objects on nearly every frame, and identical cans or bookcases share one
+        crop or one query. Tracking objects across frames, and referring to instances by position rather than by
+        category name, would address both.
+  \item \emph{Better views of state predicates.} The radio's on/off state is barely visible from the head camera, and
+        success ends the episode on the step it happens. A wrist camera or a short look at the goal objects before an
+        attempt is submitted would give the classifier frames it can judge.
+  \item \emph{Unseen tasks.} With a policy that makes progress on reserved tasks, the same protocol would test whether
+        selection transfers to tasks absent from the classifier's demonstrations, which this policy did not allow.
+  \item \emph{Using the estimate in the loop.} The estimate could decide when to retry, or when an attempt is good
+        enough to stop sampling, rather than only which finished attempt to submit; this needs the calibration that
+        failed in our earlier stopping experiments, so within-scene comparisons are the natural starting point.
+  \item \emph{Fine-tuning the encoder.} In earlier development experiments, fine-tuning the last vision layers improved
+        \pred{open} recognition over frozen features; it was not carried over to this classifier.
+\end{enumerate}

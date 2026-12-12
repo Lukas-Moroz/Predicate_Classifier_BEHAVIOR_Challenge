@@ -1,0 +1,226 @@
+{
+  "oracle_v3_v3joint_thrv2": {
+    "endpoints_and_stopping": [
+      {
+        "task": "picking_up_trash",
+        "episodes": 39,
+        "successes": 1,
+        "truth_known": 39,
+        "truth_disagreements": 0,
+        "final_frame": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 30,
+          "fn": 0,
+          "abstain_success": 0,
+          "abstain_failure": 8
+        },
+        "final_five": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 30,
+          "fn": 0,
+          "abstain_success": 0,
+          "abstain_failure": 8
+        },
+        "frame_stop": {
+          "true": 0,
+          "false": 4,
+          "unknown": 0,
+          "none": 35,
+          "false_on_eventual_success": 1,
+          "failed_without_signal": 35,
+          "true_before_terminal": 0,
+          "median_steps_remaining_true": null
+        },
+        "latch_stop": {
+          "true": 0,
+          "false": 2,
+          "unknown": 0,
+          "none": 37,
+          "false_on_eventual_success": 1,
+          "failed_without_signal": 37,
+          "true_before_terminal": 0,
+          "median_steps_remaining_true": null
+        }
+      },
+      {
+        "task": "turning_on_radio",
+        "episodes": 45,
+        "successes": 15,
+        "truth_known": 45,
+        "truth_disagreements": 0,
+        "final_frame": {
+          "tp": 11,
+          "fp": 15,
+          "tn": 10,
+          "fn": 4,
+          "abstain_success": 0,
+          "abstain_failure": 5
+        },
+        "final_five": {
+          "tp": 12,
+          "fp": 16,
+          "tn": 9,
+          "fn": 3,
+          "abstain_success": 0,
+          "abstain_failure": 5
+        },
+        "frame_stop": {
+          "true": 0,
+          "false": 45,
+          "unknown": 0,
+          "none": 0,
+          "false_on_eventual_success": 15,
+          "failed_without_signal": 0,
+          "true_before_terminal": 0,
+          "median_steps_remaining_true": null
+        },
+        "latch_stop": {
+          "true": 0,
+          "false": 45,
+          "unknown": 0,
+          "none": 0,
+          "false_on_eventual_success": 15,
+          "failed_without_signal": 0,
+          "true_before_terminal": 0,
+          "median_steps_remaining_true": null
+        }
+      }
+    ],
+    "positive_transitions": [
+      {
+        "task": "picking_up_trash",
+        "predicate": "inside",
+        "events": 17,
+        "detected": 8,
+        "already_positive": 7,
+        "missed": 2,
+        "prior_unknown": 0,
+        "median_delay_steps": 123.0
+      },
+      {
+        "task": "turning_on_radio",
+        "predicate": "toggled_on",
+        "events": 15,
+        "detected": 1,
+        "already_positive": 11,
+        "missed": 3,
+        "prior_unknown": 0,
+        "median_delay_steps": 0.0
+      }
+    ]
+  },
+  "detector_v3_v3joint_thrv2": {
+    "endpoints_and_stopping": [
+      {
+        "task": "picking_up_trash",
+        "episodes": 39,
+        "successes": 1,
+        "truth_known": 39,
+        "truth_disagreements": 0,
+        "final_frame": {
+          "tp": 0,
+          "fp": 1,
+          "tn": 28,
+          "fn": 1,
+          "abstain_success": 0,
+          "abstain_failure": 9
+        },
+        "final_five": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 29,
+          "fn": 1,
+          "abstain_success": 0,
+          "abstain_failure": 9
+        },
+        "frame_stop": {
+          "true": 0,
+          "false": 16,
+          "unknown": 0,
+          "none": 23,
+          "false_on_eventual_success": 1,
+          "failed_without_signal": 23,
+          "true_before_terminal": 0,
+          "median_steps_remaining_true": null
+        },
+        "latch_stop": {
+          "true": 0,
+          "false": 4,
+          "unknown": 0,
+          "none": 35,
+          "false_on_eventual_success": 1,
+          "failed_without_signal": 35,
+          "true_before_terminal": 0,
+          "median_steps_remaining_true": null
+        }
+      },
+      {
+        "task": "turning_on_radio",
+        "episodes": 45,
+        "successes": 15,
+        "truth_known": 45,
+        "truth_disagreements": 0,
+        "final_frame": {
+          "tp": 7,
+          "fp": 7,
+          "tn": 18,
+          "fn": 8,
+          "abstain_success": 0,
+          "abstain_failure": 5
+        },
+        "final_five": {
+          "tp": 7,
+          "fp": 8,
+          "tn": 17,
+          "fn": 8,
+          "abstain_success": 0,
+          "abstain_failure": 5
+        },
+        "frame_stop": {
+          "true": 0,
+          "false": 44,
+          "unknown": 0,
+          "none": 1,
+          "false_on_eventual_success": 14,
+          "failed_without_signal": 0,
+          "true_before_terminal": 0,
+          "median_steps_remaining_true": null
+        },
+        "latch_stop": {
+          "true": 0,
+          "false": 41,
+          "unknown": 0,
+          "none": 4,
+          "false_on_eventual_success": 12,
+          "failed_without_signal": 1,
+          "true_before_terminal": 0,
+          "median_steps_remaining_true": null
+        }
+      }
+    ],
+    "positive_transitions": [
+      {
+        "task": "picking_up_trash",
+        "predicate": "inside",
+        "events": 17,
+        "detected": 10,
+        "already_positive": 3,
+        "missed": 4,
+        "prior_unknown": 0,
+        "median_delay_steps": 186.0
+      },
+      {
+        "task": "turning_on_radio",
+        "predicate": "toggled_on",
+        "events": 15,
+        "detected": 3,
+        "already_positive": 6,
+        "missed": 6,
+        "prior_unknown": 0,
+        "median_delay_steps": 0.0
+      }
+    ]
+  }
+}

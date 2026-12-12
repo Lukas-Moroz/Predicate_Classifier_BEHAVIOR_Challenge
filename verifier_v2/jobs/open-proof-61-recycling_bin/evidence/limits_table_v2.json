@@ -1,0 +1,15 @@
+{
+ "pdmzhv": {
+  "joints": [
+   {
+    "name": "j_link_2",
+    "revolute": true,
+    "axis_idx": 1,
+    "lo": 0.0,
+    "hi": 3.1241380294893046,
+    "relevant": true
+   }
+  ],
+  "recording_hash": "b7069319440e8f2989047592846d8b79"
+ }
+}

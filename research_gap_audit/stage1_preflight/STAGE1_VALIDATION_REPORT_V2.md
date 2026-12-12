@@ -1,0 +1,19 @@
+# Stage 1 v2 validation report
+
+| Item | Verified locally | Real evidence needed |
+|---|---|---|
+| Shipped planner and follower | OCI image/source hashes, task plan, timer and stopped behavior from the golden source. | Live prompt route and action-origin trace with matching input hashes and actions through the first intervention. |
+| RNG | The session server wraps each model with `jax.random.key(seed + sid)`, initializes session counters at zero in a fresh process and advances RNG on inference. Its websocket reset clears wrapper state without recreating RNG. | Both matched runs must show only session 0 in fresh-process server logs and use the same seed. |
+| Refrigerator articulation | Local `dszchb` USD contains one revolute joint, `j_link_0`, from base_link to link_0, with limits 0–120.0000076°. Metadata selects that joint and is one-sided. The legacy positive opening direction and BDDL cutoff yield OPEN strictly past about 6°. | Live recorder must show the actual value and threshold of the satisfying joint and stage bounds from the installed asset. |
+| Physical transitions and successful durations | The shipped prior is 691 and 317 ticks. Static phase labels and object identities match the task source. | No successful task-67 shadow traces here. Verify opening, placed-and-released dwell, and closing at end; rederive medians from real qualified successful attempts. |
+| Restore and grasp | The validator compares full fridge joint vectors, tracked object poses, assisted-grasp hand and object identity, and valid live joint handles after two real restores. Source overlay imported successfully in the local behavior SIF. | Neither requested payload is available. Verify exact writer/runtime build IDs and assets, post-settle equivalence, and scoped tupperware grasp. Do not use regrasp. |
+| Normalized phase clock | Common controller starts at tick 1 and includes two warm-up requests. Code reinitializes the evaluator and validates a fresh server per parity trace. | Confirm the restored scene has no inherited simulator episode counter, planner elapsed time or follower queue. Reject unverifiable mid-attempt starts. |
+| Windows, isolation and sham | CPU mechanics check confirms 691/317-tick windows, phase-19 pre-gate placement capture, recovery and phase-only sampling. | No calibration or paired data. Apply the frozen feasibility rules to the complete authorized C calibration ledger. |
+
+## Shadow report contract
+
+Run the live shadow observer on successful task-67 demos in a contact-enabled writer-matched simulator. Provide `validate_shadow.py` a JSON list with `task`, `demo_id`, `source_uri`, `capture_sha256`, matching `writer_build_id` and `runtime_build_id`, and `phases` keyed by 18/19/20. Each phase contains contiguous phase-entry-through-end tick rows with `tick`, `open`, `inside`, `held`, and `fridge_joints` from the live predicate observer. Keep annotation boundaries and the source capture on disk. Include complete successful demonstrations assigned before examining duration outcomes. The validator checks actual entry/end changes and reports separately the successful full-phase duration medians. It requires at least two distinct qualifying demos and agreement at the reported precisions of 23 s and 10.6 s. A discrepancy keeps the shadow gate closed.
+
+For live parity, pass each serving process log to `verify_live_trace.py --server-log` and supply the other A/C client trace via `--matched-client` for the equality gate. A nonmatching input prefix or action comparison is a NO-GO. Pair freeze requires both RNG passes and a matching A/C prefix, plus a verified shadow report with `--shadow`.
+
+[USD evidence](fridge_usd_v2.log) · [CPU checks](protocol_v2_checks.log) · [Simulator source import](simulator_overlay_with_assets.log) · [Frozen config](protocol_v2.json)

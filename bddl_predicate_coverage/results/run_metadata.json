@@ -1,0 +1,43 @@
+{
+  "timestamp_utc": "2026-11-29T00:34:04+00:00",
+  "git_commit": "c26ec0574f82f38fe016d60fbcb9a72b68f0e3d3",
+  "git_tracked_changes": "clean",
+  "python": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+  "platform": "Linux-5.14.0-741.22.1.el9_9.0.1.x86_64-x86_64-with-glibc2.39",
+  "bddl_module_dir": "/workspace/BEHAVIOR-1K/bddl3/bddl",
+  "domain_file": "bddl3/bddl/activity_definitions/domain_behavior-1k.bddl",
+  "domain_file_sha256": "ec4f3f77082da3dea2e44ef867a39c1b0cbe0f778071dbc4a3f8fc6984b77836",
+  "task_data": "docs/challenge/task_data.json",
+  "task_data_sha256": "9bea32b2860a36ac11f9425c944c16b260a1b71e649389e0097169b117e4e8e7",
+  "script_sha256": "1211f85b06b6f92a856ec4c91e94bf94a2da65eb905c665c08950597c2ef9ce4",
+  "args": {
+    "repo_root": "/workspace/BEHAVIOR-1K",
+    "task_data": null,
+    "out_dir": "/workspace/BEHAVIOR-1K/predicate_classifier/bddl_predicate_coverage/results",
+    "overwrite": true,
+    "max_k": 6,
+    "min_tasks": 20,
+    "top_n": 15,
+    "proposed": "inside,ontop,nextto,open",
+    "git_commit": "c26ec0574f82f38fe016d60fbcb9a72b68f0e3d3",
+    "git_dirty": "clean"
+  },
+  "n_combinations_evaluated": 9948,
+  "combination_universe": [
+    "inside",
+    "ontop",
+    "open",
+    "nextto",
+    "covered",
+    "real",
+    "toggled_on",
+    "cooked",
+    "contains",
+    "attached",
+    "under",
+    "touching",
+    "frozen",
+    "on_fire",
+    "filled"
+  ]
+}

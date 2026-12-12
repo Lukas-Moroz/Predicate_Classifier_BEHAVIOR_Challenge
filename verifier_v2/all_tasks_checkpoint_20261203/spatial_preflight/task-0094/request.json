@@ -1,0 +1,27 @@
+{
+  "task": 94,
+  "raw": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/coverage/raw_scan/rawdata/task-0094/episode_00940020.hdf5",
+  "name": "dispose_of_batteries",
+  "pairs": [
+    [
+      "inside",
+      "battery.n.02_1",
+      "ashcan.n.01_1"
+    ],
+    [
+      "inside",
+      "battery.n.02_2",
+      "ashcan.n.01_1"
+    ],
+    [
+      "inside",
+      "battery.n.02_3",
+      "ashcan.n.01_1"
+    ],
+    [
+      "ontop",
+      "ashcan.n.01_1",
+      "floor.n.01_1"
+    ]
+  ]
+}

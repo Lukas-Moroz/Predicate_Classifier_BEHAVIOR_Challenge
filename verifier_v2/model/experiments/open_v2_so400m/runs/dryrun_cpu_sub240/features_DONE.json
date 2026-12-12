@@ -1,0 +1,7 @@
+{
+  "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/open_v2_so400m/features/868c803f10b2c2c1_sub240/features.pt",
+  "n_rows": 240,
+  "resumed": false,
+  "sha256": "0f1edd1587f56f18855970647781b5d22b243570cfd985fdb22293ad760a0afa",
+  "time": "2026-12-02 02:03:09"
+}

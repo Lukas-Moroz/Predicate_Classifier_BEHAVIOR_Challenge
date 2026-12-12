@@ -1,0 +1,26 @@
+open_target   False  True 
+split inview              
+test  False     170   3194
+      True     1147   5221
+train False     609   6463
+      True     1817  12025
+val   False     193   1027
+      True      359   1891
+open_target  False  True 
+split phase              
+test  early    898    862
+      mid        0   2999
+      late     235   1346
+train early   1318   2003
+      mid        0   6671
+      late     454   3305
+val   early    280    204
+      mid        0   1101
+      late      70    568
+in-view closed frames by skill (all splits):
+skill
+open door     1297
+move to       1168
+close door     693
+               165
+Name: count, dtype: int64

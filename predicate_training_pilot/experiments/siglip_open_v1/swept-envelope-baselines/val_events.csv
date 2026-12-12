@@ -1,0 +1,3 @@
+episode_index,raw_episode_id,target,raw_row,timestamp,direction,within_rgb_span,visible_bracket,majority_matched_time_seconds,elapsed_time_matched_time_seconds,task_phase_matched_time_seconds,cnn_cpu_matched_time_seconds
+1604,80050,cabinet,1420,47.4,opening,True,True,,,,
+1604,80050,cabinet,10173,339.1666666666667,closing,True,True,,,,

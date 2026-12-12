@@ -1,0 +1,21 @@
+{
+ "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "prompts": [
+  "cabinet",
+  "fridge",
+  "microwave"
+ ],
+ "frames_sha256": "d34450d5a4d8315f1ef3aea17d3060e00a2fe878334b29aae6b06368759444e3",
+ "n_frames": 120,
+ "chunk_frames": 20,
+ "score_floor": 0.01,
+ "top_k": 10,
+ "nms_iou": 0.5,
+ "owl_template": "a photo of a {}",
+ "fp16": false,
+ "samples": {
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet": "9fef69e4b599e89256345f590bc2cd389524e19da204ce9c15c48adb2637164f"
+ },
+ "rows": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/dev_sample/rows_open_hard.parquet"
+}

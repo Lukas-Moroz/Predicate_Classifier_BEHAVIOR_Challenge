@@ -1,0 +1,31 @@
+## GRASP_WINDOW value + time unit per commit
+8786848d4 2026-04-10 fix ag (#2098) | +m.GRASP_WINDOW = 0.3
+2376d97df 2026-04-09 FIx Assisted Grasp Window from 3.0 to 0.7 and use physics _dt instead of sim_step_dt (#2072) | +m.GRASP_WINDOW = 0.7
+dca08d74e 2026-02-09 Resolve comments | +m.GRASP_WINDOW = 3.0
+4a01a4652 2025-12-07 fix | 
+6a0a8c1ac 2025-11-27 add manipulation into robot.py | +m.GRASP_WINDOW = 3.0  # grasp window in seconds
+49d6e99b2 2025-06-22 IMPORTANT: Move everything to the OmniGibson directory. Result of | 
+## tags
+v3.7.0 2025-09-02
+v3.7.2 2025-12-10
+v3.9.0 2026-07-02
+## v3.7.0 manipulation_robot.py
+59:m.GRASP_WINDOW = 3.0  # grasp window in seconds
+60:m.RELEASE_WINDOW = 1 / 30.0  # release window in seconds
+1575:        # joint_prim.GetAttribute("physics:breakForce").Set(max_force)
+1587:        self._ag_freeze_gripper[arm] = True
+1636:                        time_in_grasp = self._ag_grasp_counter[arm] * og.sim.get_sim_step_dt()
+1777:        # joint_prim.GetAttribute("physics:breakForce").Set(max_force)
+1790:        self._ag_freeze_gripper[arm] = True
+## v3.7.2 manipulation_robot.py
+59:m.GRASP_WINDOW = 1 / 30.0  # grasp window in seconds
+60:m.RELEASE_WINDOW = 1 / 30.0  # release window in seconds
+1575:        # joint_prim.GetAttribute("physics:breakForce").Set(max_force)
+1587:        self._ag_freeze_gripper[arm] = True
+1636:                        time_in_grasp = self._ag_grasp_counter[arm] * og.sim.get_physics_dt()
+1777:        # joint_prim.GetAttribute("physics:breakForce").Set(max_force)
+1790:        self._ag_freeze_gripper[arm] = True
+## freeze removal / refactor
+f5d0017b6 2026-02-25 Refactor assisted grasping mechanism, fix serialization bugs, prepare for contact_list and contact_data removal
+6a0a8c1ac 2025-11-27 add manipulation into robot.py
+## v3.9.0 contains: v3.9.0 

@@ -1,0 +1,590 @@
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/OmniGibson/omnigibson/eval/eval.py:102-118
+   102	    # HG-DAgger: hand-over gate (challenge_experiments/quest_teleop). The policy drives; the operator takes
+   103	    # over from Meta Quest 3 controllers (right B), corrections are recorded in the training layout.
+   104	    parser.add_argument("--intervene", choices=["none", "quest", "xr", "phase", "auto_phase"], default="none",
+   105	                        help="HG-DAgger hand-over gate: the policy drives and right B hands control to you and "
+   106	                             "back. `quest` and `xr` are the SAME gate on the SAME Meta Quest controllers; they "
+   107	                             "differ only in where you see the scene. "
+   108	                             "quest: you watch the MONITOR -- the controllers stream from the headset's browser "
+   109	                             "over the AR bridge (quest_bridge.py), no CloudXR needed. "
+   110	                             "xr: you are IN the scene -- Isaac renders into the headset over CloudXR, so you get "
+   111	                             "depth (launch through challenge_experiments/quest_teleop/run_vr_teleop.sh --eval). "
+   112	                             "phase: not a takeover -- human PHASE ORACLE, you name the current phase in the "
+   113	                             "terminal and the server (started with --subtask_source oracle) conditions on it. "
+   114	                             "auto_phase: the same oracle driven by privileged sim state (q + held objects) instead of "
+   115	                             "a human, so the 'would a perfect phase detector help?' question can be run as a FLEET; "
+   116	                             "a MEASUREMENT only -- it never ships (see auto_phase_oracle.py)")
+   117	    parser.add_argument("--phase_prior", type=str, default="/mnt/nvme/openpi-comet-concat/scripts/subtask_transitions.json",
+   118	                        help="per-task phase candidates + demo transition prior (for the oracle's phase list/order)")
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/OmniGibson/omnigibson/eval/eval.py:151-175
+   151	    # Record-then-rewind (challenge_experiments/quest_teleop/rewind.py): snapshot the sim every N steps
+   152	    # while a rollout runs, so a moment picked from the video can be resumed for an intervention.
+   153	    # Recover mode (HG-DAgger on harvested failures): each DIR is a downloaded episode folder from the harvest bucket
+   154	    # (result.json + snapshots/ [+ rollout.mp4]); the task, instance and resume point come from the folder, the
+   155	    # corrections are recorded into DIR/recovery/<operator>_<date>[_<note>]/ as a LeRobot v2.1 dataset, and folders
+   156	    # that already have a recovery are skipped. One process handles every folder of ONE task (the policy server is
+   157	    # bound to a task); --instance-indices is ignored.
+   158	    parser.add_argument("--recover", type=str, nargs="+", default=None, help="episode folders to recover (see above)")
+   159	    parser.add_argument("--operator", type=str, default=None, help="your first name; names the recovery folder (required with --recover + --intervene quest)")
+   160	    parser.add_argument("--note", type=str, default="", help="free-form postfix for the recovery folder name (letters/digits/-)")
+   161	    parser.add_argument("--recover_lead_s", type=float, default=15.0, help="resume this many seconds BEFORE the source rollout's last q increase")
+   162	    parser.add_argument("--recover_mark_lead_s", type=float, default=5.0,
+   163	                        help="when the episode folder has a failure_mark.json (from the batch review tool), resume this many seconds "
+   164	                             "BEFORE the reviewer's mark instead of --recover_lead_s before the last q increase")
+   165	    parser.add_argument("--recover_handback_tail_s", type=float, default=10.0,
+   166	                        help="recover once and exit: after you hand control back to the policy following a take-over, let it run this "
+   167	                             "many more seconds (recorded, unattended), then stop and SAVE automatically and move to the next folder. "
+   168	                             "0 = the old behaviour (the rollout runs to its budget or until Enter)")
+   169	    parser.add_argument("--recover_post_success_s", type=float, default=2.0,
+   170	                        help="after the task succeeds, keep recording this many more seconds so the outcome is in the episode and q is scored (Enter ends it early); 0 = stop at once")
+   171	    parser.add_argument("--recover_redo", action="store_true", help="recover folders even if they already have a recovery")
+   172	    parser.add_argument("--recover_include_successes", action="store_true", help="also plan episodes whose source rollout succeeded (q=1)")
+   173	    parser.add_argument("--recover_interactive", type=int, default=None, help="1: terminal console between/during episodes (default: 1 if stdin is a TTY)")
+   174	    parser.add_argument("--snapshot_dir", type=str, default=None, help="record og.sim state snapshots under <dir>/<task>_<instance>_<rollout>/")
+   175	    parser.add_argument("--snapshot_every", type=int, default=30, help="steps between snapshots (30 = 1 s of video)")
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/OmniGibson/omnigibson/eval/eval.py:184-190
+   184	    parser.add_argument("--resume_regrasp", action="store_true",
+   185	                        help="after restoring a snapshot, re-create assisted-grasp constraints from finger contact (demo-derived "
+   186	                             "snapshots carry closed fingers but no constraint)")
+   187	    parser.add_argument("--resume_labels", choices=["none", "annotated", "wrong"], default="none",
+   188	                        help="demo-phase probe: feed the resume entry's label to the policy as obs['subtask'] (annotated), "
+   189	                             "or the label of a later entry with a DIFFERENT skill (wrong); serve with --subtask_source oracle. "
+   190	                             "none ignores the labels (task-only serving).")
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/OmniGibson/omnigibson/eval/eval.py:255-277
+   255	            if float(v) > last + 1e-6:
+   256	                last, stall = float(v), int(st)
+   257	        snap_dir = os.path.join(d, "snapshots")
+   258	        if not _glob.glob(os.path.join(snap_dir, "step_*.pt")):
+   259	            subs = [x for x in _glob.glob(os.path.join(snap_dir, "*")) if os.path.isdir(x)]
+   260	            snap_dir = subs[0] if len(subs) == 1 else snap_dir
+   261	        resume_step = max(int(stall - args.recover_lead_s * 30), 0) if stall > 0 else 0
+   262	        mark_path = os.path.join(d, "failure_mark.json"); phase = ""
+   263	        if os.path.exists(mark_path):
+   264	            # batch review (quest_teleop/review_server.py): the reviewer marked WHERE the failure began, which is what the
+   265	            # stall-based default cannot know; resume a short lead before that mark
+   266	            try:
+   267	                mk = json.load(open(mark_path)); t_mark = float(mk["failure_time_s"]); phase = str(mk.get("phase") or "")
+   268	                resume_step = max(int((t_mark - args.recover_mark_lead_s) * 30), 0)
+   269	                logger.info(f"[recover] {os.path.basename(d)}: reviewer mark at {t_mark:.1f} s ({mk.get('marked_by', '?')}: {mk.get('note', '')!r})"
+   270	                            f" -> resume at step {resume_step}")
+   271	            except Exception as e:
+   272	                logger.warning(f"[recover] {os.path.basename(d)}: failure_mark.json unreadable ({e}); using the q-stall default")
+   273	        out = os.path.join(d, "recovery", f"{args.operator or 'policy'}_{stamp}" + (f"_{note}" if note else ""))
+   274	        plans.append(dict(dir=d, instance_id=int(r["instance_id"]), snap_dir=snap_dir, resume_step=resume_step, stall_step=stall,
+   275	                          q_source=float((r.get("q_score") or {}).get("final", 0.0)), out=out,
+   276	                          # the phase the reviewer said the robot should be executing at the mark: the recovery's label
+   277	                          phase=phase))
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/OmniGibson/omnigibson/eval/eval.py:728-765
+   728	                            resume_labels.append(" ".join(_parts[2:]))
+   729	                if args.resume_labels != "none":
+   730	                    from auto_phase_oracle import FixedPhase, wrong_labels
+   731	                    if args.resume_labels == "wrong":
+   732	                        resume_labels = wrong_labels(resume_labels)
+   733	                    oracle = FixedPhase(evaluator.policy)
+   734	                    evaluator.policy = oracle
+   735	                    logger.info(f"[fixed-phase] {args.resume_labels} labels for {len(resume_labels)} entries; serve with --subtask_source oracle")
+   736	                resume_step, resume_path = resume_entries[0]
+   737	                logger.info(f"[rewind] resume list: {len(resume_entries)} snapshot(s); rollout r resumes from entry r")
+   738	        if args.thin_obs:
+   739	            # Wrapped around the POLICY, INSIDE any gate below. The gate records the observation it is handed,
+   740	            # so it has to keep seeing full resolution; wrapping the gate instead silently recorded the 224px
+   741	            # images upscaled back to 720/480. The policy still receives the thinned observation over the wire.
+   742	            from thin_obs import ThinObsPolicy
+   743	            evaluator.policy = ThinObsPolicy(evaluator.policy)
+   744	        raw = None
+   745	        if args.dagger_raw and args.recover:
+   746	            logger.info("[raw] not recording raw takes in recover mode: the recorder closes a take only from the"
+   747	                        " standard rollout loop, and run_recover ends episodes itself")
+   748	        elif args.dagger_raw:
+   749	            # Wrapped around the env before any gate, so it sees every step; the handle is kept directly because
+   750	            # evaluator.env may be wrapped again below (ReconnectSafeEnv).
+   751	            from raw_recorder import RawTakes
+   752	            raw = RawTakes(evaluator.env, args.dagger_raw, args.task_name, TASK_NAMES_TO_INDICES[args.task_name])
+   753	            evaluator.env = raw.env
+   754	            logger.info(f"[raw] sim state for each rollout -> {raw.session_path}")
+   755	        if args.intervene == "phase":
+   756	            from phase_oracle import PhaseOracle, load_prior
+   757	            oracle = PhaseOracle(evaluator.policy, load_prior(args.phase_prior, args.task_name))
+   758	            evaluator.policy = oracle
+   759	            logger.info("[oracle] phase oracle armed: serve with --subtask_source oracle; type n / p / <number> + Enter")
+   760	        if args.intervene == "auto_phase":
+   761	            from auto_phase_oracle import AutoPhaseOracle
+   762	            oracle = AutoPhaseOracle(evaluator.policy, evaluator, args.task_name)
+   763	            evaluator.policy = oracle
+   764	            logger.info("[auto-phase] armed: serve with --subtask_source oracle")
+   765	        if args.intervene == "quest":
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/OmniGibson/omnigibson/eval/eval.py:644-648
+   644	    gm.HEADLESS = args.headless
+   645	
+   646	    seed = seed_everything(DEFAULT_EVAL_SEED)
+   647	    logger.info(f"Seeded Python, NumPy, and Torch with seed={seed}")
+   648	
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/OmniGibson/omnigibson/eval/evaluator.py:262-272
+   262	    def step(self) -> Tuple[bool, bool]:
+   263	        self.robot_action = self.policy.forward(obs=self.obs)
+   264	        # Per-inference policy metadata (e.g. the subtask it conditioned on), de-duplicated by
+   265	        # inference index so a queued action chunk does not repeat the same entry 32 times.
+   266	        pinfo = getattr(self.policy, "last_policy_info", None)
+   267	        if pinfo and pinfo.get("inference_idx") != self._last_policy_info_idx:
+   268	            self._last_policy_info_idx = pinfo.get("inference_idx")
+   269	            self.policy_trace.append({"step": self._trace_step, **{k: v for k, v in pinfo.items()
+   270	                                      if k in ("inference_idx", "subtask", "subtask_index", "subtask_top3", "scored", "conditioned")}})
+   271	        self._trace_step += 1
+   272	        obs, _, terminated, truncated, info = self.env.step(self.robot_action, n_render_iterations=1)
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/auto_phase_oracle.py:1-25
+     1	"""Automatic phase oracle: the same injection point as the human oracle (phase_oracle.py), driven by privileged
+     2	simulator state instead of a keyboard, so the "would a perfect phase detector help?" question can be answered by a
+     3	FLEET rather than by someone sitting through every rollout.
+     4	
+     5	Why privileged state is legitimate here: this is a MEASUREMENT, not a component. It never ships -- official evaluation
+     6	forbids it, and a symbolic phase estimator in the serving path would rot as tasks change. What it buys is an upper
+     7	bound: serve a subtask-conditioned checkpoint with the phase it SHOULD have, and compare against the same weights
+     8	served with their own predicted phase and with no phase at all. On picking_up_trash the arm-5999 checkpoint scores
+     9	0.000 with its own predicted label and 0.417 task-only, so:
+    10	  * oracle ~= 0.417 or better -> the conditioning mechanism is sound and phase ESTIMATION is the bottleneck, which
+    11	    makes better phase inference (history, a learned detector) worth engineering;
+    12	  * oracle ~= 0.000 -> conditioning itself is harmful regardless of correctness, and phase factorisation is not the
+    13	    lever, so we stop paying for it.
+    14	
+    15	The rule uses only two signals, both available for every task: the number of satisfied goal predicates (from the
+    16	evaluator's q) and which objects are in the grippers (the assisted-grasp constraints, rewind.held_objects). Mapping
+    17	those to a phase needs a few lines per task, which is why this ships with ONE task -- picking_up_trash, the task with
+    18	the richest baselines and the whole DAgger/probe apparatus. The demo annotations use only nine skill types across all
+    19	100 tasks (move to / pick up from / place in / place on / attach / release / hold / push to / hand over, the first four
+    20	being 97% of phases), so generalising later is bounded work -- but it is not worth doing before the measurement says
+    21	the answer matters.
+    22	
+    23	Usage: eval.py --intervene auto_phase, with the server started --subtask_source oracle.
+    24	"""
+    25	from __future__ import annotations
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/auto_phase_oracle.py:30-62
+    30	def _held_categories(robot) -> set[str]:
+    31	    """Categories currently held in either gripper (assisted-grasp constraints), lowercased."""
+    32	    try:
+    33	        out = set()
+    34	        for _arm, obj in (robot._ag_obj_in_hand or {}).items():
+    35	            if obj is None:
+    36	                continue
+    37	            cat = getattr(obj, "category", None) or getattr(obj, "name", "") or ""
+    38	            out.add(str(cat).lower())
+    39	        return out
+    40	    except Exception:
+    41	        return set()
+    42	
+    43	
+    44	def _phase_picking_up_trash(q: float, held: set[str]) -> str:
+    45	    """picking_up_trash: fetch the ashcan, then repeat {go to a can, pick it up, drop it in}, then set the ashcan down.
+    46	    q counts deposited cans (3 goals), and the grippers say where in a cycle we are."""
+    47	    n_done = int(round(max(q, 0.0) * 3))
+    48	    has_can = any("soda" in h or h == "can" for h in held)
+    49	    has_ashcan = any("ashcan" in h or "trash" in h for h in held)
+    50	    if has_can:
+    51	        return "place the can of soda in the trash can"
+    52	    if not has_ashcan and n_done == 0:
+    53	        return "move to the trash can"
+    54	    if not has_ashcan:
+    55	        # carrying nothing mid-task: the ashcan was put down, go back for it
+    56	        return "move to the trash can"
+    57	    if n_done >= 3:
+    58	        return "place the trash can on the floors"
+    59	    return "move to the can of soda"
+    60	
+    61	
+    62	RULES = {"picking_up_trash": _phase_picking_up_trash}
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/auto_phase_oracle.py:145-165
+   145	            except Exception:
+   146	                continue
+   147	        return 0.0
+   148	
+   149	    def forward(self, obs: dict, *args, **kwargs):
+   150	        phase = ""
+   151	        if self.rule is not None:
+   152	            try:
+   153	                phase = self.rule(self._q_now(), _held_categories(self.evaluator.robot))
+   154	            except Exception as e:                      # never let the oracle break a rollout
+   155	                if self._last is None:
+   156	                    print(f"[auto-phase] rule failed ({e}); falling back to task-only", flush=True)
+   157	                phase = ""
+   158	        obs["subtask"] = phase
+   159	        if phase != self._last:
+   160	            self.trace.append((time.time(), self.step, phase))
+   161	            if self.verbose:
+   162	                print(f"[auto-phase] step {self.step}: phase -> {phase!r}", flush=True)
+   163	            self._last = phase
+   164	        self.step += 1
+   165	        return self.base.forward(obs, *args, **kwargs)
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/rewind.py:88-150
+    88	def regrasp(robot, task=None, verbose: bool = True, near_m: float = 0.12) -> dict:
+    89	    """Re-establish assisted grasps: for each arm whose fingers are closed on an object, create the AG constraint the
+    90	    robot's own grasp logic would (skipping its grasp window); if the contact route finds nothing, fall back to the
+    91	    nearest TASK-RELEVANT object within @near_m of the gripper (small objects the human held can sit between the
+    92	    fingers without registering the two-finger contact the AG check wants). Needed for snapshots that were not dumped
+    93	    by this robot -- demo states replayed through the playback wrapper carry the closed fingers and the object between
+    94	    them, but not the constraint, so the object would fall out on the first steps."""
+    95	    import torch as th
+    96	    import omnigibson as og
+    97	    out = {}
+    98	
+    99	    def _aabb_dist(obj, p):
+   100	        try:
+   101	            lo, hi = obj.aabb
+   102	            q = th.maximum(lo, th.minimum(hi, p))
+   103	            return float(th.norm(q - p))
+   104	        except Exception:
+   105	            return float("inf")
+   106	
+   107	    try:
+   108	        # contact reporting needs a physics step or two after a load; try the contact route over a few steps
+   109	        for attempt in range(8):
+   110	            for arm in robot.arm_names:
+   111	                if robot._ag_obj_in_hand.get(arm) is not None:
+   112	                    continue
+   113	                d = robot._calculate_in_hand_object(arm=arm)
+   114	                if d is not None:
+   115	                    target_obj, target_link_name = d
+   116	                    robot._maybe_establish_grasp(target_obj=target_obj, target_link_name=target_link_name, arm=arm)
+   117	            if all(robot._ag_obj_in_hand.get(a) is not None for a in robot.arm_names):
+   118	                break
+   119	            og.sim.step_physics()
+   120	            robot.set_joint_positions(robot.get_joint_positions())
+   121	            robot.keep_still()
+   122	        for arm in robot.arm_names:
+   123	            if robot._ag_obj_in_hand.get(arm) is None and task is not None:
+   124	                # fallback: the nearest task-relevant movable object whose bounding box is within @near_m of the gripper
+   125	                eef_pos = robot.eef_links[arm].get_position_orientation()[0]
+   126	                best = None
+   127	                for ent in task.object_scope.values():
+   128	                    obj = getattr(ent, "wrapped_obj", ent)
+   129	                    if obj is None or obj is robot or not hasattr(obj, "links") or getattr(obj, "fixed_base", False):
+   130	                        continue
+   131	                    dist = _aabb_dist(obj, eef_pos)
+   132	                    if dist < near_m and (best is None or dist < best[0]):
+   133	                        best = (dist, obj)
+   134	                if best is not None:
+   135	                    dist, obj = best
+   136	                    link_name = min(obj.links, key=lambda ln: float(th.norm(obj.links[ln].get_position_orientation()[0] - eef_pos)))
+   137	                    jt = robot._get_assisted_grasp_joint_type(obj, link_name)
+   138	                    if jt is not None:
+   139	                        robot._establish_grasp(target_obj=obj, target_link_name=link_name, arm=arm, contact_pos_world=eef_pos, joint_type=jt)
+   140	                        if verbose:
+   141	                            print(f"[rewind] regrasp fallback: {arm} <- {obj.name}/{link_name} (bbox {dist * 100:.1f} cm from the gripper)", flush=True)
+   142	            if robot._ag_obj_in_hand.get(arm) is not None:
+   143	                out[arm] = robot._ag_obj_in_hand[arm].name
+   144	    except Exception as e:                          # never let a failed re-grasp break a rollout
+   145	        if verbose:
+   146	            print(f"[rewind] regrasp failed: {e}", flush=True)
+   147	    if verbose:
+   148	        print(f"[rewind] regrasp: {out or 'nothing in the grippers'}", flush=True)
+   149	    return out
+   150	
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/rewind.py:152-182
+   152	def restore(evaluator, snap_path: str, settle_steps: int = 240, verbose: bool = True, do_regrasp: bool = False) -> None:
+   153	    """Load a snapshot into the already-reset evaluator (same task instance), re-pin the joint drives,
+   154	    settle the robot, and refresh evaluator.obs so the first policy call sees the restored world.
+   155	    do_regrasp: re-create assisted-grasp constraints from finger contact right after the load (demo-derived snapshots)."""
+   156	    import torch as th
+   157	    import omnigibson as og
+   158	
+   159	    state = th.load(snap_path, weights_only=False)
+   160	    og.sim.load_state(state, serialized=False)
+   161	    robot = evaluator.robot
+   162	    # load_state restores joint positions but not the drive targets (which still point at the reset
+   163	    # posture and would drag the robot back) -- re-pin them.
+   164	    robot.set_joint_positions(robot.get_joint_positions())
+   165	    robot.keep_still()
+   166	    if do_regrasp:
+   167	        og.sim.step_physics()                       # contacts exist only after a physics step
+   168	        robot.set_joint_positions(robot.get_joint_positions())
+   169	        robot.keep_still()
+   170	        regrasp(robot, task=getattr(getattr(evaluator, "env", None), "task", None), verbose=verbose)
+   171	    for i in range(settle_steps):
+   172	        og.sim.step_physics()
+   173	        if i >= 10 and th.max(th.abs(robot.get_joint_velocities())).item() < 0.02:
+   174	            break
+   175	    robot.set_joint_positions(robot.get_joint_positions())
+   176	    for _ in range(3):
+   177	        og.sim.render()
+   178	    obs, _ = evaluator.env.get_obs()
+   179	    obs = evaluator._sync_lights_and_get_obs(obs)
+   180	    evaluator.obs = evaluator._preprocess_obs(obs)
+   181	    if verbose:
+   182	        print(f"[rewind] restored {snap_path} (settled in {i + 1} physics steps); held: {held_objects(robot)}", flush=True)
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/intervention.py:44-49
+    44	def swap_arms_to_ik(robot):
+    45	    cfg = dict(getattr(robot, "_controller_config", {}) or {})
+    46	    for arm in robot.arm_names:
+    47	        cfg[f"arm_{arm}"] = {"name": "InverseKinematicsController", "command_input_limits": None}
+    48	    robot.reload_controllers(cfg)
+    49	
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/intervention.py:278-316
+   278	    def forward(self, obs: dict, *args, **kwargs):
+   279	        self._flush_pending(self._qpos())            # label the previous human step with what the robot reached
+   280	        self._maybe_probe_q()
+   281	        self._ag_debug()
+   282	        self._poll_takeover()
+   283	        if self.human:
+   284	            action = self._human_action()
+   285	            label = None                              # filled at the next step from achieved joints
+   286	            # A 23-dim stand-in for this step in the challenge action layout, for the raw recorder only: while you
+   287	            # drive, the arms are on IK controllers and the action the env receives is 21-dim, so a take would mix
+   288	            # widths and could not be stacked. Replay restores the recorded state every step (data_wrapper's
+   289	            # playback loop), so the action only has to be well formed and in the right layout -- the joints the
+   290	            # robot is in as the command goes out, rather than the achieved ones the label waits a step for.
+   291	            self.canonical_action = self._label_from_joints(self._qpos(), self._last_base_cmd,
+   292	                                                            dict(self.teleop._grip))
+   293	            inter = 1
+   294	            self.n_human += 1
+   295	        else:
+   296	            action = self.base.forward(obs, *args, **kwargs)
+   297	            self.last_policy_info = getattr(self.base, "last_policy_info", None)
+   298	            label = action.detach().cpu().numpy().astype(np.float32) if hasattr(action, "detach") else np.asarray(action, np.float32)
+   299	            # The served policy returns a BATCHED action, shape (1, 23) (openpi's act() does popleft()[None]),
+   300	            # while a local policy returns (23,). Store the flat vector: it is the dataset's action row, and
+   301	            # indexing it by the gripper/arm layout below assumes one dimension. The ACTION returned to the env
+   302	            # is deliberately left as the policy produced it -- flattening it here changed how the robot moved.
+   303	            if label.ndim > 1:
+   304	                label = label[0]
+   305	            self._last_policy_action = label
+   306	            self.canonical_action = label             # already flat and in the action layout
+   307	            inter = 0
+   308	            self.n_policy += 1
+   309	        if self.record_policy_steps or inter:
+   310	            self._pending = (self._frames(obs), self._state61(obs), label, inter,
+   311	                             None if label is not None else (self._last_base_cmd, dict(self.teleop._grip)))
+   312	        return action
+   313	
+   314	    # ---- pause (recover console) ---------------------------------------------------------------------------
+   315	    # Left thumbstick click toggles a pause: the console stops stepping the sim (physics and the step budget
+   316	    # freeze) and calls pump_paused() instead, so the operator can recenter or rest without losing episode time.
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/intervention.py:359-402
+   359	    def _set_human(self, on: bool) -> None:
+   360	        if on == self.human:
+   361	            return
+   362	        self.human = on
+   363	        # reload_controllers re-registers the controller groups; until the new controllers have produced a control
+   364	        # the AG handler reads None -> "not applying grasp" -> release window -> the held object drops (2026-09-21,
+   365	        # trash can dropped at every take-over even with the latches right). Suspend AG handling for 2 steps.
+   366	        self._orig_disable_grasp = getattr(self.robot, "_disable_grasp_handling", False)
+   367	        self.robot._disable_grasp_handling = True
+   368	        self._grasp_guard_steps = 2
+   369	        self._ag_debug_steps = 12
+   370	        if on:
+   371	            swap_arms_to_ik(self.robot)
+   372	            self._trunk_target = self._qpos()[self.robot.trunk_control_idx].clone().to(th.float32)
+   373	            # Start the gripper latches from what the robot is ACTUALLY holding, otherwise the first human action
+   374	            # commands both grippers open and drops whatever the policy had grasped (seen 2026-09-21: trash can
+   375	            # dropped at take-over). Latched closed if an assisted-grasp constraint is active on that hand -- or if
+   376	            # the fingers are physically closed: an empty closed gripper (the radio task pushes the button with it)
+   377	            # sprang open at every take-over (2026-09-24, turning_on_radio 201). The fingers, not the policy's last
+   378	            # command: that command read "close" for a hand that was visibly open, and latched it shut.
+   379	            try:
+   380	                q = self.robot.get_joint_positions(normalized=True)   # gripper joints: -1 = closed, +1 = open
+   381	                closed = {}
+   382	                for hand in ("left", "right"):
+   383	                    held = getattr(self.robot, "_ag_obj_in_hand", {}).get(hand) is not None
+   384	                    closed[hand] = bool(float(q[self.robot.gripper_control_idx[hand]].mean()) < -0.3)
+   385	                    self.teleop._grip[hand] = held or closed[hand]
+   386	                # Presses latched while the policy drove (the triggers are only read under human control) would be
+   387	                # consumed by the first human read and toggle these latches; drop them. The B press that caused
+   388	                # this take-over was already consumed by _poll_takeover.
+   389	                stale = self.bridge.clear_presses() if hasattr(self.bridge, "clear_presses") else 0
+   390	                self.teleop._prev_trigger = {"left": False, "right": False}
+   391	                if self.verbose:
+   392	                    print(f"[hg-dagger] gripper latches from grasp state: {self.teleop._grip} (fingers closed: {closed}; "
+   393	                          f"dropped {stale} stale button press(es))", flush=True)
+   394	            except Exception as e:
+   395	                print(f"[hg-dagger] could not read grasp state ({e}); grippers start open", flush=True)
+   396	            # Start the clutch fresh: the XR device's read() is not polled while the policy drives, so its last
+   397	            # clutched pose would otherwise anchor the first human frame to wherever the hand was minutes ago.
+   398	            self.teleop._prev_pose = {hand: None for hand in self.teleop._prev_pose}
+   399	            if hasattr(self.base, "reset"):
+   400	                self.base.reset()                     # drop any queued policy action chunk
+   401	            if self.verbose:
+   402	                print("[hg-dagger] >>> HUMAN takes over (arms -> IK) <<<", flush=True)
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/quest_teleop/phase_oracle.py:98-106
+    98	    def forward(self, obs: dict, *args, **kwargs):
+    99	        with self._lock:
+   100	            phase = self.current
+   101	            self.step += 1
+   102	            if not self.trace or self.trace[-1][2] != phase:
+   103	                self.trace.append((time.time(), self.step, phase))
+   104	        obs["subtask"] = phase or ""
+   105	        out = self.base.forward(obs, *args, **kwargs)
+   106	        self.last_policy_info = getattr(self.base, "last_policy_info", None)
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/BEHAVIOR_2026_NOTES.md:114-147
+   114	## 4. Where Comet pt50 actually fails
+   115	
+   116	Baseline, pt50 zero-shot across all 100 tasks on held-out scene instances (final: 400 rollouts,
+   117	4 per task, instances 311-314; the 28 rollouts missing from the first pass were requeued):
+   118	
+   119	| | all 100 | OLD 50 (pt50-trained) | NEW 50 |
+   120	|---|---|---|---|
+   121	| successes | **1** (0.25%) | 1 | 0 |
+   122	| mean q_score | **0.050** | 0.083 | 0.017 |
+   123	| rollouts with partial credit (q > 0) | **66 / 400 (16.5%)** | 24.5% | 8.5% |
+   124	| tasks with any partial credit | 36 / 100 | | |
+   125	
+   126	The OLD/NEW split is the cleanest statement of what pt50 knows: on the tasks it trained on it
+   127	earns partial credit one rollout in four; on the other half, one in twelve. The 10 tasks chosen for
+   128	the temporal-context arms are 8 of the top 11 by mean q -- partial credit is where a phase-tracking
+   129	effect can be seen at n = 4 per task.
+   130	
+   131	Use the partial-credit rate, not success. Binary success on these tasks is far too coarse to
+   132	separate two policies at feasible n — the 16% figure is what actually moves.
+   133	
+   134	Watching the failures is more informative than the numbers. Two patterns dominate:
+   135	
+   136	**It forgets what it was doing.** In `picking_up_trash`, the robot grasps a piece of trash, drops it
+   137	mid-carry, successfully re-grasps it off the floor — and then drives off having lost the objective
+   138	entirely, never depositing it. The low-level skills are there; the thread of intent is not.
+   139	
+   140	**It has no notion of recovery.** In `turning_on_radio`, it picks the radio up with the button face
+   141	pointing away from it. That is not a failed grasp — the grasp succeeded — but there is no behaviour
+   142	for "this is the wrong pose, reorient and try again". It proceeds as if nothing is wrong.
+   143	
+   144	Both look like missing *task state*, not missing motor skill. Hence the two directions below.
+   145	
+   146	---
+   147	
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/BEHAVIOR_2026_NOTES.md:1900-1904
+  1900	**Rule oracle (arm 5999, trash 311-314):** task-only 0.333, self-predicted label 0.333, rule oracle 0.083. The rule
+  1901	(q + grippers -> one of 4 strings) never emits the "pick up ... from the floors" labels: it says "move to the can of
+  1902	soda" through approach AND grasp, and under that label the policy hovered 100-125 s per can. Conditioning changed the
+  1903	behaviour a lot; the label was wrong for the grasp sub-phase. Negative for MY rule, not for conditioning -- and the
+  1904	reason to test with ANNOTATED labels from demo states instead.
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/BEHAVIOR_2026_NOTES.md:1924-1927
+  1924	- Replayed states carry closed fingers but no assisted-grasp constraint -> objects fell out. rewind.regrasp: the
+  1925	  robot's own contact route (_calculate_in_hand_object + _maybe_establish_grasp) retried over 8 physics steps, then a
+  1926	  fallback to the nearest task-relevant object whose bbox is within 12 cm of the gripper (_establish_grasp). Verified:
+  1927	  trash frame 1914 restores with can_of_soda (left) + trash_can (right), frame 2094 with the trash can and q=0.333.
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-dagger-testing/challenge_experiments/BEHAVIOR_2026_NOTES.md:2008-2014
+  2008	**Phase-boundary hold (implemented in the Bridges and Delta trees, `DataConfig.phase_hold`):** `_get_query_indices`
+  2009	clamps the chunk at the phase's end frame (the last in-phase action repeats) and flags `<key>_is_hold`; the item merge
+  2010	zeroes base velocity dims 0:3 on held steps; `_get_fine_grained_task` gives gap frames the PRECEDING phase's label
+  2011	(`_phase_segment`: containing segment, else preceding). Every boundary is now a counterfactual pair for free: same
+  2012	state, "pick up" -> hold vs "place" -> move; same scene, new prompt -> new action. A follower trained this way STOPS
+  2013	at phase completion, so full episodes need a planner to advance the phase (the architecture anyway); the single-label
+  2014	probe still scores it. Gates: `gate_hold.py` (chunk from frame 315 of a 0-325 phase -> indices stop at 325, 21 held
+=== /mnt/lustre/koa/scratch/lmoroz/openpi-comet-b1k/src/openpi/policies/b1k_policy.py:34-60
+    34	def extract_state_from_proprio(proprio_data):
+    35	    """
+    36	    We assume perfect correlation for the two gripper fingers.
+    37	    """
+    38	    # extract joint position
+    39	    base_qvel = proprio_data[..., PROPRIOCEPTION_INDICES["R1Pro"]["base_qvel"]]  # 3
+    40	    trunk_qpos = proprio_data[..., PROPRIOCEPTION_INDICES["R1Pro"]["trunk_qpos"]]  # 4
+    41	    arm_left_qpos = proprio_data[..., PROPRIOCEPTION_INDICES["R1Pro"]["arm_left_qpos"]]  #  7
+    42	    arm_right_qpos = proprio_data[..., PROPRIOCEPTION_INDICES["R1Pro"]["arm_right_qpos"]]  #  7
+    43	    left_gripper_width = proprio_data[..., PROPRIOCEPTION_INDICES["R1Pro"]["gripper_left_qpos"]].sum(
+    44	        axis=-1, keepdims=True
+    45	    )  # 1
+    46	    right_gripper_width = proprio_data[..., PROPRIOCEPTION_INDICES["R1Pro"]["gripper_right_qpos"]].sum(
+    47	        axis=-1, keepdims=True
+    48	    )  # 1
+    49	    return np.concatenate(
+    50	        [
+    51	            base_qvel,
+    52	            trunk_qpos,
+    53	            arm_left_qpos,
+    54	            # left_gripper_width,
+    55	            arm_right_qpos,
+    56	            left_gripper_width,  # NOTE: we rearrange the gripper from 21 to 14 to match the action space
+    57	            right_gripper_width,
+    58	        ],
+    59	        axis=-1,
+    60	    )
+=== /mnt/lustre/koa/scratch/lmoroz/openpi-comet-b1k/src/openpi/shared/eval_b1k_wrapper.py:94-100
+    94	        img_obs = np.stack(
+    95	            [
+    96	                resize_with_pad(
+    97	                    obs["robot_r1::robot_r1:zed_link:Camera:0::rgb"][None, ..., :3],
+    98	                    RESIZE_SIZE,
+    99	                    RESIZE_SIZE,
+   100	                ),
+=== /mnt/lustre/koa/scratch/lmoroz/openpi-comet-b1k/src/openpi/shared/eval_b1k_wrapper.py:264-313
+   264	            "observation/egocentric_camera": nbatch["observation"][0, 0],
+   265	            "observation/wrist_image_left": nbatch["observation"][0, 1],
+   266	            "observation/wrist_image_right": nbatch["observation"][0, 2],
+   267	            "observation/state": joint_positions,
+   268	            "prompt": self.task_prompt,
+   269	        }
+   270	
+   271	        if "observation/egocentric_depth" in nbatch:
+   272	            batch["observation/egocentric_depth"] = nbatch["observation/egocentric_depth"][0]
+   273	
+   274	        if self.fine_grained_level > 0:
+   275	            # skill_prompt = SKILL_PROMPT.format(task_prompt=self.task_prompt, skill_prompts="\n".join(self.skill_prompts))
+   276	            reasoner_response = self.reasoner.generate_subtask(
+   277	                high_level_task=self.task_prompt,
+   278	                multi_modals=[batch["observation/egocentric_camera"]],
+   279	            )
+   280	            logger.info(f"* {reasoner_response}")
+   281	            batch["prompt"] = reasoner_response
+   282	
+   283	        try:
+   284	            action = self.policy.infer(batch)
+   285	            self.last_action = action
+   286	        except Exception as e:
+   287	            action = self.last_action
+   288	            raise e
+   289	        # convert to absolute action and append gripper command
+   290	        # action shape: (10, 23), joint_positions shape: (23,)
+   291	        # Need to broadcast joint_positions to match action sequence length
+   292	        target_joint_positions = action["actions"].copy()
+   293	        if self.control_mode == "receeding_horizon":
+   294	            self.action_queue = deque([a for a in target_joint_positions[: self.max_len]])
+   295	            final_action = self.action_queue.popleft()[None]
+   296	
+   297	        # # temporal emsemble start
+   298	        elif self.control_mode == "temporal_ensemble":
+   299	            new_actions = deque(target_joint_positions)
+   300	            self.action_queue.append(new_actions)
+   301	            actions_current_timestep = np.empty((len(self.action_queue), target_joint_positions.shape[1]))
+   302	
+   303	            # k = 0.01
+   304	            k = 0.005
+   305	            for i, q in enumerate(self.action_queue):
+   306	                actions_current_timestep[i] = q.popleft()
+   307	
+   308	            exp_weights = np.exp(k * np.arange(actions_current_timestep.shape[0]))
+   309	            exp_weights = exp_weights / exp_weights.sum()
+   310	
+   311	            final_action = (actions_current_timestep * exp_weights[:, None]).sum(axis=0)
+   312	            final_action[-9] = target_joint_positions[0, -9]
+   313	            final_action[-1] = target_joint_positions[0, -1]
+=== /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/OmniGibson/omnigibson/eval/utils/eval_utils.py:101-135
+   101	# Action indices
+   102	ACTION_QPOS_INDICES = {
+   103	    "R1Pro": OrderedDict(
+   104	        {
+   105	            "base": np.s_[0:3],
+   106	            "torso": np.s_[3:7],
+   107	            "left_arm": np.s_[7:14],
+   108	            "left_gripper": np.s_[14:15],
+   109	            "right_arm": np.s_[15:22],
+   110	            "right_gripper": np.s_[22:23],
+   111	        }
+   112	    ),
+   113	}
+   114	
+   115	
+   116	# Proprioception configuration
+   117	PROPRIOCEPTION_INDICES = {
+   118	    "R1Pro": OrderedDict(
+   119	        {
+   120	            "base_qvel": np.s_[0:3],
+   121	            "arm_left_qpos": np.s_[3:10],
+   122	            "arm_left_qvel": np.s_[10:17],
+   123	            "eef_left_pos": np.s_[17:20],
+   124	            "eef_left_quat": np.s_[20:24],
+   125	            "gripper_left_qpos": np.s_[24:26],
+   126	            "gripper_left_qvel": np.s_[26:28],
+   127	            "arm_right_qpos": np.s_[28:35],
+   128	            "arm_right_qvel": np.s_[35:42],
+   129	            "eef_right_pos": np.s_[42:45],
+   130	            "eef_right_quat": np.s_[45:49],
+   131	            "gripper_right_qpos": np.s_[49:51],
+   132	            "gripper_right_qvel": np.s_[51:53],
+   133	            "trunk_qpos": np.s_[53:57],
+   134	            "trunk_qvel": np.s_[57:61],
+   135	        }

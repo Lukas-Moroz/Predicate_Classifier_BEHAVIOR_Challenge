@@ -1,0 +1,31 @@
+Depth check of the misc/metadata.json bbox convention (closed rows, episodes 1600 [task 8] and 13400 [task 67], frames < 3000,
+516 candidate rows; scripts/occlusion_depth.py run with BBOX_OFFSET_SIGN=-1 vs +1; medians per object).
+bbox centre in base-link frame = SIGN * scale * base_link_offset.
+
+SIGN = -1 (convention of predicate_training_pilot/scripts/build_dataset.py::bbox_corners_world, visibility proxy only)
+obj                              frac_consistent  frac_near_any  frac_beyond
+bottom_cabinet_fancyy_0                   0.045          0.951        0.003
+bottom_cabinet_no_top_rkgjer_0            0.003          0.984        0.014
+bottom_cabinet_rhdbzv_0                   0.995          0.005        0.000
+fridge_dszchb_0                           0.461          0.530        0.007
+fridge_petcxr_0                           0.796          0.057        0.141
+microwave_abzvij_0                        0.906          0.000        0.094
+microwave_hjjxmi_0                        0.860          0.090        0.049
+top_cabinet_tynnnw_0                      0.000          1.000        0.000
+top_cabinet_tynnnw_1                      0.000          1.000        0.000
+
+SIGN = +1 (adopted)
+obj                              frac_consistent  frac_near_any  frac_beyond
+bottom_cabinet_fancyy_0                   0.292          0.554        0.148
+bottom_cabinet_no_top_rkgjer_0            0.792          0.185        0.025
+bottom_cabinet_rhdbzv_0                   0.996          0.000        0.004
+fridge_dszchb_0                           0.527          0.278        0.184
+fridge_petcxr_0                           0.816          0.022        0.166
+microwave_abzvij_0                        0.964          0.000        0.036
+microwave_hjjxmi_0                        0.988          0.000        0.012
+top_cabinet_tynnnw_0                      0.934          0.064        0.003
+top_cabinet_tynnnw_1                      0.977          0.013        0.010
+
+Conclusion: +1 is correct (tynnnw 0.98 consistent, matching the pilot's independent link-box depth calibration of 98%).
+The pilot's bbox_corners_world (frustum visibility proxy, flag_not_in_view) used -1, i.e. boxes shifted by 2*offset
+(~17 cm for tynnnw); its siglip_open_v1 crops use USD link boxes and are not affected by this.

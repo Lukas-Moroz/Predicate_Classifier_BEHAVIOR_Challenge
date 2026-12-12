@@ -1,0 +1,34 @@
+{
+  "config_id": "last4_lr1e-5",
+  "definition_sha256": "e352fe0687ed017409fc0f5250fbc737e6bfc5b6db5b1b4dea9e37593c22969a",
+  "final_loss_curve": [
+    [
+      3950,
+      0.013757368691834344
+    ],
+    [
+      4000,
+      0.02149461354046565
+    ],
+    [
+      4050,
+      0.0059012421520090895
+    ],
+    [
+      4100,
+      0.006681636942511204
+    ],
+    [
+      4150,
+      0.016048803736748028
+    ]
+  ],
+  "finished": "2026-12-02 04:37:51",
+  "fold": 4,
+  "global_steps": 4194,
+  "invocations": 1,
+  "peak_alloc_gib_this_invocation": 6.433792591094971,
+  "resumed_at_least_once": false,
+  "slurm_job_id": null,
+  "train_seconds_total": 1889.849173784256
+}

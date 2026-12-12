@@ -1,0 +1,33 @@
+{
+ "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/top_cabinet/tynnnw/usd/tynnnw.encrypted.usd",
+ "joints": [
+  {
+   "path": "/tynnnw/joints/j_leftdoor",
+   "name": "j_leftdoor",
+   "type": "PhysicsRevoluteJoint",
+   "physics:lowerLimit": 0.0,
+   "physics:upperLimit": 109.99996948242188,
+   "physics:axis": "Z",
+   "body0": [
+    "/tynnnw/base_link"
+   ],
+   "body1": [
+    "/tynnnw/leftdoor"
+   ]
+  },
+  {
+   "path": "/tynnnw/joints/j_rightdoor",
+   "name": "j_rightdoor",
+   "type": "PhysicsRevoluteJoint",
+   "physics:lowerLimit": 0.0,
+   "physics:upperLimit": 110.00003814697266,
+   "physics:axis": "Z",
+   "body0": [
+    "/tynnnw/base_link"
+   ],
+   "body1": [
+    "/tynnnw/rightdoor"
+   ]
+  }
+ ]
+}

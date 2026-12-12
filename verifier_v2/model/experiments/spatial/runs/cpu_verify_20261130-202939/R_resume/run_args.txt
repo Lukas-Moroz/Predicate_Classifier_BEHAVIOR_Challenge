@@ -1,0 +1,12 @@
+ENCODER=base
+ENCODER_JSON=/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/../encoder/ENCODER.json
+DATASET=open_hard
+DEVICE=cpu
+SAMPLES=/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet
+SUBSET=40
+EXTRACT_ARGS=
+BATCH=8
+WORKERS=2
+THREADS=12
+DETERMINISM=strict
+FEATURE_DIR=/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/features/siglip-base-p16-384_9fef69e4b599e892_sub40

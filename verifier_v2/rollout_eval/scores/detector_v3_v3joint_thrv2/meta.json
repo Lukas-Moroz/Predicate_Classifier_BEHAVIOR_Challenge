@@ -1,0 +1,101 @@
+{
+ "table": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/tables/detector_v3",
+ "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/features/9084b7f0228d4735_vis",
+ "head": {
+  "head": "heads/v3joint_A_mlp256_do0.5_wd0.01_ep20_pool.pt",
+  "config_id": "A_mlp256_do0.5_wd0.01_ep20",
+  "train_rows": "pool & usable (train/val splits, non-held-out tasks, open+inside+toggled_on), no near_occluder/not_visible/-1",
+  "n_train_rows": 88631,
+  "threshold_rule_v2": {
+   "inside": {
+    "threshold_logit": -0.06001526117324829,
+    "old_threshold_logit": -0.4298761487007141,
+    "how": "constrained argmax macro-BA",
+    "pool_prior": 0.17966993177573656,
+    "n_pool": 26237,
+    "folds": [
+     50,
+     54,
+     62,
+     67,
+     70,
+     91
+    ],
+    "macro_ba_new": 0.6874102254490895,
+    "macro_ba_at_old": 0.6866681613498947,
+    "pred_pos_rate_new": 0.27930022487327055,
+    "pred_pos_rate_old": 0.29382170217631587,
+    "config_id": "A_mlp256_do0.5_wd0.01_ep20"
+   },
+   "open": {
+    "threshold_logit": -4.387665271759033,
+    "old_threshold_logit": -5.616735458374023,
+    "how": "constrained argmax macro-BA",
+    "pool_prior": 0.3466774280333602,
+    "n_pool": 55755,
+    "folds": [
+     2,
+     8,
+     25,
+     67,
+     70
+    ],
+    "macro_ba_new": 0.715377583717311,
+    "macro_ba_at_old": 0.7132906387829889,
+    "pred_pos_rate_new": 0.420159626939288,
+    "pred_pos_rate_old": 0.48469195587839653,
+    "config_id": "A_mlp256_do0.5_wd0.01_ep20"
+   },
+   "toggled_on": {
+    "threshold_logit": -6.225625514984131,
+    "old_threshold_logit": -11.834922790527344,
+    "how": "constrained argmax macro-BA",
+    "pool_prior": 0.137219460762163,
+    "n_pool": 6639,
+    "folds": [
+     0,
+     70,
+     77
+    ],
+    "macro_ba_new": 0.6019432492335798,
+    "macro_ba_at_old": 0.6609861948939034,
+    "pred_pos_rate_new": 0.23331827082391932,
+    "pred_pos_rate_old": 0.6288597680373551,
+    "config_id": "A_mlp256_do0.5_wd0.01_ep20"
+   }
+  }
+ },
+ "thresholds_logit": {
+  "inside": -0.06001526117324829,
+  "open": -4.387665271759033,
+  "toggled_on": -6.225625514984131
+ },
+ "thresholds_logit_old": {
+  "inside": -0.4298761487007141,
+  "open": -5.616735458374023,
+  "toggled_on": -11.834922790527344
+ },
+ "threshold_rule": "v2",
+ "latches_k_delta": [
+  [
+   3,
+   0.5
+  ],
+  [
+   1,
+   0.0
+  ],
+  [
+   5,
+   0.5
+  ]
+ ],
+ "visually_verified_per_v3_joint_selection": {
+  "inside": false,
+  "open": false,
+  "toggled_on": false
+ },
+ "rows_in_table": 355678,
+ "rows_with_feature": 159640,
+ "EXPLORATORY": true
+}

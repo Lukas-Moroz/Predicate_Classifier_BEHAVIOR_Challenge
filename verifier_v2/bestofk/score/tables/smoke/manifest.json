@@ -1,0 +1,21 @@
+{
+ "args": {
+  "out": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/smoke",
+  "n": "10",
+  "only": "['lunch_box_att3/preparing_lunch_box_311', 'toys_att1/picking_up_toys_304', 'trash_sel3/picking_up_trash_310', 'radio_sel1/turning_on_radio_305']"
+ },
+ "n_rows": 320,
+ "n_episodes": 4,
+ "by_task": {
+  "picking_up_toys": 1,
+  "picking_up_trash": 1,
+  "preparing_lunch_box": 1,
+  "turning_on_radio": 1
+ },
+ "visible_frac": 0.25,
+ "sha256": {
+  "samples.parquet": "5899c1ad6c624be4525cb9092acc2b386319e3d59ba2fdb2cb5d8dd2b5f510c6",
+  "samples_extra.parquet": "976a6c0e69430247b1a3a5ae733cd753b9eba28ad2c8caa9b12df2f457f0d27a",
+  "episodes.parquet": "9930e7e382a2d061a5e7fa16095a124e1e772024d5f2e258ac60502656115762"
+ }
+}

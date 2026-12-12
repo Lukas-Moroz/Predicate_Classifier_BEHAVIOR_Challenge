@@ -1,0 +1,13 @@
+max recorded joint position vs limit hi*scale[axis_idx] (axis_idx=0 from USD) for non-uniformly scaled prismatic objects, tasks 82/83/86
+00820010.npz bottom_cabinet_bamfsz_0 max q 0.000 hi*sx 0.516 hi*sy 0.610 hi*sz 0.577
+00820010.npz bottom_cabinet_bamfsz_1 max q 0.000 hi*sx 0.333 hi*sy 0.376 hi*sz 0.459
+00820010.npz bottom_cabinet_jhymlr_0 max q 0.161 hi*sx 0.463 hi*sy 0.481 hi*sz 0.400
+00820010.npz bottom_cabinet_slgzfc_1 max q 0.000 hi*sx 0.542 hi*sy 0.147 hi*sz 0.625
+00820030.npz bottom_cabinet_bamfsz_0 max q 0.000 hi*sx 0.516 hi*sy 0.610 hi*sz 0.577
+00820030.npz bottom_cabinet_bamfsz_1 max q 0.000 hi*sx 0.333 hi*sy 0.376 hi*sz 0.459
+00820030.npz bottom_cabinet_jhymlr_0 max q 0.198 hi*sx 0.463 hi*sy 0.481 hi*sz 0.400
+00820030.npz bottom_cabinet_slgzfc_1 max q 0.000 hi*sx 0.542 hi*sy 0.147 hi*sz 0.625
+00820050.npz bottom_cabinet_bamfsz_0 max q 0.000 hi*sx 0.516 hi*sy 0.610 hi*sz 0.577
+00820050.npz bottom_cabinet_bamfsz_1 max q 0.000 hi*sx 0.333 hi*sy 0.376 hi*sz 0.459
+00820050.npz bottom_cabinet_jhymlr_0 max q 0.162 hi*sx 0.463 hi*sy 0.481 hi*sz 0.400
+00820050.npz bottom_cabinet_slgzfc_1 max q 0.000 hi*sx 0.542 hi*sy 0.147 hi*sz 0.625

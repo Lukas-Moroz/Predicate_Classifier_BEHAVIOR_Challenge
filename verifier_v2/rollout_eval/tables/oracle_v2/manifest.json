@@ -1,0 +1,41 @@
+{
+ "args": {
+  "out": "tables/oracle_v2",
+  "runs_dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/runs",
+  "include_partial": false,
+  "max_frames_per_episode": 0,
+  "last_frames": 0,
+  "only": null
+ },
+ "n_rows": 296394,
+ "n_episodes": 57,
+ "sha256": {
+  "samples.parquet": "fa0407dc184cf8ffad3e9e55aca6824738a9ea65492619d914973442756553aa",
+  "samples_extra.parquet": "16319c938bd6797ff32570b160566377a1e0a108bba9d0402abbfed2fa30c1d1",
+  "episodes.parquet": "96d01215b6f3e57772c79c770fced4f3cd0b9cac2e5a758a7b00c2b9145cdef3"
+ },
+ "partial_episodes_skipped": [
+  "picking_up_trash_sel2/picking_up_trash_302_0.partial-20261201T041246",
+  "picking_up_trash_sel2/picking_up_trash_302_0.partial-20261201T042607",
+  "picking_up_trash_sel2/picking_up_trash_303_0",
+  "picking_up_trash_sel2/picking_up_trash_303_0.partial-20261201T044331",
+  "picking_up_trash_sel2/picking_up_trash_303_0.partial-20261201T044638",
+  "picking_up_trash_sel2/picking_up_trash_303_0.partial-20261201T045913",
+  "picking_up_trash_sel2/picking_up_trash_305_0.partial-20261201T050644",
+  "picking_up_trash_sel2/picking_up_trash_305_0.partial-20261201T050655",
+  "picking_up_trash_sel2/picking_up_trash_306_0.partial-20261201T054313",
+  "picking_up_trash_sel2/picking_up_trash_306_0.partial-20261201T054717",
+  "picking_up_trash_sel2/picking_up_trash_307_0.partial-20261201T060708",
+  "picking_up_trash_sel2/picking_up_trash_307_0.partial-20261201T063153",
+  "picking_up_trash_sel3/picking_up_trash_312_0.partial-20261201T081429",
+  "picking_up_trash_sel3/picking_up_trash_313_0",
+  "picking_up_trash_sel4/picking_up_trash_318_0.partial-20261201T081432",
+  "picking_up_trash_sel4/picking_up_trash_319_0",
+  "turning_on_radio_sel4/turning_on_radio_313_0",
+  "turning_on_radio_sel4/turning_on_radio_313_0.partial-20261201T071516",
+  "turning_on_radio_sel4/turning_on_radio_314_0",
+  "turning_on_radio_sel4/turning_on_radio_316_0.partial-20261201T084529",
+  "turning_on_radio_sel5/turning_on_radio_302_0.partial-20261201T081446",
+  "turning_on_radio_sel5/turning_on_radio_305_0"
+ ]
+}

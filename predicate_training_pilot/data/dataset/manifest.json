@@ -1,0 +1,110 @@
+{
+ "task": "rearranging_kitchen_furniture (task-0008)",
+ "camera": "observation.rgb.zed_link_camera_0 (head)",
+ "image": [
+  128,
+  128,
+  3
+ ],
+ "sample_rate_hz": 10,
+ "label": "open_target",
+ "label_definition": "OmniGibson 3.9.2 Open rule on serialized joint state of top_cabinet_tynnnw_1 (f=0.05 of 0-110 deg revolute range, any door), raw row f-2",
+ "secondary_label": "open_target_proprio_map (raw row f-1)",
+ "splits": {
+  "train": [
+   1600,
+   1601,
+   1603,
+   1605,
+   1606,
+   1609
+  ],
+  "val": [
+   1604
+  ],
+  "test": [
+   1602,
+   1607,
+   1608
+  ]
+ },
+ "majority_class_in_train": "open",
+ "reference_baselines": {
+  "train": {
+   "n": 20914,
+   "pos_rate": 0.884,
+   "majority_class_accuracy": 0.884,
+   "majority_class_balanced_accuracy": 0.5
+  },
+  "val": {
+   "n": 3470,
+   "pos_rate": 0.8409,
+   "majority_class_accuracy": 0.8409,
+   "majority_class_balanced_accuracy": 0.5
+  },
+  "test": {
+   "n": 9732,
+   "pos_rate": 0.8647,
+   "majority_class_accuracy": 0.8647,
+   "majority_class_balanced_accuracy": 0.5
+  }
+ },
+ "train_rgb_mean": [
+  0.49657,
+  0.45272,
+  0.4054
+ ],
+ "train_rgb_std": [
+  0.24316,
+  0.23251,
+  0.2219
+ ],
+ "flag_columns": [
+  "flag_transition_window",
+  "flag_near_threshold",
+  "flag_offset_disagree",
+  "label_limit_sensitive",
+  "flag_not_in_view",
+  "flag_any"
+ ],
+ "recommended_eval_slices": [
+  "all",
+  "flag_any == False",
+  "flag_not_in_view == False",
+  "flag_any == False & flag_not_in_view == False",
+  "DOOR_SKILL: skill contains 'open door'|'close door' & in view & flag_any == False"
+ ],
+ "phase_confound_note": "label is closed only before the first opening and after the final closing, so OPEN correlates with task phase/location; mid-episode frames are always open. DOOR_SKILL is the phase-matched slice (same place, both labels) and is the primary test of whether a model reads door state rather than task phase. See evidence/confound_check.txt",
+ "door_skill_slice_counts": {
+  "train": {
+   "closed": 1189,
+   "open": 5998
+  },
+  "val": {
+   "closed": 156,
+   "open": 792
+  },
+  "test": {
+   "closed": 577,
+   "open": 2611
+  }
+ },
+ "recommended_metrics": [
+  "accuracy",
+  "balanced accuracy",
+  "precision/recall/F1 for both classes",
+  "confusion matrix"
+ ],
+ "frame_files_sha256": {
+  "frames_00080010.npy": "f5c1ca4425eca37d2faf75e4d7b7aedcbb3a7ec4b7e9bbe52879298fe8da609d",
+  "frames_00080020.npy": "cfe4c8776e09fce0292c8d1b2346f02732d29c40c1610afacb14b601d1daebac",
+  "frames_00080030.npy": "d48d6d6b88f6d2b09223c957ffb571ea22b4ced823abb5fe4ff106d7d22fff69",
+  "frames_00080040.npy": "ad11e84176d966825c2d367a41144483cfdb0b027524639caed13ee90af9bb4d",
+  "frames_00080050.npy": "359508681aac21479494bf2bf69ec0a9ddd3425aed08fac90ae857346cd444b0",
+  "frames_00080060.npy": "6435bd131f68fab22ffdc8020a25deeb9e7e18d7d950abbc02064575205d3715",
+  "frames_00080070.npy": "68e6a5eedbf992ec9a05e9470acefbe197044d8b4a7595714e2d22c8cf0744b6",
+  "frames_00080080.npy": "66b1717ada6506c384baa614b15939a063c80b7156bb8fc61f222acf8a26698f",
+  "frames_00080090.npy": "718530ff7396ae71da91fcd7d5b350388d636101e31aa606411d9b66a03051c1",
+  "frames_00080110.npy": "9167c19d9169fb1697a8ef8777b363fb8030ac8aa8ebaad6aa0bb6ad4a09f848"
+ }
+}

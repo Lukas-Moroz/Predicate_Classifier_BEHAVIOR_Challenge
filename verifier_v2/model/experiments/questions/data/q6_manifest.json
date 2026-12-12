@@ -1,0 +1,33 @@
+{
+ "held_state": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/data_relational/held_replay/held_state.parquet",
+ "held_sha256": "705fea459122524294cd03fdd76dedec65066c8c39b61beda615cb54c4048b5a",
+ "rule": "item_held & -0.05<=cavity_margin_m<=0 & label_geometry==0",
+ "text": "the {A} is being held above or at the opening of the {B}",
+ "n_rows": 45752,
+ "n_pos": 572,
+ "n_pos_usable": 361,
+ "pos_usable_by_task": {
+  "50": 116,
+  "54": 16,
+  "62": 49,
+  "67": 49,
+  "70": 107,
+  "91": 24
+ },
+ "texts": [
+  "the carving knife is being held above or at the opening of the sink",
+  "the mango is being held above or at the opening of the fridge",
+  "the plate is being held above or at the opening of the fridge",
+  "the plate is being held above or at the opening of the microwave",
+  "the pomegranate is being held above or at the opening of the fridge",
+  "the toy figure is being held above or at the opening of the toy box",
+  "the tupperware is being held above or at the opening of the cabinet",
+  "the tupperware is being held above or at the opening of the fridge"
+ ],
+ "outputs_sha256": {
+  "q6_rows.parquet": "33110f3148894534223f36e797631464911ac9d951aa9fa7227ed99a749da069",
+  "q6_text_emb.pt": "6b72d761d34dfe4780a0eafd65df974187a029f656cd481d5e93ed42f033eb45",
+  "held_rows.parquet": "f0fc606f761a2d0a5e14e35d9a98d589e9c07a1c384c905f78d6b614dd621c0c"
+ },
+ "built": "2026-12-01T07:39:08"
+}

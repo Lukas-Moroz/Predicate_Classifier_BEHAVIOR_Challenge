@@ -1,0 +1,7 @@
+{
+  "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/all_tasks_checkpoint_20261203/base/features/739106871dbcc659/features.pt",
+  "n_rows": 1366965,
+  "resumed": false,
+  "sha256": "df690eeb4d2ac4c6447ec6f0fecdfd54ee7de71041241dc90c3e9965ecba1b38",
+  "time": "2026-12-04 00:16:08"
+}

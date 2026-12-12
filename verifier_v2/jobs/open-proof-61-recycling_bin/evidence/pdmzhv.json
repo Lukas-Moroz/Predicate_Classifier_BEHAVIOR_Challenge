@@ -1,0 +1,66 @@
+{
+ "pdmzhv": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/jobs/open-proof-61-recycling_bin/archive/behavior-1k-assets-3.9.0rc6__pdmzhv.encrypted.usd",
+  "encrypted_md5": "b7069319440e8f2989047592846d8b79",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "orientations"
+  ],
+  "openable_joint_ids": null,
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/pdmzhv/joints/j_link_2",
+    "name": "j_link_2",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 178.9999237060547,
+    "physics:axis": "Y",
+    "physics:localRot0": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "body0": [
+     "/pdmzhv/base_link"
+    ],
+    "body1": [
+     "/pdmzhv/link_2"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   }
+  ]
+ }
+}

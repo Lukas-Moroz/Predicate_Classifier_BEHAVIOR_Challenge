@@ -1,0 +1,17 @@
+task_id,stage,severity,message
+loading_the_car,goal_truncation,error,"(:goal ...) has 2 top-level expressions; parse_problem keeps only the first, so the evaluator silently ignores: (not (open ?car.n.01_1)) (dropped predicate types: open). Task analysed as the evaluator sees it."
+boxing_food_after_dinner,validation,warning,2 goal argument(s) lack the '?' prefix: sink.n.01_1 (harmless: Predicate strips '?')
+bringing_paper_to_recycling,validation,warning,"2 goal argument(s) lack the '?' prefix: newspaper.n.03_1, sack.n.01_1 (harmless: Predicate strips '?')"
+carrying_in_groceries,validation,warning,"2 goal argument(s) lack the '?' prefix: car.n.01_1, electric_refrigerator.n.01_1 (harmless: Predicate strips '?')"
+cook_a_frozen_pie,validation,warning,"2 goal argument(s) lack the '?' prefix: apple_pie.n.01_1, tray.n.01_1 (harmless: Predicate strips '?')"
+cook_brussels_sprouts,validation,warning,1 goal argument(s) lack the '?' prefix: oven.n.01_1 (harmless: Predicate strips '?')
+installing_smoke_detectors,validation,warning,"2 goal argument(s) lack the '?' prefix: fire_alarm.n.02_1, wall_nail.n.01_1 (harmless: Predicate strips '?')"
+laying_tile_floors,validation,warning,"4 goal argument(s) lack the '?' prefix: tile.n.01_1, tile.n.01_2, tile.n.01_3, tile.n.01_4 (harmless: Predicate strips '?')"
+organizing_art_supplies,validation,warning,"10 goal argument(s) lack the '?' prefix: carryall.n.01_1, desk.n.01_1, glue_stick.n.01_1, marker.n.03_1, paintbrush.n.01_1, rubber_eraser.n.01_1 (harmless: Predicate strips '?')"
+polishing_shoes,validation,warning,"2 goal argument(s) lack the '?' prefix: scrub_brush.n.01_1, stand.n.04_1 (harmless: Predicate strips '?')"
+putting_shoes_on_rack,validation,warning,"6 goal argument(s) lack the '?' prefix: floor.n.01_1, gym_shoe.n.01_1, gym_shoe.n.01_2, sandal.n.01_1, sandal.n.01_2 (harmless: Predicate strips '?')"
+rearrange_your_room,validation,warning,1 goal argument(s) lack the '?' prefix: tissue_dispenser.n.01_1 (harmless: Predicate strips '?')
+rearranging_kitchen_furniture,validation,warning,"3 goal argument(s) lack the '?' prefix: food_processor.n.01_1, french_press.n.01_1, toaster.n.02_1 (harmless: Predicate strips '?')"
+setting_the_fire,validation,warning,1 goal argument(s) lack the '?' prefix: cigar_lighter.n.01_1 (harmless: Predicate strips '?')
+sorting_household_items,validation,warning,"4 goal argument(s) lack the '?' prefix: cup.n.01_1, sink.n.01_1 (harmless: Predicate strips '?')"
+thawing_frozen_food,validation,warning,"9 goal argument(s) lack the '?' prefix: bread_slice.n.01_1, chicken_breast.n.02_1, countertop.n.01_1, electric_refrigerator.n.01_1, microwave.n.02_1 (harmless: Predicate strips '?')"

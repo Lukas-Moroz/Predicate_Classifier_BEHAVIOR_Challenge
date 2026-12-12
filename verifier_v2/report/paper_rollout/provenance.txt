@@ -1,0 +1,10 @@
+c26ec0574f82f38fe016d60fbcb9a72b68f0e3d3
+5e48f960bdc3194d103f81a8267df3f3c5926888465589f8e7e902626ac7c3e2  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/report/paper_rollout/analyse.py
+630d8e3d561244fdc9a47a1f6ff78063718ef08142a05dd874ad1eb7f6c62736  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/report/paper_rollout/DESIGN.md
+f2e56cb56368a3515ef56b31cad69e829bfd2faceeafc5d379e8d950655e7a7c  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/tables/oracle_v3/episodes.parquet
+1e61d7820268c266a0e7ea1303de5afef03e8a89d75e4a34d37eff3068427e26  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/scores/oracle_v3_v3joint_thrv2/per_frame.parquet
+2b57bee1048b185ed427c5fee89b8a7e71d85c21fe0040327decd2e620fa246f  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/scores/detector_v3_v3joint_thrv2/per_frame.parquet
+cd2f8d30aeaeae81fc425abdd33abbca0263d4fc446d089522082b23d6053765  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/scores/oracle_v3_v3joint_thrv2/per_episode_atom.json
+0937ee465f9c716c7ece57fcd41e1f5ff92fefa6d207ad4fed0ae08c4f1edae2  /mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/scores/detector_v3_v3joint_thrv2/per_episode_atom.json
+First run: bash verifier_v2/report/pyrun.sh paper_rollout/analyse.py paper_rollout/results_v1
+Independent rerun: behavior_cpu.sh then diff -r (identical)

@@ -1,0 +1,7 @@
+episode_index,raw_episode_id,target,raw_row,timestamp,direction,within_rgb_span,visible_bracket,rgb_matched_time_seconds,majority_matched_time_seconds,phase_matched_time_seconds
+1604,80050,left,2643,88.16666666666667,opening,True,True,,,
+1604,80050,left,9726,324.26666666666665,closing,True,True,,,
+1604,80050,right,1420,47.4,opening,True,True,,,
+1604,80050,right,10173,339.1666666666667,closing,True,True,,,
+1604,80050,cabinet,1420,47.4,opening,True,True,,,
+1604,80050,cabinet,10173,339.1666666666667,closing,True,True,,,

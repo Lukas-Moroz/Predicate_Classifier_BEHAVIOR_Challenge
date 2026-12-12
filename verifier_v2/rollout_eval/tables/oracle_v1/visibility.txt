@@ -1,0 +1,23 @@
+                                                                                                                                frames  vis_frac  clipped_frac  truth_pos  truth_pos_visible
+run                                        episode                                    predicate  args                                                                                       
+clearing_food_from_table_into_fridge_pilot clearing_food_from_table_into_fridge_301_0 inside     tupperware_73,fridge_petcxr_0    6536     0.058         0.000          0                  0
+                                                                                                 tupperware_74,fridge_petcxr_0    6536     0.058         0.000          0                  0
+                                                                                      open       fridge_petcxr_0                  6536     0.030         0.019          0                  0
+picking_up_trash_sel1                      picking_up_trash_309_0                     inside     can_of_soda_113,trash_can_116    2635     0.883         0.000          0                  0
+                                                                                                 can_of_soda_114,trash_can_116    2635     0.874         0.000          0                  0
+                                                                                                 can_of_soda_115,trash_can_116    2635     0.611         0.000          0                  0
+turning_on_radio_sel1                      turning_on_radio_305_0                     toggled_on radio_89                         1076     0.890         0.007          0                  0
+                                           turning_on_radio_306_0                     toggled_on radio_89                          483     0.797         0.014          1                  1
+                                           turning_on_radio_308_0                     toggled_on radio_89                          387     0.876         0.403          1                  1
+                                           turning_on_radio_310_0                     toggled_on radio_89                          392     0.967         0.130          1                  1
+turning_on_radio_sel2                      turning_on_radio_306_0                     toggled_on radio_89                          548     0.786         0.011          1                  1
+                                           turning_on_radio_308_0                     toggled_on radio_89                          625     0.928         0.443          1                  1
+                                           turning_on_radio_310_0                     toggled_on radio_89                         1076     0.992         0.637          0                  0
+
+                                                          rows  vis_rows  vis_frac  truth_pos  truth_pos_visible  null_label_rows
+task_id task_name                            predicate                                                                           
+0       turning_on_radio                     toggled_on   4587      4139     0.902          5                  5                0
+1       picking_up_trash                     inside       7905      6239     0.789          0                  0                0
+25      clearing_food_from_table_into_fridge inside      13072       752     0.058          0                  0                0
+                                             open         6536       195     0.030          0                  0                0
+total rows 32100 visible rows (extracted by default) 11325

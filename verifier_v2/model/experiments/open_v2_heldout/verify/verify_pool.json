@@ -1,0 +1,411 @@
+{
+  "pool_check_in_sample": {
+    "per_task": {
+      "2": {
+        "methods": {
+          "elapsed": {
+            "primary": {
+              "accuracy": 0.594311377245509,
+              "auroc": 0.6683803678713125,
+              "balanced_accuracy": 0.6183404235767211,
+              "confusion": {
+                "fn": 1342,
+                "fp": 3807,
+                "tn": 3886,
+                "tp": 3657
+              },
+              "f1": 0.5868570970071412,
+              "n": 12692,
+              "n_neg": 7693,
+              "n_pos": 4999,
+              "n_without_score": 0,
+              "precision": 0.489951768488746,
+              "recall": 0.7315463092618524,
+              "specificity": 0.5051345378915898,
+              "threshold": 0.5373558118899734
+            },
+            "strict": {
+              "accuracy": 0.594311377245509,
+              "auroc": 0.6683803678713125,
+              "balanced_accuracy": 0.6183404235767211,
+              "confusion": {
+                "fn": 1342,
+                "fp": 3807,
+                "tn": 3886,
+                "tp": 3657
+              },
+              "f1": 0.5868570970071412,
+              "n": 12692,
+              "n_neg": 7693,
+              "n_pos": 4999,
+              "n_without_score": 0,
+              "precision": 0.489951768488746,
+              "recall": 0.7315463092618524,
+              "specificity": 0.5051345378915898,
+              "threshold": 0.5373558118899734
+            }
+          },
+          "model": {
+            "primary": {
+              "accuracy": 0.986211786952411,
+              "auroc": 0.999666071261828,
+              "balanced_accuracy": 0.9880305841488068,
+              "confusion": {
+                "fn": 17,
+                "fp": 158,
+                "tn": 7535,
+                "tp": 4982
+              },
+              "f1": 0.9827399151790117,
+              "n": 12692,
+              "n_neg": 7693,
+              "n_pos": 4999,
+              "n_without_score": 0,
+              "precision": 0.9692607003891051,
+              "recall": 0.9965993198639728,
+              "specificity": 0.9794618484336409,
+              "threshold": -1.0298852920532227
+            },
+            "strict": {
+              "accuracy": 0.986211786952411,
+              "auroc": 0.999666071261828,
+              "balanced_accuracy": 0.9880305841488068,
+              "confusion": {
+                "fn": 17,
+                "fp": 158,
+                "tn": 7535,
+                "tp": 4982
+              },
+              "f1": 0.9827399151790117,
+              "n": 12692,
+              "n_neg": 7693,
+              "n_pos": 4999,
+              "n_without_score": 0,
+              "precision": 0.9692607003891051,
+              "recall": 0.9965993198639728,
+              "specificity": 0.9794618484336409,
+              "threshold": -1.0298852920532227
+            }
+          }
+        },
+        "n": 12692,
+        "n_episodes": 7,
+        "n_pos": 4999,
+        "scene": "house_double_floor_lower",
+        "task_name": "putting_away_Halloween_decorations"
+      },
+      "25": {
+        "methods": {
+          "elapsed": {
+            "primary": {
+              "accuracy": 0.43498233215547705,
+              "auroc": 0.5673772374728417,
+              "balanced_accuracy": 0.4773782173556952,
+              "confusion": {
+                "fn": 1262,
+                "fp": 6733,
+                "tn": 4629,
+                "tp": 1526
+              },
+              "f1": 0.27627410156603605,
+              "n": 14150,
+              "n_neg": 11362,
+              "n_pos": 2788,
+              "n_without_score": 0,
+              "precision": 0.1847681317350769,
+              "recall": 0.5473457675753228,
+              "specificity": 0.4074106671360676,
+              "threshold": 0.5373558118899734
+            },
+            "strict": {
+              "accuracy": 0.43498233215547705,
+              "auroc": 0.5673772374728417,
+              "balanced_accuracy": 0.4773782173556952,
+              "confusion": {
+                "fn": 1262,
+                "fp": 6733,
+                "tn": 4629,
+                "tp": 1526
+              },
+              "f1": 0.27627410156603605,
+              "n": 14150,
+              "n_neg": 11362,
+              "n_pos": 2788,
+              "n_without_score": 0,
+              "precision": 0.1847681317350769,
+              "recall": 0.5473457675753228,
+              "specificity": 0.4074106671360676,
+              "threshold": 0.5373558118899734
+            }
+          },
+          "model": {
+            "primary": {
+              "accuracy": 0.995053003533569,
+              "auroc": 0.9999590242286137,
+              "balanced_accuracy": 0.9962428879572145,
+              "confusion": {
+                "fn": 5,
+                "fp": 65,
+                "tn": 11297,
+                "tp": 2783
+              },
+              "f1": 0.9875798438608943,
+              "n": 14150,
+              "n_neg": 11362,
+              "n_pos": 2788,
+              "n_without_score": 0,
+              "precision": 0.9771769662921348,
+              "recall": 0.9982065997130559,
+              "specificity": 0.994279176201373,
+              "threshold": -1.0298852920532227
+            },
+            "strict": {
+              "accuracy": 0.995053003533569,
+              "auroc": 0.9999590242286137,
+              "balanced_accuracy": 0.9962428879572145,
+              "confusion": {
+                "fn": 5,
+                "fp": 65,
+                "tn": 11297,
+                "tp": 2783
+              },
+              "f1": 0.9875798438608943,
+              "n": 14150,
+              "n_neg": 11362,
+              "n_pos": 2788,
+              "n_without_score": 0,
+              "precision": 0.9771769662921348,
+              "recall": 0.9982065997130559,
+              "specificity": 0.994279176201373,
+              "threshold": -1.0298852920532227
+            }
+          }
+        },
+        "n": 14150,
+        "n_episodes": 7,
+        "n_pos": 2788,
+        "scene": "house_double_floor_lower",
+        "task_name": "clearing_food_from_table_into_fridge"
+      },
+      "64": {
+        "methods": {
+          "elapsed": {
+            "primary": {
+              "accuracy": 0.4144494474007368,
+              "auroc": 0.5509058785430706,
+              "balanced_accuracy": 0.6763330567916133,
+              "confusion": {
+                "fn": 0,
+                "fp": 8583,
+                "tn": 4676,
+                "tp": 1399
+              },
+              "f1": 0.24584834373077938,
+              "n": 14658,
+              "n_neg": 13259,
+              "n_pos": 1399,
+              "n_without_score": 0,
+              "precision": 0.14015227409336806,
+              "recall": 1.0,
+              "specificity": 0.35266611358322647,
+              "threshold": 0.5373558118899734
+            },
+            "strict": {
+              "accuracy": 0.4144494474007368,
+              "auroc": 0.5509058785430706,
+              "balanced_accuracy": 0.6763330567916133,
+              "confusion": {
+                "fn": 0,
+                "fp": 8583,
+                "tn": 4676,
+                "tp": 1399
+              },
+              "f1": 0.24584834373077938,
+              "n": 14658,
+              "n_neg": 13259,
+              "n_pos": 1399,
+              "n_without_score": 0,
+              "precision": 0.14015227409336806,
+              "recall": 1.0,
+              "specificity": 0.35266611358322647,
+              "threshold": 0.5373558118899734
+            }
+          },
+          "model": {
+            "primary": {
+              "accuracy": 0.9890844589984991,
+              "auroc": 0.9999431785743763,
+              "balanced_accuracy": 0.9939663624707746,
+              "confusion": {
+                "fn": 0,
+                "fp": 160,
+                "tn": 13099,
+                "tp": 1399
+              },
+              "f1": 0.9459093982420554,
+              "n": 14658,
+              "n_neg": 13259,
+              "n_pos": 1399,
+              "n_without_score": 0,
+              "precision": 0.8973701090442592,
+              "recall": 1.0,
+              "specificity": 0.9879327249415492,
+              "threshold": -1.0298852920532227
+            },
+            "strict": {
+              "accuracy": 0.9890844589984991,
+              "auroc": 0.9999431785743763,
+              "balanced_accuracy": 0.9939663624707746,
+              "confusion": {
+                "fn": 0,
+                "fp": 160,
+                "tn": 13099,
+                "tp": 1399
+              },
+              "f1": 0.9459093982420554,
+              "n": 14658,
+              "n_neg": 13259,
+              "n_pos": 1399,
+              "n_without_score": 0,
+              "precision": 0.8973701090442592,
+              "recall": 1.0,
+              "specificity": 0.9879327249415492,
+              "threshold": -1.0298852920532227
+            }
+          }
+        },
+        "n": 14658,
+        "n_episodes": 5,
+        "n_pos": 1399,
+        "scene": "house_single_floor",
+        "task_name": "setting_the_table"
+      }
+    },
+    "pooled": {
+      "methods": {
+        "elapsed": {
+          "bootstrap_primary": {
+            "B": 50,
+            "auroc_ci95": [
+              0.5653167654787916,
+              0.6289738854846365
+            ],
+            "balanced_accuracy_ci95": [
+              0.5410951559005996,
+              0.6075134875447575
+            ],
+            "n_episodes": 19,
+            "undefined_resamples": 0
+          },
+          "primary": {
+            "accuracy": 0.47645783132530123,
+            "auroc": 0.6009691991821866,
+            "balanced_accuracy": 0.5623691526730663,
+            "confusion": {
+              "fn": 2604,
+              "fp": 19123,
+              "tn": 13191,
+              "tp": 6582
+            },
+            "f1": 0.377289272305179,
+            "n": 41500,
+            "n_neg": 32314,
+            "n_pos": 9186,
+            "n_without_score": 0,
+            "precision": 0.25605913246450107,
+            "recall": 0.7165251469627695,
+            "specificity": 0.40821315838336325,
+            "threshold": 0.5373558118899734
+          },
+          "strict": {
+            "accuracy": 0.47645783132530123,
+            "auroc": 0.6009691991821866,
+            "balanced_accuracy": 0.5623691526730663,
+            "confusion": {
+              "fn": 2604,
+              "fp": 19123,
+              "tn": 13191,
+              "tp": 6582
+            },
+            "f1": 0.377289272305179,
+            "n": 41500,
+            "n_neg": 32314,
+            "n_pos": 9186,
+            "n_without_score": 0,
+            "precision": 0.25605913246450107,
+            "recall": 0.7165251469627695,
+            "specificity": 0.40821315838336325,
+            "threshold": 0.5373558118899734
+          }
+        },
+        "model": {
+          "bootstrap_primary": {
+            "B": 50,
+            "auroc_ci95": [
+              0.9997775718703886,
+              0.9999269713971303
+            ],
+            "balanced_accuracy_ci95": [
+              0.990621940851216,
+              0.9945552497294231
+            ],
+            "n_episodes": 19,
+            "undefined_resamples": 0
+          },
+          "primary": {
+            "accuracy": 0.9902409638554217,
+            "auroc": 0.9998534916896514,
+            "balanced_accuracy": 0.9928763016546986,
+            "confusion": {
+              "fn": 22,
+              "fp": 383,
+              "tn": 31931,
+              "tp": 9164
+            },
+            "f1": 0.9783803982277265,
+            "n": 41500,
+            "n_neg": 32314,
+            "n_pos": 9186,
+            "n_without_score": 0,
+            "precision": 0.9598826856604169,
+            "recall": 0.997605051164816,
+            "specificity": 0.9881475521445813,
+            "threshold": -1.0298852920532227
+          },
+          "strict": {
+            "accuracy": 0.9902409638554217,
+            "auroc": 0.9998534916896514,
+            "balanced_accuracy": 0.9928763016546986,
+            "confusion": {
+              "fn": 22,
+              "fp": 383,
+              "tn": 31931,
+              "tp": 9164
+            },
+            "f1": 0.9783803982277265,
+            "n": 41500,
+            "n_neg": 32314,
+            "n_pos": 9186,
+            "n_without_score": 0,
+            "precision": 0.9598826856604169,
+            "recall": 0.997605051164816,
+            "specificity": 0.9881475521445813,
+            "threshold": -1.0298852920532227
+          }
+        }
+      },
+      "n": 41500,
+      "n_episodes": 19,
+      "n_pos": 9186
+    }
+  },
+  "verdict": {
+    "ahead": 3,
+    "gap": 0.4020627122842555,
+    "mean_task_bacc_elapsed": 0.5906838992413431,
+    "mean_task_bacc_model": 0.9927466115255986,
+    "need": 3,
+    "tasks": 3,
+    "verified": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+ "frames": 34116,
+ "in_frustum_any_px": 26739,
+ "center_in_frame_proxy": 22444,
+ "genuinely_visible": 26034,
+ "in_frustum_but_too_small(<16x16 at 128)": 653,
+ "in_frustum_but_>=50pct_occluded": 52,
+ "not_in_frustum": 7377,
+ "area128_median_when_visible": 4866.7,
+ "genuinely_visible_open_closed_by_split": {
+  "test": [
+   6068,
+   1131
+  ],
+  "train": [
+   14591,
+   1878
+  ],
+  "val": [
+   2021,
+   345
+  ]
+ },
+ "genuinely_visible_clear_state(margin<0.01 or >0.15)": 24765,
+ "genuinely_visible_ambiguous_band(0.01..0.15)": 1269,
+ "genuinely_visible_door_skill_open_closed_by_split": {
+  "test": [
+   2762,
+   591
+  ],
+  "train": [
+   6549,
+   1234
+  ],
+  "val": [
+   810,
+   165
+  ]
+ }
+}

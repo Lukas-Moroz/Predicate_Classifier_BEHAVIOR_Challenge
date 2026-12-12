@@ -1,0 +1,24 @@
+{
+ "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "prompts": [
+  "can of soda",
+  "fridge",
+  "radio",
+  "trash can",
+  "tupperware"
+ ],
+ "frames_sha256": "e940a531e31915654dd2b5231d0185d80aed367cd7bc9365f1af0a6ac7da3faf",
+ "n_frames": 13758,
+ "chunk_frames": 500,
+ "score_floor": 0.01,
+ "top_k": 10,
+ "nms_iou": 0.5,
+ "owl_template": "a photo of a {}",
+ "fp16": false,
+ "samples": {
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/tables/oracle_v1/samples.parquet": "54bc17a9ead7590aeb9922e5edf706cbe1fccce0826a6d478443f0c0b64fe106"
+ },
+ "rows": null,
+ "source": "rollout_eval/detect_jpeg.py (JPEG frames; video_path=image_path, decode_frame=0)"
+}

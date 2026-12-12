@@ -1,0 +1,2 @@
+Plumbing try 1 (20:18-20:28): base/toggled_v1 SUBSET=40 passed; feature dir moved here from features/ so cpu_verify.sh starts clean.
+sbatch path test (20:30): PATH with fake nvidia-smi, SLURM_JOB_ID=sbatchpathtest -> spatial.sbatch -> pipeline -> smoke asserts CUDA unavailable -> 'smoke did not pass -- aborting', exit 3 (expected on CPU). Run dir moved here.

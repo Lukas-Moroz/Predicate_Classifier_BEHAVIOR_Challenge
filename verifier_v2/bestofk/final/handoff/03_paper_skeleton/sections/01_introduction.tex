@@ -1,0 +1,72 @@
+% ============================================================================================
+% INTRODUCTION  (brief: 04_section_briefs/B_introduction_and_literature.md)
+% Rubric: the problem, its motivation, and the literature.
+% ============================================================================================
+\section{Introduction}
+\label{sec:intro}
+
+% --- Problem and motivation -------------------------------------------------------------
+Generalist robot policies such as $\pi_0$ and $\pi_{0.5}$~\citep{black2024pi0,intelligence2025pi05} succeed only
+part of the time on long household tasks. One way to get more out of a fixed policy is to run it several times and
+keep the best outcome. This \emph{best-of-$K$} strategy has a long record in language models, where a verifier ranks
+sampled solutions~\citep{cobbe2021verifiers,lightman2023verify,brown2024monkeys}, and it has recently been applied to
+vision-language-action models~\citep{kwok2025robomonkey,nakamoto2024steering}. In every case its value depends on the
+verifier: a selector that cannot tell good attempts from bad ones is no better than submitting one attempt at random.
+
+Household benchmarks such as BEHAVIOR-1K~\citep{li2022behavior1k,srivastava2021behavior} specify each task as a
+symbolic goal in BDDL, a conjunction of predicates over objects in the scene (for example, every sandwich, apple
+half and drink \pred{inside} the lunch box, and the fridge not \pred{open}). The benchmark scores an attempt by how
+many of these goal atoms it made true. This structure suggests a natural verifier: a classifier that, given a camera
+image and an atom, decides whether the atom holds. If such a classifier can be trained on demonstrations alone, it can
+estimate the benchmark's score for any attempt without access to simulator state.
+
+This project began as an attempt to build exactly such a verifier and use it to decide when a task is done. In
+earlier development experiments, a classifier trained on demonstration frames recognized whether a door or drawer is
+\pred{open} well on tasks it had not seen (balanced accuracy 0.88 against 0.57 for a baseline that uses only elapsed
+time, with thresholds chosen on other tasks). For \pred{inside} and \pred{toggled\_on} it still ranked states
+reasonably (AUROC 0.77--0.86), but a threshold chosen on other tasks did not transfer (balanced accuracy 0.55--0.70),
+and a rule that stops a rollout at the first predicted completion fired falsely on most episodes. A verifier that ranks
+well but is poorly calibrated is a poor stopping rule, but it may still be a good \emph{selector}: choosing among
+attempts at the same scene needs only relative scores. That observation motivates the study reported here.
+
+% --- Contributions ------------------------------------------------------------------------
+We train one predicate classifier on demonstration frames from \NTrainTasks{} BEHAVIOR-1K tasks and use it, unchanged,
+to score attempts of a $\pi_{0.5}$ policy. Our contributions are:
+\begin{itemize}
+  \item A best-of-$K$ evaluation protocol built on the benchmark's own partial-progress score, including goals that can
+        be met in several ways (\cref{sec:method}).
+  \item Evidence that the classifier selects better attempts on all five \pred{inside} tasks we evaluate when objects
+        are localized from simulator poses, with gains that grow with $K$ (\cref{sec:results}).
+  \item Controls that show where that gain comes from, and an account of what fails: a state predicate the classifier
+        cannot see, a frame rule chosen after the data were seen, and no held-out-task result with this policy.
+  \item A test without simulator poses: with an open-vocabulary detector at its pre-selected threshold the gain is no
+        longer distinguishable from zero, which locates the bottleneck in object localization rather than in
+        recognizing predicates from crops.
+\end{itemize}
+
+% --- Literature -----------------------------------------------------------------------------
+\subsection{Related work}
+\label{sec:related}
+\paragraph{Verifiers and repeated sampling.} Training a verifier to rank sampled solutions improves accuracy on math word
+problems~\citep{cobbe2021verifiers}, and process supervision of intermediate steps helps further~\citep{lightman2023verify}.
+Coverage, the chance that at least one of $K$ samples is correct, grows steadily with $K$~\citep{brown2024monkeys}, so the
+quality of the selector determines how much of that coverage is realized. Our \emph{Perfect} arm measures coverage and
+our \emph{Classifier} arm measures how much of it a demonstration-trained verifier recovers.
+
+\paragraph{Test-time selection and steering for robot policies.} RoboMonkey samples actions from a
+vision-language-action model and selects with a learned action verifier~\citep{kwok2025robomonkey}; value-guided policy
+steering re-ranks action proposals with a learned value function~\citep{nakamoto2024steering}. These methods select
+\emph{actions} during an episode with verifiers trained on robot data. We select among \emph{complete attempts} using a
+classifier of the task's symbolic goal, trained only on demonstrations.
+
+\paragraph{Success detection and reward models.} Vision-language models fine-tuned as success
+detectors~\citep{du2023success} and language-feedback loops that query scene descriptions~\citep{huang2022innermonologue}
+decide whether a task or step succeeded. Visual representations pre-trained on human video can also supply dense,
+goal-conditioned rewards for unseen robot tasks~\citep{ma2023vip}, and runtime monitors flag failing rollouts of
+generative policies from the consistency and progress of their outputs~\citep{agia2024unpacking}.
+We decompose success into the benchmark's goal atoms, which yields a graded score rather than a binary verdict, and
+evaluate the decomposition by the decision it supports: which attempt to submit.
+
+\paragraph{Vision-language features and open-vocabulary grounding.} We use SigLIP~\citep{zhai2023siglip} image and
+text encoders as frozen features, and compare simulator-pose crops with crops from OWLv2~\citep{minderer2023owlv2},
+an open-vocabulary detector.

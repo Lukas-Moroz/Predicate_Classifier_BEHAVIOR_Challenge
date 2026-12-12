@@ -1,0 +1,590 @@
+{
+ "dszchb": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/fridge/dszchb/usd/dszchb.encrypted.usd",
+  "encrypted_md5": "639d8934cd3562cc230c5f7e2229403c",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "openable_joint_ids",
+   "orientations"
+  ],
+  "openable_joint_ids": {
+   "1": "j_link_0"
+  },
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/dszchb/joints/j_link_0",
+    "name": "j_link_0",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 120.00000762939453,
+    "physics:axis": "",
+    "body0": [
+     "/dszchb/base_link"
+    ],
+    "body1": [
+     "/dszchb/link_0"
+    ]
+   }
+  ]
+ },
+ "petcxr": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/fridge/petcxr/usd/petcxr.encrypted.usd",
+  "encrypted_md5": "523e3b2ee648e0126df72661e98cd40b",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "openable_joint_ids",
+   "orientations"
+  ],
+  "openable_joint_ids": {
+   "1": "j_left_door",
+   "2": "j_right_door"
+  },
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/petcxr/joints/j_left_door",
+    "name": "j_left_door",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 134.99986267089844,
+    "physics:axis": "Z",
+    "body0": [
+     "/petcxr/base_link"
+    ],
+    "body1": [
+     "/petcxr/left_door"
+    ]
+   },
+   {
+    "path": "/petcxr/joints/j_right_door",
+    "name": "j_right_door",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 135.0000762939453,
+    "physics:axis": "Z",
+    "body0": [
+     "/petcxr/base_link"
+    ],
+    "body1": [
+     "/petcxr/right_door"
+    ]
+   }
+  ]
+ },
+ "rkgjer": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/bottom_cabinet_no_top/rkgjer/usd/rkgjer.encrypted.usd",
+  "encrypted_md5": "2b8f24c9f8208a9f76b154571067867d",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "orientations"
+  ],
+  "openable_joint_ids": null,
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/rkgjer/joints/j_doorleft1",
+    "name": "j_doorleft1",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 90.0,
+    "physics:axis": "Z",
+    "body0": [
+     "/rkgjer/base_link"
+    ],
+    "body1": [
+     "/rkgjer/doorleft1"
+    ]
+   },
+   {
+    "path": "/rkgjer/joints/j_doorleft2",
+    "name": "j_doorleft2",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 90.00000762939453,
+    "physics:axis": "Z",
+    "body0": [
+     "/rkgjer/base_link"
+    ],
+    "body1": [
+     "/rkgjer/doorleft2"
+    ]
+   },
+   {
+    "path": "/rkgjer/joints/j_doorright1",
+    "name": "j_doorright1",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 89.99996948242188,
+    "physics:axis": "Z",
+    "body0": [
+     "/rkgjer/base_link"
+    ],
+    "body1": [
+     "/rkgjer/doorright1"
+    ]
+   },
+   {
+    "path": "/rkgjer/joints/j_doorright2",
+    "name": "j_doorright2",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 89.99995422363281,
+    "physics:axis": "Z",
+    "body0": [
+     "/rkgjer/base_link"
+    ],
+    "body1": [
+     "/rkgjer/doorright2"
+    ]
+   }
+  ]
+ },
+ "gjeoer": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/bottom_cabinet_no_top/gjeoer/usd/gjeoer.encrypted.usd",
+  "encrypted_md5": "eb21d0c8c96cfa3d0c99f2ffa44a09b0",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "orientations"
+  ],
+  "openable_joint_ids": null,
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/gjeoer/joints/j_doorleft1",
+    "name": "j_doorleft1",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 90.00001525878906,
+    "physics:axis": "Z",
+    "body0": [
+     "/gjeoer/base_link"
+    ],
+    "body1": [
+     "/gjeoer/doorleft1"
+    ]
+   },
+   {
+    "path": "/gjeoer/joints/j_doorleft2",
+    "name": "j_doorleft2",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 90.00000762939453,
+    "physics:axis": "Z",
+    "body0": [
+     "/gjeoer/base_link"
+    ],
+    "body1": [
+     "/gjeoer/doorleft2"
+    ]
+   },
+   {
+    "path": "/gjeoer/joints/j_doorright1",
+    "name": "j_doorright1",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 90.00001525878906,
+    "physics:axis": "Z",
+    "body0": [
+     "/gjeoer/base_link"
+    ],
+    "body1": [
+     "/gjeoer/doorright1"
+    ]
+   },
+   {
+    "path": "/gjeoer/joints/j_doorright2",
+    "name": "j_doorright2",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 90.0000228881836,
+    "physics:axis": "Z",
+    "body0": [
+     "/gjeoer/base_link"
+    ],
+    "body1": [
+     "/gjeoer/doorright2"
+    ]
+   }
+  ]
+ },
+ "lkxmne": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/top_cabinet/lkxmne/usd/lkxmne.encrypted.usd",
+  "encrypted_md5": "cc1f6ab344765293d129e90c8838667d",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "orientations"
+  ],
+  "openable_joint_ids": null,
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/lkxmne/joints/j_leftdoor",
+    "name": "j_leftdoor",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 120.0000228881836,
+    "physics:axis": "Z",
+    "body0": [
+     "/lkxmne/base_link"
+    ],
+    "body1": [
+     "/lkxmne/leftdoor"
+    ]
+   },
+   {
+    "path": "/lkxmne/joints/j_rightdoor",
+    "name": "j_rightdoor",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 120.00000762939453,
+    "physics:axis": "Z",
+    "body0": [
+     "/lkxmne/base_link"
+    ],
+    "body1": [
+     "/lkxmne/rightdoor"
+    ]
+   }
+  ]
+ },
+ "tynnnw": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/top_cabinet/tynnnw/usd/tynnnw.encrypted.usd",
+  "encrypted_md5": "ea5de46bf30857489eed3bdf68f80b1d",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "orientations"
+  ],
+  "openable_joint_ids": null,
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/tynnnw/joints/j_leftdoor",
+    "name": "j_leftdoor",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 109.99996948242188,
+    "physics:axis": "Z",
+    "body0": [
+     "/tynnnw/base_link"
+    ],
+    "body1": [
+     "/tynnnw/leftdoor"
+    ]
+   },
+   {
+    "path": "/tynnnw/joints/j_rightdoor",
+    "name": "j_rightdoor",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 110.00003814697266,
+    "physics:axis": "Z",
+    "body0": [
+     "/tynnnw/base_link"
+    ],
+    "body1": [
+     "/tynnnw/rightdoor"
+    ]
+   }
+  ]
+ },
+ "abzvij": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/microwave/abzvij/usd/abzvij.encrypted.usd",
+  "encrypted_md5": "43fbcb19c9d5cae5cbd3437f62b607df",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "openable_joint_ids",
+   "orientations"
+  ],
+  "openable_joint_ids": {
+   "1": "j_link_0"
+  },
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/abzvij/joints/j_link_0",
+    "name": "j_link_0",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 109.99995422363281,
+    "physics:axis": "",
+    "body0": [
+     "/abzvij/base_link"
+    ],
+    "body1": [
+     "/abzvij/link_0"
+    ]
+   }
+  ]
+ },
+ "hjjxmi": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/microwave/hjjxmi/usd/hjjxmi.encrypted.usd",
+  "encrypted_md5": "d45704f4bdcc7db19293fc279a1ef646",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "openable_joint_ids",
+   "orientations"
+  ],
+  "openable_joint_ids": {
+   "1": "j_link_0"
+  },
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/hjjxmi/joints/j_link_0",
+    "name": "j_link_0",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 90.0,
+    "physics:axis": "Z",
+    "body0": [
+     "/hjjxmi/base_link"
+    ],
+    "body1": [
+     "/hjjxmi/link_0"
+    ]
+   }
+  ]
+ },
+ "rhdbzv": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/bottom_cabinet/rhdbzv/usd/rhdbzv.encrypted.usd",
+  "encrypted_md5": "6c79dc9ae8aaccc466d2683d4f6f004e",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "orientations"
+  ],
+  "openable_joint_ids": null,
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/rhdbzv/joints/j_left_drawer",
+    "name": "j_left_drawer",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.29728907346725464,
+    "physics:axis": "X",
+    "body0": [
+     "/rhdbzv/base_link"
+    ],
+    "body1": [
+     "/rhdbzv/left_drawer"
+    ]
+   },
+   {
+    "path": "/rhdbzv/joints/j_right_drawer",
+    "name": "j_right_drawer",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.29728710651397705,
+    "physics:axis": "X",
+    "body0": [
+     "/rhdbzv/base_link"
+    ],
+    "body1": [
+     "/rhdbzv/right_drawer"
+    ]
+   }
+  ]
+ },
+ "fancyy": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/bottom_cabinet/fancyy/usd/fancyy.encrypted.usd",
+  "encrypted_md5": "47e1ad281d2b02dc6f291412ea585f95",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "orientations"
+  ],
+  "openable_joint_ids": null,
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/fancyy/joints/j_door1",
+    "name": "j_door1",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 110.0000228881836,
+    "physics:axis": "Z",
+    "body0": [
+     "/fancyy/base_link"
+    ],
+    "body1": [
+     "/fancyy/door1"
+    ]
+   },
+   {
+    "path": "/fancyy/joints/j_door2",
+    "name": "j_door2",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 109.99998474121094,
+    "physics:axis": "Z",
+    "body0": [
+     "/fancyy/base_link"
+    ],
+    "body1": [
+     "/fancyy/door2"
+    ]
+   },
+   {
+    "path": "/fancyy/joints/j_door3",
+    "name": "j_door3",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 109.99999237060547,
+    "physics:axis": "Z",
+    "body0": [
+     "/fancyy/base_link"
+    ],
+    "body1": [
+     "/fancyy/door3"
+    ]
+   }
+  ]
+ },
+ "ynrhuk": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/dishwasher/ynrhuk/usd/ynrhuk.encrypted.usd",
+  "encrypted_md5": "cb5fb3bff82b3ed6615ffb032ce287b7",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "openable_joint_ids",
+   "orientations"
+  ],
+  "openable_joint_ids": {
+   "4": "j_link_2"
+  },
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/ynrhuk/joints/j_link_0",
+    "name": "j_link_0",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.2989727854728699,
+    "physics:axis": "X",
+    "body0": [
+     "/ynrhuk/base_link"
+    ],
+    "body1": [
+     "/ynrhuk/link_0"
+    ]
+   },
+   {
+    "path": "/ynrhuk/joints/j_link_1",
+    "name": "j_link_1",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.335832417011261,
+    "physics:axis": "X",
+    "body0": [
+     "/ynrhuk/base_link"
+    ],
+    "body1": [
+     "/ynrhuk/link_1"
+    ]
+   },
+   {
+    "path": "/ynrhuk/joints/j_link_2",
+    "name": "j_link_2",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 90.0,
+    "physics:axis": "Y",
+    "body0": [
+     "/ynrhuk/base_link"
+    ],
+    "body1": [
+     "/ynrhuk/link_2"
+    ]
+   }
+  ]
+ },
+ "ffitak": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/oven/ffitak/usd/ffitak.encrypted.usd",
+  "encrypted_md5": "0ce40a8d65e88d0ba15abb1440da6437",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "orientations"
+  ],
+  "openable_joint_ids": null,
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/ffitak/joints/j_door",
+    "name": "j_door",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 90.00000762939453,
+    "physics:axis": "Y",
+    "body0": [
+     "/ffitak/base_link"
+    ],
+    "body1": [
+     "/ffitak/door"
+    ]
+   },
+   {
+    "path": "/ffitak/joints/j_rack1",
+    "name": "j_rack1",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.18564637005329132,
+    "physics:axis": "X",
+    "body0": [
+     "/ffitak/base_link"
+    ],
+    "body1": [
+     "/ffitak/rack1"
+    ]
+   },
+   {
+    "path": "/ffitak/joints/j_rack2",
+    "name": "j_rack2",
+    "type": "PhysicsPrismaticJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 0.18564637005329132,
+    "physics:axis": "X",
+    "body0": [
+     "/ffitak/base_link"
+    ],
+    "body1": [
+     "/ffitak/rack2"
+    ]
+   }
+  ]
+ }
+}

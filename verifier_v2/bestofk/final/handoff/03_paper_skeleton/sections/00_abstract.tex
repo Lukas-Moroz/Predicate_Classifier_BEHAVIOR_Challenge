@@ -1,0 +1,23 @@
+% ============================================================================================
+% ABSTRACT  (brief: 04_section_briefs/A_abstract.md)  -- write LAST, ~150-250 words.
+% Must state: problem, approach, data, main result with numbers, the key caveat, the takeaway.
+% Full draft; every number is a macro from numbers.tex.
+% ============================================================================================
+\begin{abstract}
+Sampling several attempts from a robot policy and submitting the best one is a simple way to trade compute for
+reliability, but only if the system can tell which attempt is best without the simulator's success signal. We ask
+whether a lightweight classifier of task predicates, trained only on human demonstrations, can make that choice. The
+classifier pairs frozen SigLIP image and text embeddings with a small MLP and judges symbolic goal atoms such as
+\pred{inside(apple, lunch\_box)} on camera crops; combining its judgements gives an estimate of the benchmark's partial
+progress score $q$. We run a $\pi_{0.5}$ policy three times on each of 10--20 scenes of six BEHAVIOR-1K household tasks
+(\NEpisodes{} scored episodes) and compare the attempt the classifier picks with a random attempt and with the best
+attempt. When object crops come from simulator poses, the classifier picks better attempts on all five tasks whose goals
+are \pred{inside} relations, raising the submitted attempt's mean $q$ by \LunchDiff{} to \ToysDiff{} and closing
+\LunchGap{}--\TrashGap{} of the gap to the best attempt; the gain grows with the number of attempts. Controls qualify
+this result: an image-free rule that checks whether the item's projected box lies inside the container's box does as
+well, the classifier fails on a \pred{toggled\_on} task, and the frame rule we report was chosen after seeing the data.
+With crops from an open-vocabulary detector at its pre-selected threshold, the gain shrinks to \SortDetP{} to
+\CollDetP{} and no interval excludes zero; a stricter threshold chosen afterwards restores part of it, but on two of
+the four tasks a classifier-free detector control does as well. The classifier reads the images correctly where it is shown the right
+region; locating the objects without the simulator is the open problem.
+\end{abstract}

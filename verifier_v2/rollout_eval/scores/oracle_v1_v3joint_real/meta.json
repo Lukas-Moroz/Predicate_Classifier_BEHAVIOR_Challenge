@@ -1,0 +1,37 @@
+{
+ "table": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/tables/oracle_v1",
+ "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout_eval/features/54bc17a9ead7590a_vis",
+ "head": {
+  "head": "heads/v3joint_A_mlp256_do0.5_wd0.01_ep20_pool.pt",
+  "config_id": "A_mlp256_do0.5_wd0.01_ep20",
+  "train_rows": "pool & usable (train/val splits, non-held-out tasks, open+inside+toggled_on), no near_occluder/not_visible/-1",
+  "n_train_rows": 88631
+ },
+ "thresholds_logit": {
+  "inside": -0.4298761487007141,
+  "open": -5.616735458374023,
+  "toggled_on": -11.834922790527344
+ },
+ "latches_k_delta": [
+  [
+   3,
+   0.5
+  ],
+  [
+   1,
+   0.0
+  ],
+  [
+   5,
+   0.5
+  ]
+ ],
+ "visually_verified_per_v3_joint_selection": {
+  "inside": false,
+  "open": false,
+  "toggled_on": false
+ },
+ "rows_in_table": 32100,
+ "rows_with_feature": 11325,
+ "EXPLORATORY": true
+}

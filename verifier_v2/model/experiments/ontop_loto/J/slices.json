@@ -1,0 +1,228 @@
+{
+ "arm": "J",
+ "selected": "A_mlp256_do0.5_wd0.01_ep20",
+ "thresholds_logit": {
+  "inside": -0.9407963156700134,
+  "nextto": -2.3206896781921387,
+  "ontop": -0.4504678249359131,
+  "open": -7.485624313354492,
+  "toggled_on": -11.37239933013916,
+  "touching": -1.088043451309204
+ },
+ "slices": {
+  "ontop|task67": {
+   "fold_note": "clean-truth test (plates/sink)",
+   "usable_primary": {
+    "n": 5446,
+    "n_pos": 1101,
+    "bacc": 0.4954380838007921,
+    "auroc": 0.3700713547366188,
+    "pred_pos_rate": 0.018178479618068306
+   },
+   "stable_truth": {
+    "n": 5263,
+    "n_pos": 1009,
+    "bacc": 0.49522527156857676,
+    "auroc": 0.35785965800042213,
+    "pred_pos_rate": 0.018620558616758504
+   },
+   "conflicting_referent": {
+    "n": 452,
+    "n_pos": 226,
+    "bacc": 0.5176991150442478,
+    "auroc": 0.6184998825279975,
+    "pred_pos_rate": 0.05309734513274336
+   },
+   "not_visible": {
+    "n": 367,
+    "n_pos": 337,
+    "bacc": 0.4059347181008902,
+    "auroc": 0.0764589515331355,
+    "pred_pos_rate": 0.027247956403269755
+   }
+  },
+  "ontop|task70": {
+   "fold_note": "UNSTABLE-truth test (chicken/plate, ontop flickers while carried)",
+   "usable_primary": {
+    "n": 12256,
+    "n_pos": 6101,
+    "bacc": 0.4969569916425787,
+    "auroc": 0.48580822869191786,
+    "pred_pos_rate": 0.08714099216710183
+   },
+   "stable_truth": {
+    "n": 5757,
+    "n_pos": 2840,
+    "bacc": 0.49737225202431595,
+    "auroc": 0.5001747285219718,
+    "pred_pos_rate": 0.08928261247177349
+   },
+   "conflicting_referent": {
+    "n": 0
+   },
+   "not_visible": {
+    "n": 2014,
+    "n_pos": 1240,
+    "bacc": 0.7276485788113696,
+    "auroc": 0.821066725014587,
+    "pred_pos_rate": 0.42502482621648463
+   }
+  },
+  "nextto|task67": {
+   "fold_note": "clean-truth test (plates/sink)",
+   "usable_primary": {
+    "n": 5029,
+    "n_pos": 1737,
+    "bacc": 0.5103225593210735,
+    "auroc": 0.5218934126869206,
+    "pred_pos_rate": 0.2559156890037781
+   },
+   "stable_truth": {
+    "n": 3796,
+    "n_pos": 1228,
+    "bacc": 0.5000849848295738,
+    "auroc": 0.5223062980100865,
+    "pred_pos_rate": 0.20021074815595363
+   },
+   "conflicting_referent": {
+    "n": 1124,
+    "n_pos": 562,
+    "bacc": 0.5026690391459074,
+    "auroc": 0.5228134775395449,
+    "pred_pos_rate": 0.11298932384341637
+   },
+   "not_visible": {
+    "n": 367,
+    "n_pos": 203,
+    "bacc": 0.4495824822780247,
+    "auroc": 0.474498377988706,
+    "pred_pos_rate": 0.08446866485013624
+   }
+  },
+  "nextto|task70": {
+   "fold_note": "UNSTABLE-truth test (chicken/plate, ontop flickers while carried)",
+   "usable_primary": {
+    "n": 12256,
+    "n_pos": 11541,
+    "bacc": 0.46895034607537855,
+    "auroc": 0.38311547217187975,
+    "pred_pos_rate": 0.839425587467363
+   },
+   "stable_truth": {
+    "n": 12220,
+    "n_pos": 11511,
+    "bacc": 0.4675305364991529,
+    "auroc": 0.3798918530003618,
+    "pred_pos_rate": 0.8400981996726677
+   },
+   "conflicting_referent": {
+    "n": 0
+   },
+   "not_visible": {
+    "n": 2014,
+    "n_pos": 1273,
+    "bacc": 0.5276753882409813,
+    "auroc": 0.6126187727461139,
+    "pred_pos_rate": 0.8123138033763655
+   }
+  },
+  "touching|task67": {
+   "fold_note": "clean-truth test (plates/sink)",
+   "usable_primary": {
+    "n": 5395,
+    "n_pos": 1240,
+    "bacc": 0.4948992663328287,
+    "auroc": 0.38835099569116105,
+    "pred_pos_rate": 0.02075996292863763
+   },
+   "stable_truth": {
+    "n": 5192,
+    "n_pos": 1138,
+    "bacc": 0.49475035179730925,
+    "auroc": 0.3803648547768569,
+    "pred_pos_rate": 0.02137904468412943
+   },
+   "conflicting_referent": {
+    "n": 504,
+    "n_pos": 252,
+    "bacc": 0.5119047619047619,
+    "auroc": 0.6022219072814311,
+    "pred_pos_rate": 0.04365079365079365
+   },
+   "not_visible": {
+    "n": 367,
+    "n_pos": 337,
+    "bacc": 0.43926805143422354,
+    "auroc": 0.06251236399604353,
+    "pred_pos_rate": 0.021798365122615803
+   }
+  },
+  "touching|task70": {
+   "fold_note": "UNSTABLE-truth test (chicken/plate, ontop flickers while carried)",
+   "usable_primary": {
+    "n": 12256,
+    "n_pos": 6101,
+    "bacc": 0.4976097724587638,
+    "auroc": 0.48065234408443513,
+    "pred_pos_rate": 0.12418407310704961
+   },
+   "stable_truth": {
+    "n": 5757,
+    "n_pos": 2840,
+    "bacc": 0.5010891109426528,
+    "auroc": 0.48879033543047795,
+    "pred_pos_rate": 0.12037519541427827
+   },
+   "conflicting_referent": {
+    "n": 0
+   },
+   "not_visible": {
+    "n": 2014,
+    "n_pos": 1240,
+    "bacc": 0.7488340835208802,
+    "auroc": 0.8121915895640577,
+    "pred_pos_rate": 0.4885799404170804
+   }
+  }
+ },
+ "interference_vs_v3_joint": {
+  "inside": {
+   "v3_mean_fold_bacc": 0.6866681613498947,
+   "J_mean_fold_bacc": 0.7027213400523803,
+   "v3_mean_fold_auroc": 0.6715203833681018,
+   "J_mean_fold_auroc": 0.7565797084795678,
+   "per_fold_bacc_delta": {
+    "50": -0.007266177069210067,
+    "54": 0.01666243475883078,
+    "62": 0.12627190770394658,
+    "67": -0.024126455906821942,
+    "70": -0.00710194730813285,
+    "91": -0.008120689963698968
+   }
+  },
+  "open": {
+   "v3_mean_fold_bacc": 0.7132906387829889,
+   "J_mean_fold_bacc": 0.7027228154956537,
+   "v3_mean_fold_auroc": 0.8201820917346376,
+   "J_mean_fold_auroc": 0.8159982276550227,
+   "per_fold_bacc_delta": {
+    "2": 0.015191523885446534,
+    "8": 0.016313840335895224,
+    "25": -0.0399637685938401,
+    "67": -0.03246571270982834,
+    "70": -0.011914999354349476
+   }
+  },
+  "toggled_on": {
+   "v3_mean_fold_bacc": 0.6609861948939034,
+   "J_mean_fold_bacc": 0.5836868174933926,
+   "v3_mean_fold_auroc": 0.8071018430243369,
+   "J_mean_fold_auroc": 0.7503738127246993,
+   "per_fold_bacc_delta": {
+    "0": -0.012082862504666503,
+    "70": -0.20584415584415577,
+    "77": -0.013971113852709882
+   }
+  }
+ }
+}

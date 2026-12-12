@@ -1,0 +1,113 @@
+{
+  "config_id": "A_mlp256_do0.5_wd0.0001_ep20",
+  "folds": 2,
+  "folds_info": [
+    {
+      "fold": 0,
+      "held_tasks": [
+        3,
+        8,
+        24,
+        25,
+        30,
+        40,
+        47,
+        49,
+        50,
+        51,
+        54,
+        66,
+        67,
+        70,
+        77,
+        91
+      ],
+      "pred_rows": 618419,
+      "seconds": 203.5,
+      "train_rows": 505616
+    },
+    {
+      "fold": 1,
+      "held_tasks": [
+        0,
+        2,
+        12,
+        14,
+        17,
+        41,
+        43,
+        45,
+        46,
+        48,
+        62,
+        64,
+        72,
+        80,
+        92,
+        95
+      ],
+      "pred_rows": 505616,
+      "seconds": 199.8,
+      "train_rows": 618419
+    }
+  ],
+  "per_predicate": {
+    "frozen": {
+      "pooled_oof_bacc": 0.5368075760854755,
+      "positives": 6825,
+      "rows": 54353,
+      "tasks": 2,
+      "threshold_logit": -4.360528945922852
+    },
+    "inside": {
+      "pooled_oof_bacc": 0.6421243251927722,
+      "positives": 4975,
+      "rows": 26619,
+      "tasks": 7,
+      "threshold_logit": 1.459146499633789
+    },
+    "nextto": {
+      "pooled_oof_bacc": 0.5038137951614274,
+      "positives": 13693,
+      "rows": 18142,
+      "tasks": 2,
+      "threshold_logit": 7.28227424621582
+    },
+    "ontop": {
+      "pooled_oof_bacc": 0.5,
+      "positives": 7418,
+      "rows": 18142,
+      "tasks": 2,
+      "threshold_logit": -35.84850311279297
+    },
+    "open": {
+      "pooled_oof_bacc": 0.8285924044840809,
+      "positives": 240292,
+      "rows": 893351,
+      "tasks": 25,
+      "threshold_logit": -1.7919700145721436
+    },
+    "toggled_on": {
+      "pooled_oof_bacc": 0.5817937500644703,
+      "positives": 29404,
+      "rows": 77144,
+      "tasks": 6,
+      "threshold_logit": 4.993821144104004
+    },
+    "touching": {
+      "pooled_oof_bacc": 0.5,
+      "positives": 7583,
+      "rows": 18142,
+      "tasks": 2,
+      "threshold_logit": -34.10914611816406
+    },
+    "under": {
+      "pooled_oof_bacc": 0.5135074082680646,
+      "positives": 163,
+      "rows": 18142,
+      "tasks": 2,
+      "threshold_logit": -15.912164688110352
+    }
+  },
+  "rule": "pooled out-of-task demo predictions (task-grouped folds), max balanced accuracy"
+}

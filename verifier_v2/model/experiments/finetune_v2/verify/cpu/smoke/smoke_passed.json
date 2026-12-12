@@ -1,0 +1,66 @@
+{
+  "cache_definition": {
+    "encoder_revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+    "image_size": 384,
+    "layout": "uint8 [n,3,384,384] CHW",
+    "max_rows": 40,
+    "n_rows": 40,
+    "plan_sha256": "58f2d30ea10d211bb923a7d19864a9404d8511b012bf8df3e46abac7d106dba3",
+    "unit_frames": 64
+  },
+  "checks": {
+    "step0_cosine_fp32": {
+      "max_abs_diff": 7.62939453125e-06,
+      "mean": 1.0,
+      "min": 0.9999998807907104
+    },
+    "step0_cosine_run_precision": {
+      "max_abs_diff": 7.62939453125e-06,
+      "mean": 1.0,
+      "min": 0.9999998807907104
+    }
+  },
+  "device": "cpu",
+  "eval": {
+    "batch": 4,
+    "img_per_s": 0.6397322043859547,
+    "rows": 8
+  },
+  "passed": "2026-12-02 00:49:16",
+  "runtime": {
+    "PIL": "11.3.0",
+    "av": "15.1.0",
+    "cuda_available": false,
+    "hostname": "cn-03-33-02",
+    "huggingface_hub": "0.34.4",
+    "numpy": "1.26.0",
+    "pandas": "2.3.3",
+    "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.39",
+    "pyarrow": "25.0.1",
+    "python": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+    "safetensors": "0.8.0",
+    "sentencepiece": "0.2.0",
+    "tokenizers": "0.21.1",
+    "torch": "2.7.0+cu128",
+    "torch_cuda_build": "12.8",
+    "transformers": "4.53.2"
+  },
+  "train": {
+    "amp": false,
+    "batch": 4,
+    "img_per_s_median": 0.38584192478113466,
+    "losses": [
+      0.8080389499664307,
+      0.7416385412216187,
+      0.7542519569396973
+    ],
+    "steps": 3,
+    "steps_with_nonfinite_grad": 0
+  },
+  "trainable": {
+    "backbone_params": 35440128,
+    "head_init_from_baseline": true,
+    "n_frozen_layers": 8,
+    "vision_params": 93176064
+  }
+}

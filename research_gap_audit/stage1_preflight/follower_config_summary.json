@@ -1,0 +1,13 @@
+{
+  "architecture": "amd64",
+  "os": "linux",
+  "Entrypoint": [
+    "/opt/entrypoint.sh"
+  ],
+  "Cmd": null,
+  "labels": {
+    "org.opencontainers.image.revision": "9531db4d86fbbfa9fa542a4786c75c57fd0cebbd",
+    "org.opencontainers.image.source": "https://github.com/haw-ai-i/openpi-comet-b1k",
+    "org.opencontainers.image.version": "22.04"
+  }
+}

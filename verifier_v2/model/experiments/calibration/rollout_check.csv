@@ -1,0 +1,5 @@
+predicate,task,method,thr,vis_neg_frames,FPR_thr_v2_global,FPR_calibrated,pos_frames,TP_thr_v2,TP_calibrated,AUROC_raw,AUROC_calibrated
+inside,clearing_food_from_table_into_fridge,b_start_K20,4.182,752,0.0,0.012,0,0,0,,
+inside,picking_up_trash,b_start_K20,4.182,6239,0.032,0.682,0,0,0,,
+open,clearing_food_from_table_into_fridge,b_start_K20,4.425,195,0.159,0.677,0,0,0,,
+toggled_on,turning_on_radio,b_start_K3,7.1,4134,0.632,0.034,5,4,0,0.565,0.664

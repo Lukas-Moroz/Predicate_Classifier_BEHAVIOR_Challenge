@@ -1,0 +1,21 @@
+{
+  "task": 80,
+  "raw": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/coverage/raw_scan/rawdata/task-0080/episode_00800010.hdf5",
+  "pairs": [
+    [
+      "inside",
+      "broken__glass.n.01_1",
+      "ashcan.n.01_1"
+    ],
+    [
+      "inside",
+      "broken__glass.n.01_2",
+      "ashcan.n.01_1"
+    ],
+    [
+      "inside",
+      "broken__glass.n.01_3",
+      "ashcan.n.01_1"
+    ]
+  ]
+}

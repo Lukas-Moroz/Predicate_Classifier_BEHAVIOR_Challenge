@@ -1,0 +1,12 @@
+ENCODER=so400m
+ENCODER_JSON=/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/encoders/so400m/ENCODER.json
+DATASET=inside_v2
+DEVICE=cpu
+SAMPLES=/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/inside_v2/samples.parquet
+SUBSET=40
+EXTRACT_ARGS=
+BATCH=8
+WORKERS=2
+THREADS=12
+DETERMINISM=strict
+FEATURE_DIR=/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/spatial/features/siglip-so400m-p14-384_c35f132610185082_sub40

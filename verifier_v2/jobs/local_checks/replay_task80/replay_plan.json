@@ -1,0 +1,119 @@
+{
+  "raw": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/coverage/raw_scan/rawdata/task-0080/episode_00800010.hdf5",
+  "group": "demo_1",
+  "steps": 8579,
+  "names": [
+    [
+      "inside",
+      "broken_glass_99",
+      "trash_can_96"
+    ],
+    [
+      "inside",
+      "broken_glass_98",
+      "trash_can_96"
+    ],
+    [
+      "inside",
+      "broken_glass_97",
+      "trash_can_96"
+    ]
+  ],
+  "additional_names": [],
+  "value_callbacks": {
+    "inside": [
+      "before",
+      "after"
+    ],
+    "ontop": [
+      "after"
+    ],
+    "nextto": [
+      "after"
+    ],
+    "touching": [
+      "after"
+    ],
+    "under": [
+      "after"
+    ]
+  },
+  "recording_versions": {
+    "omnigibson": {
+      "version": "3.8.0",
+      "git_hash": null
+    },
+    "bddl": {
+      "version": "3.7.0"
+    },
+    "behavior-1k-assets": {
+      "version": "3.9.0rc9"
+    },
+    "omnigibson-robot-assets": {
+      "version": "3.8.2"
+    }
+  },
+  "objects": {
+    "broken_glass_99": {
+      "name": "broken_glass_99",
+      "category": "broken_glass",
+      "model": "rvpgpt",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "dining_room_0"
+      ],
+      "expected_file_hash": "ebd9ff693cec2a93c4d4e13944b7e843"
+    },
+    "trash_can_96": {
+      "name": "trash_can_96",
+      "category": "trash_can",
+      "model": "cjmezk",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "corridor_0"
+      ],
+      "expected_file_hash": "a7731d375e09c4d95a6a7688d630744d"
+    },
+    "broken_glass_98": {
+      "name": "broken_glass_98",
+      "category": "broken_glass",
+      "model": "beltgg",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "dining_room_0"
+      ],
+      "expected_file_hash": "4a783545bba19a9d9f09402c508b8e1f"
+    },
+    "broken_glass_97": {
+      "name": "broken_glass_97",
+      "category": "broken_glass",
+      "model": "rvpgpt",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "prim_type": 0,
+      "in_rooms": [
+        "dining_room_0"
+      ],
+      "expected_file_hash": "ebd9ff693cec2a93c4d4e13944b7e843"
+    }
+  },
+  "task": 80
+}

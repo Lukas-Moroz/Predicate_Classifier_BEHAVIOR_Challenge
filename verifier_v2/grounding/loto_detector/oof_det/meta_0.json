@@ -1,0 +1,73 @@
+{
+ "sources": [
+  {
+   "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/40cd097b8b75a743/features.pt",
+   "features_sha256": "c0d121a372fd08d5a01197393cbe6ca8786ca75ffeed9c228d53eaaecdb08755",
+   "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/loto_detector/tables/open_hard/samples.parquet",
+   "samples_sha256": "40cd097b8b75a7434330b4ab933f4b7bbdee3daafd3ba6cba3a84454b25b84e3",
+   "extra": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/loto_detector/tables/open_hard/samples_extra.parquet",
+   "predicates": [
+    "open"
+   ],
+   "rows": 94753,
+   "counterpart_template_available": true,
+   "counterpart_texts": [
+    "the cabinet is closed",
+    "the fridge is closed",
+    "the microwave is closed"
+   ],
+   "boundary_uncertain_relabeled_from_margin": 0,
+   "logit_scale_exp": 117.78122389950803,
+   "logit_bias": -12.933440208435059
+  },
+  {
+   "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/32bd5e41ad55a408/features.pt",
+   "features_sha256": "4f0b384dd52fd0146ccae3212142761163392e158a549730306fb345c3b900bf",
+   "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/loto_detector/tables/inside_v2/samples.parquet",
+   "samples_sha256": "32bd5e41ad55a408d4a9dbeb703a62129b81c621e313e037f08bb4d5007d932a",
+   "extra": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/loto_detector/tables/inside_v2/samples_extra.parquet",
+   "predicates": [
+    "inside"
+   ],
+   "rows": 56765,
+   "counterpart_template_available": false,
+   "counterpart_texts": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "boundary_uncertain_relabeled_from_margin": 128,
+   "logit_scale_exp": 117.78122389950803,
+   "logit_bias": -12.933440208435059
+  },
+  {
+   "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/77044bf2a8e3e061/features.pt",
+   "features_sha256": "5a7a3dc61dccb5309ba5c1d5573058eb42d7e81b8f4c533ad2fc7621d5d1f293",
+   "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/loto_detector/tables/toggled_v1/samples.parquet",
+   "samples_sha256": "77044bf2a8e3e061efa9565d05c0998950633f651b1234f9c4872b7e866755ca",
+   "extra": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/loto_detector/tables/toggled_v1/samples_extra.parquet",
+   "predicates": [
+    "toggled_on"
+   ],
+   "rows": 9905,
+   "counterpart_template_available": false,
+   "counterpart_texts": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "boundary_uncertain_relabeled_from_margin": 0,
+   "logit_scale_exp": 117.78122389950803,
+   "logit_bias": -12.933440208435059
+  }
+ ],
+ "threads": 3
+}

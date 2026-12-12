@@ -1,0 +1,41 @@
+{
+ "args": {
+  "out": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/lunch_att4_20261208",
+  "n": "10",
+  "only": "['preparing_lunch_box_att4/']",
+  "procs": "16"
+ },
+ "n_rows": 3077,
+ "n_visible_rows": 1127,
+ "n_episodes": 20,
+ "by_task": {
+  "preparing_lunch_box": 20
+ },
+ "episodes": [
+  "preparing_lunch_box_att4/preparing_lunch_box_301_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_302_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_303_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_304_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_305_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_306_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_307_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_308_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_309_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_310_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_311_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_312_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_313_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_314_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_315_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_316_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_317_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_318_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_319_0",
+  "preparing_lunch_box_att4/preparing_lunch_box_320_0"
+ ],
+ "sha256": {
+  "samples.parquet": "4ee1f8852d2c51d9f20457559bae5ee9bae0df3309208d04b7028a01acb7338c",
+  "samples_extra.parquet": "fe6cdfd0590999fcd52d2ebed246f667feb0f9e4193379a139b8430bbfa77c27",
+  "episodes.parquet": "f9c1d4172cda8b3d0e9ea8d1374144cc8a05a11a249f7d6046796a9b2e316f5a"
+ }
+}

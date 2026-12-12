@@ -1,0 +1,2 @@
+epoch,train_loss,validation_loss,validation_balanced_accuracy,majority_balanced_accuracy,phase_balanced_accuracy
+1,0.6411880105733871,0.7837714354197184,0.5,0.5,0.5

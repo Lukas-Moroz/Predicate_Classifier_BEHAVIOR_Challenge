@@ -1,0 +1,3313 @@
+{
+  "baselines_loto": {
+    "elapsed_time_norm": {
+      "fit_rows": "pool & usable & role==target of the other tasks",
+      "mean_fold_auroc": 0.61495621357814,
+      "mean_fold_bacc_pooled_threshold": 0.6056046124555136,
+      "per_fold_pooled_threshold": {
+        "2": {
+          "auroc": 0.6016637718889484,
+          "bacc": 0.5770273392820694,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7168088466417373,
+          "bacc": 0.6367745411156518,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.4763382332482786,
+          "bacc": 0.5848770960572137,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7188891679259796,
+          "bacc": 0.684948972671963,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.5610810481857559,
+          "bacc": 0.5443951131506699,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "pooled_bacc": 0.595913964403446,
+      "pooled_threshold": 0.7155003270111184,
+      "score": "evaluate.fit_binned on t_seconds / episode max (20 quantile bins)"
+    },
+    "zeroshot_pair": {
+      "mean_fold_auroc": 0.6996328040825687,
+      "mean_fold_bacc_loto_threshold": 0.5167077269958855,
+      "mean_fold_bacc_pooled_threshold": 0.598214002922884,
+      "per_fold_loto_threshold": {
+        "2": {
+          "auroc": 0.8290047227881266,
+          "bacc": 0.6386975554211933,
+          "n": 12767,
+          "n_pos": 5042,
+          "threshold_from_other_tasks": 0.4245927929878235
+        },
+        "8": {
+          "auroc": 0.9010536795713681,
+          "bacc": 0.6298652694610778,
+          "n": 8354,
+          "n_pos": 4346,
+          "threshold_from_other_tasks": 0.4435453414916992
+        },
+        "25": {
+          "auroc": 0.5175001910059706,
+          "bacc": 0.3864433885678633,
+          "n": 14207,
+          "n_pos": 2824,
+          "threshold_from_other_tasks": 0.6974418759346008
+        },
+        "67": {
+          "auroc": 0.4929120884409517,
+          "bacc": 0.4207321544356543,
+          "n": 9394,
+          "n_pos": 2479,
+          "threshold_from_other_tasks": 0.4918558597564697
+        },
+        "70": {
+          "auroc": 0.7576933386064266,
+          "bacc": 0.5078002670936389,
+          "n": 11033,
+          "n_pos": 4638,
+          "threshold_from_other_tasks": 0.73858642578125
+        }
+      },
+      "per_fold_pooled_threshold": {
+        "2": {
+          "auroc": 0.8290047227881266,
+          "bacc": 0.6978453354283565,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.9010536795713681,
+          "bacc": 0.6584428359112424,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.5175001910059706,
+          "bacc": 0.5336438663192142,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.4929120884409517,
+          "bacc": 0.4207321544356543,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7576933386064266,
+          "bacc": 0.680405822519952,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "pooled_bacc": 0.6207313534968733,
+      "pooled_threshold": 0.49153193831443787,
+      "score": "train.zero_shot (v1 definition)"
+    },
+    "zeroshot_sigmoid": {
+      "mean_fold_auroc": 0.5702633541014143,
+      "mean_fold_bacc_loto_threshold": 0.5564645055490476,
+      "mean_fold_bacc_pooled_threshold": 0.5614094164433407,
+      "per_fold_loto_threshold": {
+        "2": {
+          "auroc": 0.6149353200109372,
+          "bacc": 0.5318457770263765,
+          "n": 12767,
+          "n_pos": 5042,
+          "threshold_from_other_tasks": 0.005428580567240715
+        },
+        "8": {
+          "auroc": 0.5563996259666585,
+          "bacc": 0.5436497001395276,
+          "n": 8354,
+          "n_pos": 4346,
+          "threshold_from_other_tasks": 0.014068678952753544
+        },
+        "25": {
+          "auroc": 0.5602113658382774,
+          "bacc": 0.5710103736773614,
+          "n": 14207,
+          "n_pos": 2824,
+          "threshold_from_other_tasks": 0.014085051603615284
+        },
+        "67": {
+          "auroc": 0.5316098174776583,
+          "bacc": 0.5059762452905199,
+          "n": 9394,
+          "n_pos": 2479,
+          "threshold_from_other_tasks": 0.014068678952753544
+        },
+        "70": {
+          "auroc": 0.5881606412135397,
+          "bacc": 0.6298404316114525,
+          "n": 11033,
+          "n_pos": 4638,
+          "threshold_from_other_tasks": 0.014068678952753544
+        }
+      },
+      "per_fold_pooled_threshold": {
+        "2": {
+          "auroc": 0.6149353200109372,
+          "bacc": 0.5562162238491173,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.5563996259666585,
+          "bacc": 0.5436497001395276,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.5602113658382774,
+          "bacc": 0.5713644813260866,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.5316098174776583,
+          "bacc": 0.5059762452905199,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.5881606412135397,
+          "bacc": 0.6298404316114525,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "pooled_bacc": 0.5836954025135113,
+      "pooled_threshold": 0.014068678952753544,
+      "score": "train.zero_shot (v1 definition)"
+    }
+  },
+  "folds_task_ids": [
+    2,
+    8,
+    25,
+    67,
+    70
+  ],
+  "meta": {
+    "encoder": {
+      "model_id": "google/siglip-base-patch16-384",
+      "revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+      "sha256": {
+        ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+        "README.md": "a1ea3e03026b4071058bee78858cc252da335bd6461ce6faab2514d2fad01af8",
+        "config.json": "bd23a8a92607ff1ebdd84b625772246d9b0160d0a7f4b63bde2bd3ae1baa21de",
+        "model.safetensors": "f273e98edc393ec5ffea71518b0c9ab4b0e8dd2be43affb22d49ff659fb28605",
+        "preprocessor_config.json": "f59da2f87c3cd079bd4f8f3037e81b277c60c498e279a8020331f67a5a3157e8",
+        "special_tokens_map.json": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+        "spiece.model": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+        "tokenizer.json": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+        "tokenizer_config.json": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb"
+      }
+    },
+    "heldout_tasks": [
+      11
+    ],
+    "input_B_valid": true,
+    "predicates": [
+      "open"
+    ],
+    "sources": [
+      {
+        "extra": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples_extra.parquet",
+        "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/features/9fef69e4b599e892/features.pt",
+        "features_sha256": "6c4c8fdd3f16ef1494d98444e16d849c7d6658f4a7ac74e149ce6a63b8d3fdae",
+        "logit_bias": -12.933440208435059,
+        "logit_scale_exp": 117.78122389950803,
+        "rows": 94753,
+        "samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/open_hard/samples.parquet",
+        "samples_sha256": "9fef69e4b599e89256345f590bc2cd389524e19da204ce9c15c48adb2637164f"
+      }
+    ]
+  },
+  "n_tied_after_auroc": 2,
+  "n_tied_primary": 6,
+  "pool_pos": 19329,
+  "pool_rows": 55755,
+  "protocol": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/model/experiments/v2_loto/PROTOCOL.md",
+  "ranking": [
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 20,
+        "head": "linear",
+        "hidden": null,
+        "id": "B_linear_wd0.0001_ep20",
+        "input": "B",
+        "weight_decay": 0.0001
+      },
+      "config_id": "B_linear_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.9015575187839623,
+          "bacc": 0.7604495955655344,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8488826247642772,
+          "bacc": 0.7682340105798526,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9513927135017455,
+          "bacc": 0.8386256504468793,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6813092011945898,
+          "bacc": 0.5359820467341431,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8014674641040243,
+          "bacc": 0.6929417589542283,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8369219044697198,
+      "mean_fold_bacc": 0.7192466124561274,
+      "pooled_oof_bacc": 0.7065396294059707,
+      "rank_primary": 1,
+      "threshold_logit": -1.4820528030395508,
+      "threshold_prob": 0.18511755572784258
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 20,
+        "head": "linear",
+        "hidden": null,
+        "id": "B_linear_wd0.01_ep20",
+        "input": "B",
+        "weight_decay": 0.01
+      },
+      "config_id": "B_linear_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.901955675882458,
+          "bacc": 0.7645540437669851,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8486293060450659,
+          "bacc": 0.7667924620156834,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9511885797592404,
+          "bacc": 0.837132195294459,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6812119562823743,
+          "bacc": 0.5353312875150541,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8014795342280734,
+          "bacc": 0.6901969689153847,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8368930104394424,
+      "mean_fold_bacc": 0.7188013915015132,
+      "pooled_oof_bacc": 0.7066910635889435,
+      "rank_primary": 2,
+      "threshold_logit": -1.4830166101455688,
+      "threshold_prob": 0.18497221046658707
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 5,
+        "head": "linear",
+        "hidden": null,
+        "id": "B_linear_wd0.01_ep5",
+        "input": "B",
+        "weight_decay": 0.01
+      },
+      "config_id": "B_linear_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.9503562052865958,
+          "bacc": 0.8830309413868489,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7967512972214797,
+          "bacc": 0.7449862699818954,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9302926821195266,
+          "bacc": 0.8112947336605281,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6471790079327231,
+          "bacc": 0.5332610267534346,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8061376243635792,
+          "bacc": 0.6201406540321464,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8261433633847808,
+      "mean_fold_bacc": 0.7185427251629707,
+      "pooled_oof_bacc": 0.7213337526731443,
+      "rank_primary": 3,
+      "threshold_logit": -0.9550951719284058,
+      "threshold_prob": 0.27786129708104523
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 5,
+        "head": "linear",
+        "hidden": null,
+        "id": "B_linear_wd0.0001_ep5",
+        "input": "B",
+        "weight_decay": 0.0001
+      },
+      "config_id": "B_linear_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.9503353962636186,
+          "bacc": 0.8830695427021434,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7968287424231151,
+          "bacc": 0.7449765678031879,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9303400447563697,
+          "bacc": 0.8113413652484609,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6472569730348083,
+          "bacc": 0.5332610267534346,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8061435245638825,
+          "bacc": 0.6199357147890374,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8261809362083588,
+      "mean_fold_bacc": 0.7185168434592528,
+      "pooled_oof_bacc": 0.7212952043957325,
+      "rank_primary": 4,
+      "threshold_logit": -0.9603668451309204,
+      "threshold_prob": 0.2768047523809075
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 5,
+        "head": "linear",
+        "hidden": null,
+        "id": "C_linear_wd0.0001_ep5",
+        "input": "C",
+        "weight_decay": 0.0001
+      },
+      "config_id": "C_linear_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.9054844420139437,
+          "bacc": 0.8205928838533022,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8515427727150393,
+          "bacc": 0.7520969910156677,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9445333282398408,
+          "bacc": 0.8435776357766253,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.5680158450288278,
+          "bacc": 0.5498042413832228,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8203258023176662,
+          "bacc": 0.6202665980220505,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8179804380630635,
+      "mean_fold_bacc": 0.7172676700101737,
+      "pooled_oof_bacc": 0.7170157320347708,
+      "rank_primary": 5,
+      "threshold_logit": -0.933447539806366,
+      "threshold_prob": 0.28222580715901024
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 5,
+        "head": "linear",
+        "hidden": null,
+        "id": "C_linear_wd0.01_ep5",
+        "input": "C",
+        "weight_decay": 0.01
+      },
+      "config_id": "C_linear_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.9054393322627149,
+          "bacc": 0.8204289919369849,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8514200315429886,
+          "bacc": 0.7520969910156677,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9444816259722328,
+          "bacc": 0.8435776357766253,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.5680545504872891,
+          "bacc": 0.5498042413832228,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8203215710311629,
+          "bacc": 0.6202665980220505,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8179434222592776,
+      "mean_fold_bacc": 0.7172348916269102,
+      "pooled_oof_bacc": 0.7169761377087124,
+      "rank_primary": 6,
+      "threshold_logit": -0.9303186535835266,
+      "threshold_prob": 0.28286007107525385
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 20,
+        "head": "linear",
+        "hidden": null,
+        "id": "C_linear_wd0.01_ep20",
+        "input": "C",
+        "weight_decay": 0.01
+      },
+      "config_id": "C_linear_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8664828900022978,
+          "bacc": 0.743249262826561,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8718603979339985,
+          "bacc": 0.7918437170757426,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9648521638674441,
+          "bacc": 0.849084627217318,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.5734031956649887,
+          "bacc": 0.5432052961434255,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8073836792367906,
+          "bacc": 0.6345840240782117,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8167964653411038,
+      "mean_fold_bacc": 0.7123933854682518,
+      "pooled_oof_bacc": 0.6985077824187115,
+      "rank_primary": 7,
+      "threshold_logit": -1.6138896942138672,
+      "threshold_prob": 0.1660492808170222
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 20,
+        "head": "linear",
+        "hidden": null,
+        "id": "C_linear_wd0.0001_ep20",
+        "input": "C",
+        "weight_decay": 0.0001
+      },
+      "config_id": "C_linear_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8660814080815005,
+          "bacc": 0.742265911328658,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.87172519893485,
+          "bacc": 0.7918534192544502,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9650514135810596,
+          "bacc": 0.8486041569867495,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.5737813832870006,
+          "bacc": 0.5434640714467179,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.807104920059029,
+          "bacc": 0.6342712797467027,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8167488647886879,
+      "mean_fold_bacc": 0.7120917677526557,
+      "pooled_oof_bacc": 0.6980183850442262,
+      "rank_primary": 8,
+      "threshold_logit": -1.6346960067749023,
+      "threshold_prob": 0.1631880705132456
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "B_mlp256_do0.5_wd0.01_ep20",
+        "input": "B",
+        "weight_decay": 0.01
+      },
+      "config_id": "B_mlp256_do0.5_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.869528414393528,
+          "bacc": 0.729026931060644,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7914974813373713,
+          "bacc": 0.7069661872757017,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.981745522061003,
+          "bacc": 0.8252123494879173,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7574499257246043,
+          "bacc": 0.5171443013577245,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8173496907115001,
+          "bacc": 0.7096483446903761,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8435142068456013,
+      "mean_fold_bacc": 0.6975996227744728,
+      "pooled_oof_bacc": 0.6835857280412083,
+      "rank_primary": 9,
+      "threshold_logit": -6.426211833953857,
+      "threshold_prob": 0.0016159551125923184
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 5,
+        "head": "linear",
+        "hidden": null,
+        "id": "A_linear_wd0.0001_ep5",
+        "input": "A",
+        "weight_decay": 0.0001
+      },
+      "config_id": "A_linear_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.9175254207697413,
+          "bacc": 0.8392824545661107,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.756392903332773,
+          "bacc": 0.703422136399084,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.930017372210784,
+          "bacc": 0.797331326173741,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.555072996394588,
+          "bacc": 0.5284887924801157,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7882371583826169,
+          "bacc": 0.6066953281539689,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.7894491702181006,
+      "mean_fold_bacc": 0.695044007554604,
+      "pooled_oof_bacc": 0.6945774026955536,
+      "rank_primary": 10,
+      "threshold_logit": -1.194037914276123,
+      "threshold_prob": 0.23253753599839844
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 5,
+        "head": "linear",
+        "hidden": null,
+        "id": "A_linear_wd0.01_ep5",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_linear_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.9174344182010272,
+          "bacc": 0.839153004727923,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7563188739869547,
+          "bacc": 0.7032973859000821,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9299660432447472,
+          "bacc": 0.7972874010221993,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.5550910803314727,
+          "bacc": 0.528416485900217,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7882420302622959,
+          "bacc": 0.6066953281539689,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.7894104892052995,
+      "mean_fold_bacc": 0.6949699211408781,
+      "pooled_oof_bacc": 0.6945087703999406,
+      "rank_primary": 11,
+      "threshold_logit": -1.1900007724761963,
+      "threshold_prob": 0.23325879761473234
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "B_mlp64_do0.5_wd0.0001_ep20",
+        "input": "B",
+        "weight_decay": 0.0001
+      },
+      "config_id": "B_mlp64_do0.5_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8762521678740008,
+          "bacc": 0.6971555824279931,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.809458625317244,
+          "bacc": 0.7138469838969094,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9815702569733356,
+          "bacc": 0.8262665531249198,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.767172579384837,
+          "bacc": 0.521927998513617,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8115317560580728,
+          "bacc": 0.7083237665799842,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8491970771214981,
+      "mean_fold_bacc": 0.6935041769086846,
+      "pooled_oof_bacc": 0.6786847195659476,
+      "rank_primary": 12,
+      "threshold_logit": -5.735381126403809,
+      "threshold_prob": 0.003219254160238566
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "B_mlp64_do0.5_wd0.01_ep20",
+        "input": "B",
+        "weight_decay": 0.01
+      },
+      "config_id": "B_mlp64_do0.5_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8756733278647066,
+          "bacc": 0.6996899956225313,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8088920238216618,
+          "bacc": 0.7113104095536493,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9814951300321363,
+          "bacc": 0.8238067446385806,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7667174475281446,
+          "bacc": 0.5205808035509852,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8114206299997876,
+          "bacc": 0.7041467956349307,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8488397118492875,
+      "mean_fold_bacc": 0.6919069498001355,
+      "pooled_oof_bacc": 0.6778573270432702,
+      "rank_primary": 13,
+      "threshold_logit": -5.75703239440918,
+      "threshold_prob": 0.003150519600069917
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "B_mlp256_do0.5_wd0.0001_ep20",
+        "input": "B",
+        "weight_decay": 0.0001
+      },
+      "config_id": "B_mlp256_do0.5_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8677002884507997,
+          "bacc": 0.7638988997277241,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7879309547035703,
+          "bacc": 0.6779604619568962,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9817991841618596,
+          "bacc": 0.8064150910644297,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7579135453645766,
+          "bacc": 0.5101838232184333,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8160462690336248,
+          "bacc": 0.6836970553954634,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8422780483428862,
+      "mean_fold_bacc": 0.6884310662725894,
+      "pooled_oof_bacc": 0.682857582313227,
+      "rank_primary": 14,
+      "threshold_logit": -7.51190710067749,
+      "threshold_prob": 0.0005462392512073416
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "B_mlp256_do0.2_wd0.0001_ep20",
+        "input": "B",
+        "weight_decay": 0.0001
+      },
+      "config_id": "B_mlp256_do0.2_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8586659503535994,
+          "bacc": 0.7560801757149331,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7714085175254645,
+          "bacc": 0.6796375610490937,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9823184466473661,
+          "bacc": 0.802286126819503,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7452256219051311,
+          "bacc": 0.5121513263838514,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8151561142427126,
+          "bacc": 0.6908496827883739,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8345549301348548,
+      "mean_fold_bacc": 0.688200974551151,
+      "pooled_oof_bacc": 0.6788651192833346,
+      "rank_primary": 15,
+      "threshold_logit": -7.476015090942383,
+      "threshold_prob": 0.0005661896637365198
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "B_mlp256_do0.2_wd0.01_ep20",
+        "input": "B",
+        "weight_decay": 0.01
+      },
+      "config_id": "B_mlp256_do0.2_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8578161694195938,
+          "bacc": 0.756959032797639,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7725508486019218,
+          "bacc": 0.6796749919397285,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9822016032555879,
+          "bacc": 0.8011001477278751,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7452669524512048,
+          "bacc": 0.5118621000642563,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8150159929143652,
+          "bacc": 0.689671008202627,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8345703133285347,
+      "mean_fold_bacc": 0.6878534561464251,
+      "pooled_oof_bacc": 0.6787193584762182,
+      "rank_primary": 16,
+      "threshold_logit": -7.4139885902404785,
+      "threshold_prob": 0.0006023986211694186
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "B_mlp64_do0.2_wd0.01_ep20",
+        "input": "B",
+        "weight_decay": 0.01
+      },
+      "config_id": "B_mlp64_do0.2_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8631176563468804,
+          "bacc": 0.7176560002772825,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7964924385008171,
+          "bacc": 0.6987702000508876,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9833105888981606,
+          "bacc": 0.8096202739087834,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7608312427427265,
+          "bacc": 0.5139932628584812,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8196828490617502,
+          "bacc": 0.6972964439324194,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8446869551100671,
+      "mean_fold_bacc": 0.6874672362055708,
+      "pooled_oof_bacc": 0.6753612312760381,
+      "rank_primary": 17,
+      "threshold_logit": -6.315663814544678,
+      "threshold_prob": 0.0018045032229059676
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "B_mlp64_do0.2_wd0.0001_ep20",
+        "input": "B",
+        "weight_decay": 0.0001
+      },
+      "config_id": "B_mlp64_do0.2_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8642439880409094,
+          "bacc": 0.7237040189270966,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7980524225364274,
+          "bacc": 0.697594801193747,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.983366926326944,
+          "bacc": 0.8063698126946923,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7614759059250269,
+          "bacc": 0.513079907375242,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8132233772004797,
+          "bacc": 0.6874804998379973,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8440725240059574,
+      "mean_fold_bacc": 0.685645808005755,
+      "pooled_oof_bacc": 0.6744303353289385,
+      "rank_primary": 18,
+      "threshold_logit": -6.519103050231934,
+      "threshold_prob": 0.0014728191068208842
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 20,
+        "head": "linear",
+        "hidden": null,
+        "id": "A_linear_wd0.01_ep20",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_linear_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8704931391842503,
+          "bacc": 0.7524644122060773,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.810549230577042,
+          "bacc": 0.7289849086915906,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9521423030566679,
+          "bacc": 0.8063643998219103,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.5663962534749597,
+          "bacc": 0.5281995661605206,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7774235747054704,
+          "bacc": 0.609450789126504,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.7954009001996781,
+      "mean_fold_bacc": 0.6850928152013205,
+      "pooled_oof_bacc": 0.6775159295739206,
+      "rank_primary": 19,
+      "threshold_logit": -2.0980827808380127,
+      "threshold_prob": 0.10928330444830495
+    },
+    {
+      "config": {
+        "dropout": null,
+        "epochs": 20,
+        "head": "linear",
+        "hidden": null,
+        "id": "A_linear_wd0.0001_ep20",
+        "input": "A",
+        "weight_decay": 0.0001
+      },
+      "config_id": "A_linear_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8700811051247194,
+          "bacc": 0.7566573725688039,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8106710819043,
+          "bacc": 0.7226864150208556,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9523634220206615,
+          "bacc": 0.8037741690991411,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.5669094581031642,
+          "bacc": 0.5267534345625452,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7772929948438992,
+          "bacc": 0.6090112916347634,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.7954636123993489,
+      "mean_fold_bacc": 0.6837765365772219,
+      "pooled_oof_bacc": 0.6772945933499308,
+      "rank_primary": 20,
+      "threshold_logit": -2.1705572605133057,
+      "threshold_prob": 0.1024257904876006
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "B_mlp64_do0.2_wd0.01_ep5",
+        "input": "B",
+        "weight_decay": 0.01
+      },
+      "config_id": "B_mlp64_do0.2_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8731096331270403,
+          "bacc": 0.7218002179748366,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8354772277809774,
+          "bacc": 0.744753417692916,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9739021449659412,
+          "bacc": 0.7987241298900327,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7437220008884463,
+          "bacc": 0.5143890093998554,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7990428526490719,
+          "bacc": 0.6145417685294104,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8450507718822955,
+      "mean_fold_bacc": 0.6788417086974102,
+      "pooled_oof_bacc": 0.6685665338794193,
+      "rank_primary": 21,
+      "threshold_logit": -4.323974132537842,
+      "threshold_prob": 0.013073940700506234
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "B_mlp64_do0.5_wd0.01_ep5",
+        "input": "B",
+        "weight_decay": 0.01
+      },
+      "config_id": "B_mlp64_do0.5_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.892615839248051,
+          "bacc": 0.7649611355230946,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8424806507555529,
+          "bacc": 0.7319208224140765,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9731896989173507,
+          "bacc": 0.7823028893043874,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7381537233805179,
+          "bacc": 0.5148951554591468,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8000299055866805,
+          "bacc": 0.5981514166718083,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8492939635776307,
+      "mean_fold_bacc": 0.6784462838745028,
+      "pooled_oof_bacc": 0.6729543969063412,
+      "rank_primary": 22,
+      "threshold_logit": -4.485107898712158,
+      "threshold_prob": 0.011149947684932682
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "B_mlp64_do0.5_wd0.0001_ep5",
+        "input": "B",
+        "weight_decay": 0.0001
+      },
+      "config_id": "B_mlp64_do0.5_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8924191997576346,
+          "bacc": 0.7640989153890492,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8425812893311398,
+          "bacc": 0.7325445749090865,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9732619327713734,
+          "bacc": 0.7823028893043874,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7373283666675708,
+          "bacc": 0.5146059291395517,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8000446223720087,
+          "bacc": 0.5981514166718083,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8491270821799455,
+      "mean_fold_bacc": 0.6783407450827765,
+      "pooled_oof_bacc": 0.6727368976143521,
+      "rank_primary": 23,
+      "threshold_logit": -4.499373435974121,
+      "threshold_prob": 0.010993753105727148
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "B_mlp256_do0.5_wd0.01_ep5",
+        "input": "B",
+        "weight_decay": 0.01
+      },
+      "config_id": "B_mlp256_do0.5_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8977243452731681,
+          "bacc": 0.810171427324391,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8273674119777013,
+          "bacc": 0.6902028892054823,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9781385267379739,
+          "bacc": 0.7729481852441853,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7586781167154787,
+          "bacc": 0.5063629790310918,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8009891770097178,
+          "bacc": 0.6020554443508279,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.852579515542808,
+      "mean_fold_bacc": 0.6763481850311956,
+      "pooled_oof_bacc": 0.6790251604653537,
+      "rank_primary": 24,
+      "threshold_logit": -5.908750057220459,
+      "threshold_prob": 0.0027082246870696073
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "B_mlp256_do0.5_wd0.0001_ep5",
+        "input": "B",
+        "weight_decay": 0.0001
+      },
+      "config_id": "B_mlp256_do0.5_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.894367828043785,
+          "bacc": 0.8085260125624367,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8274519185283368,
+          "bacc": 0.6855677163849935,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9781707551069522,
+          "bacc": 0.7714547300917649,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7586534117242829,
+          "bacc": 0.5060737527114968,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8010269382916594,
+          "bacc": 0.6019062535717284,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8519341703390033,
+      "mean_fold_bacc": 0.6747056930644841,
+      "pooled_oof_bacc": 0.6778984808552944,
+      "rank_primary": 25,
+      "threshold_logit": -5.989725589752197,
+      "threshold_prob": 0.0024980950682265955
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "B_mlp64_do0.2_wd0.0001_ep5",
+        "input": "B",
+        "weight_decay": 0.0001
+      },
+      "config_id": "B_mlp64_do0.2_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8731124187889687,
+          "bacc": 0.7491449815080828,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8354352041430255,
+          "bacc": 0.7250304384328444,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9739591356724742,
+          "bacc": 0.7829178414259722,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7438538094542239,
+          "bacc": 0.5101229211858279,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7978443365325906,
+          "bacc": 0.6018154916333474,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8448409809182564,
+      "mean_fold_bacc": 0.673806334837215,
+      "pooled_oof_bacc": 0.6683598380755895,
+      "rank_primary": 26,
+      "threshold_logit": -4.851583003997803,
+      "threshold_prob": 0.007755378996212627
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "C_mlp256_do0.5_wd0.01_ep5",
+        "input": "C",
+        "weight_decay": 0.01
+      },
+      "config_id": "C_mlp256_do0.5_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8739930088871601,
+          "bacc": 0.7858052295988776,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8004761301143686,
+          "bacc": 0.6986372974253977,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9826603908865639,
+          "bacc": 0.7554686813669507,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.656683370974173,
+          "bacc": 0.5105567606652205,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7962825366545729,
+          "bacc": 0.6054550217616245,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8220190875033676,
+      "mean_fold_bacc": 0.6711845981636142,
+      "pooled_oof_bacc": 0.6651421370474733,
+      "rank_primary": 27,
+      "threshold_logit": -6.217197418212891,
+      "threshold_prob": 0.001990856642520191
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "C_mlp256_do0.5_wd0.0001_ep5",
+        "input": "C",
+        "weight_decay": 0.0001
+      },
+      "config_id": "C_mlp256_do0.5_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.872772465336481,
+          "bacc": 0.7840629842013174,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7986621958567908,
+          "bacc": 0.6978790922526783,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9827591447063722,
+          "bacc": 0.7554686813669507,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6576953130810741,
+          "bacc": 0.5107736804049169,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.795777884093768,
+          "bacc": 0.6054550217616245,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8215334006148973,
+      "mean_fold_bacc": 0.6707278919974975,
+      "pooled_oof_bacc": 0.6646807315938963,
+      "rank_primary": 28,
+      "threshold_logit": -6.24578857421875,
+      "threshold_prob": 0.0019348503406974684
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "B_mlp256_do0.2_wd0.0001_ep5",
+        "input": "B",
+        "weight_decay": 0.0001
+      },
+      "config_id": "B_mlp256_do0.2_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8800469711382317,
+          "bacc": 0.7761185459614963,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8202078930036844,
+          "bacc": 0.6829105250153168,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9794451600082524,
+          "bacc": 0.7686874455446333,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7591462281720319,
+          "bacc": 0.5060014461315979,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7979888745823079,
+          "bacc": 0.6042205144232925,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8473670253809017,
+      "mean_fold_bacc": 0.6675876954152673,
+      "pooled_oof_bacc": 0.6672014851351289,
+      "rank_primary": 29,
+      "threshold_logit": -6.017827033996582,
+      "threshold_prob": 0.0024290403211030005
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "B_mlp256_do0.2_wd0.01_ep5",
+        "input": "B",
+        "weight_decay": 0.01
+      },
+      "config_id": "B_mlp256_do0.2_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8799483176270781,
+          "bacc": 0.7760538210424024,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8193776391074271,
+          "bacc": 0.6829008228366094,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.979382585332384,
+          "bacc": 0.7688631461508004,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7590033650706426,
+          "bacc": 0.5059291395516992,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7980058671591816,
+          "bacc": 0.6041423283404153,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8471435548593427,
+      "mean_fold_bacc": 0.6675778515843853,
+      "pooled_oof_bacc": 0.6672273530020646,
+      "rank_primary": 30,
+      "threshold_logit": -5.994062423706055,
+      "threshold_prob": 0.0024873115917843514
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "C_mlp64_do0.5_wd0.0001_ep5",
+        "input": "C",
+        "weight_decay": 0.0001
+      },
+      "config_id": "C_mlp64_do0.5_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8604799682665609,
+          "bacc": 0.7506773523117785,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8315630301752684,
+          "bacc": 0.6981730280809757,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9787262589533271,
+          "bacc": 0.7628481068259685,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6335657702575823,
+          "bacc": 0.5119305856832972,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7879945758615725,
+          "bacc": 0.6051718964356385,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8184659207028624,
+      "mean_fold_bacc": 0.6657601938675316,
+      "pooled_oof_bacc": 0.6593737944608916,
+      "rank_primary": 31,
+      "threshold_logit": -4.932364463806152,
+      "threshold_prob": 0.007157832718963
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "C_mlp64_do0.5_wd0.01_ep5",
+        "input": "C",
+        "weight_decay": 0.01
+      },
+      "config_id": "C_mlp64_do0.5_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8614974280766481,
+          "bacc": 0.7521262559548337,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8321349133302653,
+          "bacc": 0.6974813603350134,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9786707925615431,
+          "bacc": 0.7620135289466748,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6328678177967523,
+          "bacc": 0.5119305856832972,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7881380687329506,
+          "bacc": 0.6047809660212522,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8186618040996319,
+      "mean_fold_bacc": 0.6656665393882143,
+      "pooled_oof_bacc": 0.6594260372407464,
+      "rank_primary": 32,
+      "threshold_logit": -4.9306321144104,
+      "threshold_prob": 0.007170154346787777
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "C_mlp64_do0.2_wd0.01_ep20",
+        "input": "C",
+        "weight_decay": 0.01
+      },
+      "config_id": "C_mlp64_do0.2_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8563900902323396,
+          "bacc": 0.7827987686604048,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7279112391875247,
+          "bacc": 0.6520524298848231,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9890076997182071,
+          "bacc": 0.7592023192480014,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6909724403718641,
+          "bacc": 0.5024584237165582,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7922907477104694,
+          "bacc": 0.620634888524987,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8113144434440811,
+      "mean_fold_bacc": 0.6634293660069549,
+      "pooled_oof_bacc": 0.6560621045771007,
+      "rank_primary": 33,
+      "threshold_logit": -8.703503608703613,
+      "threshold_prob": 0.00016597562825834006
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "C_mlp64_do0.5_wd0.0001_ep20",
+        "input": "C",
+        "weight_decay": 0.0001
+      },
+      "config_id": "C_mlp64_do0.5_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8601961260043467,
+          "bacc": 0.7834768141783773,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7288101259515024,
+          "bacc": 0.6522992900531197,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9868773298684311,
+          "bacc": 0.7636387595537204,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6939389060443225,
+          "bacc": 0.503470715835141,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7888375290500577,
+          "bacc": 0.6114409435465463,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.811732003383732,
+      "mean_fold_bacc": 0.662865304633381,
+      "pooled_oof_bacc": 0.6586762802755559,
+      "rank_primary": 34,
+      "threshold_logit": -8.66493034362793,
+      "threshold_prob": 0.00017250180456302675
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "C_mlp256_do0.5_wd0.0001_ep20",
+        "input": "C",
+        "weight_decay": 0.0001
+      },
+      "config_id": "C_mlp256_do0.5_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8690251595337033,
+          "bacc": 0.7994761158373225,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.675302151105061,
+          "bacc": 0.634190776293708,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9866872260433095,
+          "bacc": 0.7491873846964772,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6692536030056669,
+          "bacc": 0.5024584237165582,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8023157443304976,
+          "bacc": 0.6283587564535549,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8005167768036477,
+      "mean_fold_bacc": 0.6627342913995241,
+      "pooled_oof_bacc": 0.6538115042836565,
+      "rank_primary": 35,
+      "threshold_logit": -10.142681121826172,
+      "threshold_prob": 3.936157449465855e-05
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "C_mlp64_do0.2_wd0.0001_ep20",
+        "input": "C",
+        "weight_decay": 0.0001
+      },
+      "config_id": "C_mlp64_do0.2_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.854727435175593,
+          "bacc": 0.7820440339979127,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7255749086272921,
+          "bacc": 0.6507661161799733,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9886707017248275,
+          "bacc": 0.7576210137924976,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6934991747016224,
+          "bacc": 0.5023861171366595,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7929061891752566,
+          "bacc": 0.6197073264641515,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8110756818809183,
+      "mean_fold_bacc": 0.662504921514239,
+      "pooled_oof_bacc": 0.6551392617132671,
+      "rank_primary": 36,
+      "threshold_logit": -8.851861953735352,
+      "threshold_prob": 0.00014309453552918038
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "C_mlp64_do0.5_wd0.01_ep20",
+        "input": "C",
+        "weight_decay": 0.01
+      },
+      "config_id": "C_mlp64_do0.5_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8599908085993512,
+          "bacc": 0.7831460392893866,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7309561445447806,
+          "bacc": 0.6512139664527365,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9866905235405216,
+          "bacc": 0.7635069840990951,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6931164660953892,
+          "bacc": 0.5032537960954447,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7888784932978782,
+          "bacc": 0.6108936409664056,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8119264872155842,
+      "mean_fold_bacc": 0.6624028853806136,
+      "pooled_oof_bacc": 0.6583352428514634,
+      "rank_primary": 37,
+      "threshold_logit": -8.531145095825195,
+      "threshold_prob": 0.00019719010286381485
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "C_mlp256_do0.5_wd0.01_ep20",
+        "input": "C",
+        "weight_decay": 0.01
+      },
+      "config_id": "C_mlp256_do0.5_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8704777859507644,
+          "bacc": 0.8019779098292787,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.6779174623601394,
+          "bacc": 0.6370919573646081,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9870162447156052,
+          "bacc": 0.7480453307563911,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6675442626230984,
+          "bacc": 0.5020245842371656,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8017938631848067,
+          "bacc": 0.6226132762598529,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8009499237668829,
+      "mean_fold_bacc": 0.6623506116894593,
+      "pooled_oof_bacc": 0.6543709592216662,
+      "rank_primary": 38,
+      "threshold_logit": -10.151078224182129,
+      "threshold_prob": 3.90324480141626e-05
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "A_mlp256_do0.5_wd0.01_ep20",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_mlp256_do0.5_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8380950051926279,
+          "bacc": 0.7667238561776867,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.6890165825734633,
+          "bacc": 0.6410300085516955,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.986177607181725,
+          "bacc": 0.7586752174295002,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6915547431395522,
+          "bacc": 0.5038322487346348,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7817584350106422,
+          "bacc": 0.6389387090564029,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.7973204746196021,
+      "mean_fold_bacc": 0.661840007989984,
+      "pooled_oof_bacc": 0.6543626867025333,
+      "rank_primary": 39,
+      "threshold_logit": -9.496298789978027,
+      "threshold_prob": 7.512374155916528e-05
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "A_mlp64_do0.2_wd0.0001_ep20",
+        "input": "A",
+        "weight_decay": 0.0001
+      },
+      "config_id": "A_mlp64_do0.2_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8499124634622568,
+          "bacc": 0.781237706822561,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.722557875505317,
+          "bacc": 0.6574805979389586,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9856999056044761,
+          "bacc": 0.7606957744004217,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6920633392806151,
+          "bacc": 0.5045553145336226,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7612508222350566,
+          "bacc": 0.6039374733858822,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8022968812175444,
+      "mean_fold_bacc": 0.6615813734162892,
+      "pooled_oof_bacc": 0.6573879573886054,
+      "rank_primary": 40,
+      "threshold_logit": -8.605741500854492,
+      "threshold_prob": 0.00018301827698383148
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "A_mlp64_do0.5_wd0.0001_ep5",
+        "input": "A",
+        "weight_decay": 0.0001
+      },
+      "config_id": "A_mlp64_do0.5_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8524685842803942,
+          "bacc": 0.7643981493962047,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7960145918471386,
+          "bacc": 0.693189954651213,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9735853674743337,
+          "bacc": 0.7425986119652113,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6295667117890059,
+          "bacc": 0.5083152566883586,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7729595505868002,
+          "bacc": 0.5972075869158506,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8049189611955345,
+      "mean_fold_bacc": 0.6611419119233677,
+      "pooled_oof_bacc": 0.6548009789549585,
+      "rank_primary": 41,
+      "threshold_logit": -5.444071292877197,
+      "threshold_prob": 0.0043032538532898805
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "A_mlp64_do0.5_wd0.01_ep5",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_mlp64_do0.5_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8522860656568964,
+          "bacc": 0.7641392497198292,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7957974697177206,
+          "bacc": 0.693189954651213,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9735157778397735,
+          "bacc": 0.7429500131775455,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6289695626924882,
+          "bacc": 0.5083152566883586,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7729897258969232,
+          "bacc": 0.596973028667219,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8047117203607603,
+      "mean_fold_bacc": 0.6611135005808331,
+      "pooled_oof_bacc": 0.654814705414081,
+      "rank_primary": 42,
+      "threshold_logit": -5.421154975891113,
+      "threshold_prob": 0.004402568035992405
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "A_mlp64_do0.2_wd0.0001_ep5",
+        "input": "A",
+        "weight_decay": 0.0001
+      },
+      "config_id": "A_mlp64_do0.2_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.849854311164856,
+          "bacc": 0.7732650910346617,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7951835055154303,
+          "bacc": 0.6806636382090857,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9735937356512209,
+          "bacc": 0.7486163577264342,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6238133656044104,
+          "bacc": 0.5071583514099783,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7712785329472243,
+          "bacc": 0.5943064247112526,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8027446901766284,
+      "mean_fold_bacc": 0.6608019726182827,
+      "pooled_oof_bacc": 0.6577260441459458,
+      "rank_primary": 43,
+      "threshold_logit": -5.873874187469482,
+      "threshold_prob": 0.002804073214371164
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "A_mlp256_do0.5_wd0.0001_ep20",
+        "input": "A",
+        "weight_decay": 0.0001
+      },
+      "config_id": "A_mlp256_do0.5_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8360986098648376,
+          "bacc": 0.7656265236094477,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.689715598715133,
+          "bacc": 0.6420405277801506,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.986126371541081,
+          "bacc": 0.7577088640955811,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6919889326306266,
+          "bacc": 0.5036153289949385,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.782010238701875,
+          "bacc": 0.6341906998682738,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.7971879502907105,
+      "mean_fold_bacc": 0.6606363888696783,
+      "pooled_oof_bacc": 0.6540204754030758,
+      "rank_primary": 44,
+      "threshold_logit": -9.754969596862793,
+      "threshold_prob": 5.800231694651983e-05
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "C_mlp256_do0.2_wd0.0001_ep5",
+        "input": "C",
+        "weight_decay": 0.0001
+      },
+      "config_id": "C_mlp256_do0.2_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8606043089183544,
+          "bacc": 0.7809882938013245,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7896600666591346,
+          "bacc": 0.6779814163665306,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9841490864439516,
+          "bacc": 0.7395238513572872,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6587881953893544,
+          "bacc": 0.5043383947939263,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7919308860651092,
+          "bacc": 0.5995366151258883,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8170265086951808,
+      "mean_fold_bacc": 0.6604737142889914,
+      "pooled_oof_bacc": 0.6554374345777528,
+      "rank_primary": 45,
+      "threshold_logit": -7.1599812507629395,
+      "threshold_prob": 0.0007764657549712969
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "C_mlp256_do0.2_wd0.0001_ep20",
+        "input": "C",
+        "weight_decay": 0.0001
+      },
+      "config_id": "C_mlp256_do0.2_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.857527898340028,
+          "bacc": 0.790870179168127,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.6801338648060529,
+          "bacc": 0.6346579161052033,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9883719049255649,
+          "bacc": 0.7487920583326012,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6631292736061732,
+          "bacc": 0.5013015184381778,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8042037409967158,
+          "bacc": 0.62365931434278,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.798673336534907,
+      "mean_fold_bacc": 0.6598561972773778,
+      "pooled_oof_bacc": 0.6516695098311487,
+      "rank_primary": 46,
+      "threshold_logit": -11.02863597869873,
+      "threshold_prob": 1.622995078514045e-05
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "A_mlp64_do0.5_wd0.01_ep20",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_mlp64_do0.5_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8501113622913803,
+          "bacc": 0.7838178716259151,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7247580311075962,
+          "bacc": 0.6606464934833508,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9835140382544518,
+          "bacc": 0.749231309848019,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7018442698858408,
+          "bacc": 0.5031091829356471,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7612326496181222,
+          "bacc": 0.602149864413397,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8042920702314783,
+      "mean_fold_bacc": 0.6597909444612658,
+      "pooled_oof_bacc": 0.6545195705646052,
+      "rank_primary": 47,
+      "threshold_logit": -8.839118003845215,
+      "threshold_prob": 0.0001449295285221451
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "C_mlp256_do0.2_wd0.01_ep5",
+        "input": "C",
+        "weight_decay": 0.01
+      },
+      "config_id": "C_mlp256_do0.2_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.859753321292085,
+          "bacc": 0.782926536831714,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7908694518464222,
+          "bacc": 0.6747254455653809,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9841644229168341,
+          "bacc": 0.7376350698409909,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6585106944610943,
+          "bacc": 0.5035430224150398,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7918962434604708,
+          "bacc": 0.5991456847115021,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8170388267953813,
+      "mean_fold_bacc": 0.6595951518729255,
+      "pooled_oof_bacc": 0.6552546785878546,
+      "rank_primary": 48,
+      "threshold_logit": -7.224638938903809,
+      "threshold_prob": 0.0007278852911879392
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "A_mlp64_do0.5_wd0.0001_ep20",
+        "input": "A",
+        "weight_decay": 0.0001
+      },
+      "config_id": "A_mlp64_do0.5_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.848877827543136,
+          "bacc": 0.783868950652705,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7224440327811933,
+          "bacc": 0.6589484973908603,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.983562940760276,
+          "bacc": 0.7484845822718088,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.7025877530329241,
+          "bacc": 0.5031091829356471,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7612900501382164,
+          "bacc": 0.602149864413397,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8037525208511491,
+      "mean_fold_bacc": 0.6593122155328837,
+      "pooled_oof_bacc": 0.6540877101265664,
+      "rank_primary": 49,
+      "threshold_logit": -9.017369270324707,
+      "threshold_prob": 0.00012127006615897551
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "C_mlp256_do0.2_wd0.01_ep20",
+        "input": "C",
+        "weight_decay": 0.01
+      },
+      "config_id": "C_mlp256_do0.2_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8566052665698746,
+          "bacc": 0.7886700454050057,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.6792195062245504,
+          "bacc": 0.6345026812458837,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9883169051607449,
+          "bacc": 0.7480892559079328,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6628609896521963,
+          "bacc": 0.5012292118582791,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.8045310672518317,
+          "bacc": 0.6208849052984136,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.7983067469718396,
+      "mean_fold_bacc": 0.6586752199431029,
+      "pooled_oof_bacc": 0.6504046154512557,
+      "rank_primary": 50,
+      "threshold_logit": -10.940577507019043,
+      "threshold_prob": 1.772392331776906e-05
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "A_mlp64_do0.2_wd0.01_ep5",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_mlp64_do0.2_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8445723880568275,
+          "bacc": 0.7380648250488775,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.795412999357934,
+          "bacc": 0.6922210571953195,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9735244882097676,
+          "bacc": 0.7573135377317052,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6234215858620948,
+          "bacc": 0.5083875632682574,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.771319294902463,
+          "bacc": 0.5964257260870782,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8016501512778174,
+      "mean_fold_bacc": 0.6584825418662476,
+      "pooled_oof_bacc": 0.6521373513600026,
+      "rank_primary": 51,
+      "threshold_logit": -5.6112470626831055,
+      "threshold_prob": 0.003643185289226554
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "A_mlp64_do0.2_wd0.01_ep20",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_mlp64_do0.2_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8396600208732088,
+          "bacc": 0.7766077954887681,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7232812906171091,
+          "bacc": 0.6545074255538623,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9857369868938796,
+          "bacc": 0.7549855046999912,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6906146409303077,
+          "bacc": 0.5042660882140275,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7608928486537935,
+          "bacc": 0.6016807479161336,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8000371575936598,
+      "mean_fold_bacc": 0.6584095123745566,
+      "pooled_oof_bacc": 0.6548500516321942,
+      "rank_primary": 52,
+      "threshold_logit": -8.732352256774902,
+      "threshold_prob": 0.00016125662362275213
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "C_mlp64_do0.2_wd0.0001_ep5",
+        "input": "C",
+        "weight_decay": 0.0001
+      },
+      "config_id": "C_mlp64_do0.2_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8520594514171573,
+          "bacc": 0.7701998872898077,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.831059464136614,
+          "bacc": 0.6669785142095009,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9783902564308039,
+          "bacc": 0.7447070192392163,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6323154701954844,
+          "bacc": 0.5070860448300796,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7872960932919443,
+          "bacc": 0.6025882661536527,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8162241470944007,
+      "mean_fold_bacc": 0.6583119463444514,
+      "pooled_oof_bacc": 0.6560946556509691,
+      "rank_primary": 53,
+      "threshold_logit": -5.845108509063721,
+      "threshold_prob": 0.002885669481060284
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp64",
+        "hidden": 64,
+        "id": "C_mlp64_do0.2_wd0.01_ep5",
+        "input": "C",
+        "weight_decay": 0.01
+      },
+      "config_id": "C_mlp64_do0.2_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8520787199819253,
+          "bacc": 0.7752467493122496,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.8314666398909498,
+          "bacc": 0.6617958284994667,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9785037712169059,
+          "bacc": 0.743608890450672,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6319190527983871,
+          "bacc": 0.5064352856109906,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7873180083216426,
+          "bacc": 0.6026285560928671,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8162572384419622,
+      "mean_fold_bacc": 0.6579430619932491,
+      "pooled_oof_bacc": 0.6566277676327392,
+      "rank_primary": 54,
+      "threshold_logit": -5.917200565338135,
+      "threshold_prob": 0.002685496440173436
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "A_mlp256_do0.2_wd0.01_ep20",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_mlp256_do0.2_wd0.01_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8250744362243883,
+          "bacc": 0.7478463752376477,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7024190516803485,
+          "bacc": 0.6434307523930509,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.985564863761103,
+          "bacc": 0.7647808134938066,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6815862937758881,
+          "bacc": 0.5046428466216727,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7783547274596334,
+          "bacc": 0.6279251423044024,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.7945998745802723,
+      "mean_fold_bacc": 0.6577251860101161,
+      "pooled_oof_bacc": 0.6491950423446884,
+      "rank_primary": 55,
+      "threshold_logit": -9.450667381286621,
+      "threshold_prob": 7.863088354661521e-05
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "A_mlp256_do0.5_wd0.0001_ep5",
+        "input": "A",
+        "weight_decay": 0.0001
+      },
+      "config_id": "A_mlp256_do0.5_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8552413191970618,
+          "bacc": 0.7693707998444137,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7810126984870572,
+          "bacc": 0.6777222705991607,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9773159878343507,
+          "bacc": 0.7373275937801985,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6568959155678488,
+          "bacc": 0.5059291395516992,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7706687556747284,
+          "bacc": 0.5977442185622999,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8082269353522094,
+      "mean_fold_bacc": 0.6576188044675544,
+      "pooled_oof_bacc": 0.6523808101280756,
+      "rank_primary": 56,
+      "threshold_logit": -6.7419843673706055,
+      "threshold_prob": 0.0011789112050592779
+    },
+    {
+      "config": {
+        "dropout": 0.5,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "A_mlp256_do0.5_wd0.01_ep5",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_mlp256_do0.5_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8551979809727737,
+          "bacc": 0.7668061038089113,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.781411291544844,
+          "bacc": 0.6788075941995438,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9772288841344094,
+          "bacc": 0.7380743213564087,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6565359285532821,
+          "bacc": 0.5062906724511931,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7707115574135005,
+          "bacc": 0.5978224046451771,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8082171285237619,
+      "mean_fold_bacc": 0.6575602192922468,
+      "pooled_oof_bacc": 0.6519838527755257,
+      "rank_primary": 57,
+      "threshold_logit": -6.677013874053955,
+      "threshold_prob": 0.0012579490592128748
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 20,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "A_mlp256_do0.2_wd0.0001_ep20",
+        "input": "A",
+        "weight_decay": 0.0001
+      },
+      "config_id": "A_mlp256_do0.2_wd0.0001_ep20",
+      "folds": {
+        "2": {
+          "auroc": 0.8278714718693075,
+          "bacc": 0.7584657036235428,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7031873608971656,
+          "bacc": 0.6421569539246403,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9855266314585216,
+          "bacc": 0.7604761486427127,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6831340162644595,
+          "bacc": 0.5040491684743311,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7798942751536496,
+          "bacc": 0.620634888524987,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.7959227511286208,
+      "mean_fold_bacc": 0.657156572638043,
+      "pooled_oof_bacc": 0.650519817150867,
+      "rank_primary": 58,
+      "threshold_logit": -9.851598739624023,
+      "threshold_prob": 5.266015812386064e-05
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "A_mlp256_do0.2_wd0.0001_ep5",
+        "input": "A",
+        "weight_decay": 0.0001
+      },
+      "config_id": "A_mlp256_do0.2_wd0.0001_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.835493607740289,
+          "bacc": 0.7291908743255682,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7752609426797579,
+          "bacc": 0.6784083696390009,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9797779428047242,
+          "bacc": 0.7434771149960467,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6552006048201858,
+          "bacc": 0.5055676066522053,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7662601597234795,
+          "bacc": 0.5961023108218777,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8023986515536873,
+      "mean_fold_bacc": 0.6505492552869397,
+      "pooled_oof_bacc": 0.6426805198105892,
+      "rank_primary": 59,
+      "threshold_logit": -7.109724044799805,
+      "threshold_prob": 0.0008164533089378679
+    },
+    {
+      "config": {
+        "dropout": 0.2,
+        "epochs": 5,
+        "head": "mlp256",
+        "hidden": 256,
+        "id": "A_mlp256_do0.2_wd0.01_ep5",
+        "input": "A",
+        "weight_decay": 0.01
+      },
+      "config_id": "A_mlp256_do0.2_wd0.01_ep5",
+      "folds": {
+        "2": {
+          "auroc": 0.8354006410873581,
+          "bacc": 0.7289278154120277,
+          "n": 12767,
+          "n_pos": 5042
+        },
+        "8": {
+          "auroc": 0.7754016529756869,
+          "bacc": 0.6781588686409968,
+          "n": 8354,
+          "n_pos": 4346
+        },
+        "25": {
+          "auroc": 0.9797503807053857,
+          "bacc": 0.743433189844505,
+          "n": 14207,
+          "n_pos": 2824
+        },
+        "67": {
+          "auroc": 0.6546967921721054,
+          "bacc": 0.5056399132321041,
+          "n": 9394,
+          "n_pos": 2479
+        },
+        "70": {
+          "auroc": 0.7662989156106151,
+          "bacc": 0.595867752573246,
+          "n": 11033,
+          "n_pos": 4638
+        }
+      },
+      "mean_fold_auroc": 0.8023096765102302,
+      "mean_fold_bacc": 0.6504055079405759,
+      "pooled_oof_bacc": 0.642546425321982,
+      "rank_primary": 60,
+      "threshold_logit": -7.085906982421875,
+      "threshold_prob": 0.0008361157914487306
+    }
+  ],
+  "selected": {
+    "config": {
+      "dropout": null,
+      "epochs": 20,
+      "head": "linear",
+      "hidden": null,
+      "id": "B_linear_wd0.0001_ep20",
+      "input": "B",
+      "weight_decay": 0.0001
+    },
+    "config_id": "B_linear_wd0.0001_ep20",
+    "folds": {
+      "2": {
+        "auroc": 0.9015575187839623,
+        "bacc": 0.7604495955655344,
+        "n": 12767,
+        "n_pos": 5042
+      },
+      "8": {
+        "auroc": 0.8488826247642772,
+        "bacc": 0.7682340105798526,
+        "n": 8354,
+        "n_pos": 4346
+      },
+      "25": {
+        "auroc": 0.9513927135017455,
+        "bacc": 0.8386256504468793,
+        "n": 14207,
+        "n_pos": 2824
+      },
+      "67": {
+        "auroc": 0.6813092011945898,
+        "bacc": 0.5359820467341431,
+        "n": 9394,
+        "n_pos": 2479
+      },
+      "70": {
+        "auroc": 0.8014674641040243,
+        "bacc": 0.6929417589542283,
+        "n": 11033,
+        "n_pos": 4638
+      }
+    },
+    "mean_fold_auroc": 0.8369219044697198,
+    "mean_fold_bacc": 0.7192466124561274,
+    "threshold_logit": -1.4820528030395508,
+    "threshold_prob": 0.18511755572784258
+  },
+  "selection_rule": {
+    "alternative_reading": "if the tie-break used exact AUROC (no tolerance) the choice would be B_linear_wd0.0001_ep20",
+    "primary": "mean over LOTO folds of balanced accuracy at ONE global threshold; threshold = argmax balanced accuracy on the config's pooled OOF logits (common.best_threshold)",
+    "tie_break_as_implemented": "configs with primary >= best-0.005 are tied; among them keep those with mean fold AUROC >= best-0.005 (same tolerance); among those pick the simplest (linear < mlp64 < mlp256, then fewer epochs); remaining ties: higher primary, higher AUROC, config id"
+  },
+  "tied_after_auroc_ids": [
+    "B_linear_wd0.0001_ep20",
+    "B_linear_wd0.01_ep20"
+  ],
+  "tied_primary_ids": [
+    "B_linear_wd0.0001_ep20",
+    "B_linear_wd0.01_ep20",
+    "B_linear_wd0.01_ep5",
+    "B_linear_wd0.0001_ep5",
+    "C_linear_wd0.0001_ep5",
+    "C_linear_wd0.01_ep5"
+  ]
+}

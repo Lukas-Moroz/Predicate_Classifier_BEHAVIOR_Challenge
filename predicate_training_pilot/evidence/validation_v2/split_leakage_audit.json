@@ -1,0 +1,274 @@
+{
+ "v1": {
+  "train": {
+   "episodes": [
+    1600,
+    1601,
+    1603,
+    1605,
+    1606,
+    1609
+   ],
+   "task_instances": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    11
+   ],
+   "recorder_versions": {
+    "3.7.0-alpha": 4,
+    "1.2.0-alpha": 2
+   },
+   "asset_md5": {
+    "1826ce": 4,
+    "bb9e8a": 2
+   },
+   "frames": 20914,
+   "cabinet_open_closed_f-2": [
+    18488,
+    2426
+   ],
+   "left_open_closed_f-2": [
+    15467,
+    5447
+   ],
+   "right_open_closed_f-2": [
+    17384,
+    3530
+   ],
+   "debounced_events_cabinet": 12,
+   "debounced_events_per_door": 25,
+   "door_skill_open_closed": [
+    5998,
+    1189
+   ]
+  },
+  "val": {
+   "episodes": [
+    1604
+   ],
+   "task_instances": [
+    5
+   ],
+   "recorder_versions": {
+    "1.2.0-alpha": 1
+   },
+   "asset_md5": {
+    "bb9e8a": 1
+   },
+   "frames": 3470,
+   "cabinet_open_closed_f-2": [
+    2918,
+    552
+   ],
+   "left_open_closed_f-2": [
+    2361,
+    1109
+   ],
+   "right_open_closed_f-2": [
+    2918,
+    552
+   ],
+   "debounced_events_cabinet": 2,
+   "debounced_events_per_door": 4,
+   "door_skill_open_closed": [
+    792,
+    156
+   ]
+  },
+  "test": {
+   "episodes": [
+    1602,
+    1607,
+    1608
+   ],
+   "task_instances": [
+    3,
+    8,
+    9
+   ],
+   "recorder_versions": {
+    "3.7.0-alpha": 2,
+    "1.2.0-alpha": 1
+   },
+   "asset_md5": {
+    "1826ce": 2,
+    "bb9e8a": 1
+   },
+   "frames": 9732,
+   "cabinet_open_closed_f-2": [
+    8415,
+    1317
+   ],
+   "left_open_closed_f-2": [
+    7222,
+    2510
+   ],
+   "right_open_closed_f-2": [
+    7824,
+    1908
+   ],
+   "debounced_events_cabinet": 6,
+   "debounced_events_per_door": 12,
+   "door_skill_open_closed": [
+    2611,
+    577
+   ]
+  }
+ },
+ "codex": {
+  "train": {
+   "episodes": [
+    1600,
+    1602,
+    1603,
+    1605,
+    1606,
+    1607
+   ],
+   "task_instances": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+   ],
+   "recorder_versions": {
+    "3.7.0-alpha": 4,
+    "1.2.0-alpha": 2
+   },
+   "asset_md5": {
+    "1826ce": 4,
+    "bb9e8a": 2
+   },
+   "frames": 19275,
+   "cabinet_open_closed_f-2": [
+    16989,
+    2286
+   ],
+   "left_open_closed_f-2": [
+    14033,
+    5242
+   ],
+   "right_open_closed_f-2": [
+    16140,
+    3135
+   ],
+   "debounced_events_cabinet": 12,
+   "debounced_events_per_door": 25,
+   "door_skill_open_closed": [
+    5396,
+    1014
+   ]
+  },
+  "val": {
+   "episodes": [
+    1604,
+    1609
+   ],
+   "task_instances": [
+    5,
+    11
+   ],
+   "recorder_versions": {
+    "1.2.0-alpha": 2
+   },
+   "asset_md5": {
+    "bb9e8a": 2
+   },
+   "frames": 8711,
+   "cabinet_open_closed_f-2": [
+    7646,
+    1065
+   ],
+   "left_open_closed_f-2": [
+    5977,
+    2734
+   ],
+   "right_open_closed_f-2": [
+    7646,
+    1065
+   ],
+   "debounced_events_cabinet": 4,
+   "debounced_events_per_door": 8,
+   "door_skill_open_closed": [
+    2527,
+    428
+   ]
+  },
+  "test": {
+   "episodes": [
+    1601,
+    1608
+   ],
+   "task_instances": [
+    2,
+    9
+   ],
+   "recorder_versions": {
+    "3.7.0-alpha": 2
+   },
+   "asset_md5": {
+    "1826ce": 2
+   },
+   "frames": 6130,
+   "cabinet_open_closed_f-2": [
+    5186,
+    944
+   ],
+   "left_open_closed_f-2": [
+    5040,
+    1090
+   ],
+   "right_open_closed_f-2": [
+    4340,
+    1790
+   ],
+   "debounced_events_cabinet": 4,
+   "debounced_events_per_door": 8,
+   "door_skill_open_closed": [
+    1478,
+    480
+   ]
+  }
+ },
+ "leakage": {
+  "within_episode_nn_ge10s": {
+   "median": 16.771484375,
+   "p05": 6.8771484375,
+   "frac_below_thresh": 0.006425233644859813
+  },
+  "v1": {
+   "val": {
+    "queries": 694,
+    "nn_median": 14.921875,
+    "nn_p05": 8.2447265625,
+    "frac_near_duplicate": 0.0
+   },
+   "test": {
+    "queries": 1948,
+    "nn_median": 15.326171875,
+    "nn_p05": 6.8701171875,
+    "frac_near_duplicate": 0.000513347022587269
+   }
+  },
+  "codex": {
+   "val": {
+    "queries": 1743,
+    "nn_median": 13.7109375,
+    "nn_p05": 7.433984375,
+    "frac_near_duplicate": 0.0005737234652897303
+   },
+   "test": {
+    "queries": 1226,
+    "nn_median": 16.53125,
+    "nn_p05": 7.3056640625,
+    "frac_near_duplicate": 0.0008156606851549756
+   }
+  }
+ },
+ "dup_thresh_mean_abs_diff_16px": 3.0
+}

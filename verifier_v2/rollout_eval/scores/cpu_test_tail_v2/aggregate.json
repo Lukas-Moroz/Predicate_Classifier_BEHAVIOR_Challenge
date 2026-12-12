@@ -1,0 +1,28 @@
+[
+ {
+  "task_id": 0,
+  "predicate": "toggled_on",
+  "n": 48,
+  "n_pos": 1,
+  "n_neg": 47,
+  "accuracy": 0.020833333333333332,
+  "balanced_accuracy": 0.5,
+  "fpr": 1.0,
+  "tpr": 1.0,
+  "auroc": 0.851063829787234,
+  "training_status": "TRAINED task (toggled_on training task 0, demos only; new rollout instance/viewpoints)"
+ },
+ {
+  "task_id": 1,
+  "predicate": "inside",
+  "n": 48,
+  "n_pos": 0,
+  "n_neg": 48,
+  "accuracy": 1.0,
+  "balanced_accuracy": NaN,
+  "fpr": 0.0,
+  "tpr": NaN,
+  "auroc": NaN,
+  "training_status": "NEVER SEEN (task 1 not in INSIDE data; can_of_soda/trash_can categories unseen)"
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "args": {
+  "out": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/det_frames_b2_20261207",
+  "stride": "9",
+  "head": "10",
+  "tail": "30",
+  "procs": "16",
+  "only": "['lunch_box_att2/preparing_lunch_box_303', 'toys_att1/picking_up_toys_309', 'toys_att1/picking_up_toys_310', 'toys_att2/', 'toys_att3/']"
+ },
+ "n_rows": 146178,
+ "n_frames": 24363,
+ "n_episodes": 23,
+ "by_task": {
+  "picking_up_toys": 22,
+  "preparing_lunch_box": 1
+ },
+ "sha256": {
+  "samples.parquet": "0c723e5e211d1924db6e0f3d8ef5f4632935cab34fd01183013f9a1f02b4a5b3",
+  "samples_extra.parquet": "cb8aa4d6a460139072b9bb8bbe8a084f0fef7f329febde5697c6e7decd05693c",
+  "episodes.parquet": "7fa42528385430df26ace81a1c3f18fe5433ce6ebf741186a3699621a1d735fd"
+ }
+}

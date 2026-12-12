@@ -1,0 +1,45 @@
+{
+ "args": {
+  "out": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/batch2_20261207",
+  "n": "10",
+  "only": "['lunch_box_att2/preparing_lunch_box_303', 'toys_att1/picking_up_toys_309', 'toys_att1/picking_up_toys_310', 'toys_att2/', 'toys_att3/']",
+  "procs": "16"
+ },
+ "n_rows": 3632,
+ "n_visible_rows": 1319,
+ "n_episodes": 23,
+ "by_task": {
+  "picking_up_toys": 22,
+  "preparing_lunch_box": 1
+ },
+ "episodes": [
+  "picking_up_toys_att1/picking_up_toys_309_0",
+  "picking_up_toys_att1/picking_up_toys_310_0",
+  "picking_up_toys_att2/picking_up_toys_301_0",
+  "picking_up_toys_att2/picking_up_toys_302_0",
+  "picking_up_toys_att2/picking_up_toys_303_0",
+  "picking_up_toys_att2/picking_up_toys_304_0",
+  "picking_up_toys_att2/picking_up_toys_305_0",
+  "picking_up_toys_att2/picking_up_toys_306_0",
+  "picking_up_toys_att2/picking_up_toys_307_0",
+  "picking_up_toys_att2/picking_up_toys_308_0",
+  "picking_up_toys_att2/picking_up_toys_309_0",
+  "picking_up_toys_att2/picking_up_toys_310_0",
+  "picking_up_toys_att3/picking_up_toys_301_0",
+  "picking_up_toys_att3/picking_up_toys_302_0",
+  "picking_up_toys_att3/picking_up_toys_303_0",
+  "picking_up_toys_att3/picking_up_toys_304_0",
+  "picking_up_toys_att3/picking_up_toys_305_0",
+  "picking_up_toys_att3/picking_up_toys_306_0",
+  "picking_up_toys_att3/picking_up_toys_307_0",
+  "picking_up_toys_att3/picking_up_toys_308_0",
+  "picking_up_toys_att3/picking_up_toys_309_0",
+  "picking_up_toys_att3/picking_up_toys_310_0",
+  "preparing_lunch_box_att2/preparing_lunch_box_303_0"
+ ],
+ "sha256": {
+  "samples.parquet": "da9aff9fb139dceeec6a609ed1682b791359a2e5bdcc8e93cfe348c5f7c91cba",
+  "samples_extra.parquet": "1292524d1230cd0d09642a2edccf918d731ddbc67de651c2f78160f375cbad64",
+  "episodes.parquet": "7fa42528385430df26ace81a1c3f18fe5433ce6ebf741186a3699621a1d735fd"
+ }
+}

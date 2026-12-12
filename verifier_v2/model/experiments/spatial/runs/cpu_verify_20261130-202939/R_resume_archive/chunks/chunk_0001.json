@@ -1,0 +1,10 @@
+{
+  "chunk": 1,
+  "data_sha256": "cebb8fdd1c3ae7bc0600b12732856b2fac3fc1ddb85a8209648876307a613773",
+  "first_row": 21,
+  "last_row": 36,
+  "n_rows": 16,
+  "sample_ids_sha256": "0ffd4e050ca35684f0a96e9f873584b6c0847f9a60ac1f286dd2f8fdb771de79",
+  "slurm_job_id": null,
+  "time": "2026-11-30 20:38:25"
+}

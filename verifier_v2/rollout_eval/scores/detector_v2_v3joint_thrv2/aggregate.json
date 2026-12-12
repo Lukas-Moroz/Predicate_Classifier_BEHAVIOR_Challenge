@@ -1,0 +1,54 @@
+[
+ {
+  "task_id": 0,
+  "predicate": "toggled_on",
+  "n": 17028,
+  "n_pos": 7,
+  "n_neg": 17021,
+  "accuracy": 0.7404275311252055,
+  "balanced_accuracy": 0.5131644103502396,
+  "fpr": 0.2593854650138065,
+  "tpr": 0.2857142857142857,
+  "auroc": 0.637128924773599,
+  "training_status": "TRAINED task (toggled_on training task 0, demos only; new rollout instance/viewpoints)"
+ },
+ {
+  "task_id": 1,
+  "predicate": "inside",
+  "n": 109908,
+  "n_pos": 11066,
+  "n_neg": 98842,
+  "accuracy": 0.8856589147286822,
+  "balanced_accuracy": 0.5273959574592011,
+  "fpr": 0.024008012788086036,
+  "tpr": 0.07879992770648835,
+  "auroc": 0.6646332956931709,
+  "training_status": "NEVER SEEN (task 1 not in INSIDE data; can_of_soda/trash_can categories unseen)"
+ },
+ {
+  "task_id": 25,
+  "predicate": "inside",
+  "n": 752,
+  "n_pos": 0,
+  "n_neg": 752,
+  "accuracy": 0.9973404255319149,
+  "balanced_accuracy": NaN,
+  "fpr": 0.0026595744680851063,
+  "tpr": NaN,
+  "auroc": NaN,
+  "training_status": "task 25 not in INSIDE data (tupperware+fridge appears only in task 67)"
+ },
+ {
+  "task_id": 25,
+  "predicate": "open",
+  "n": 195,
+  "n_pos": 0,
+  "n_neg": 195,
+  "accuracy": 0.8205128205128205,
+  "balanced_accuracy": NaN,
+  "fpr": 0.1794871794871795,
+  "tpr": NaN,
+  "auroc": NaN,
+  "training_status": "TRAINED task (OPEN training task 25, demos; new instance)"
+ }
+]

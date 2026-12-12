@@ -1,0 +1,101 @@
+task_id,name,parse_ok,scene_model,family,n_predicate_types,n_templates,n_grounded_atoms,type_level_disjunction,polarity_signature,inside,ontop,open,nextto,covered,real,toggled_on,cooked,contains,attached,under,touching,frozen,on_fire,filled,broken,folded,future,hot,unfolded,draped,grasped,inroom,insource,overlaid,saturated
+turning_on_radio,Turning On Radio,1,house_double_floor_lower,device_toggle,1,1,1,0,toggled_on+,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+picking_up_trash,Picking Up Trash,1,house_double_floor_lower,rearrangement,1,1,3,0,inside+,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+putting_away_Halloween_decorations,Putting Away Halloween Decorations,1,house_double_floor_lower,rearrangement_with_articulation,3,4,14,0,inside+ nextto+ open-,2,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+cleaning_up_plates_and_food,Cleaning Up Plates and Food,1,house_double_floor_lower,rearrangement_with_articulation,3,4,14,0,inside+ ontop+ open-,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+can_meat,Can Meat,1,house_single_floor,rearrangement_with_articulation,2,4,13,0,inside+ open-,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+setting_mousetraps,Setting Mousetraps,1,house_double_floor_upper,rearrangement,3,3,24,0,nextto+ ontop+ under+,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+hiding_Easter_eggs,Hiding Easter Eggs,1,house_double_floor_lower,rearrangement,3,3,12,0,inside- nextto+ ontop+,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+picking_up_toys,Picking Up Toys,1,house_single_floor,rearrangement,1,3,6,0,inside+,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rearranging_kitchen_furniture,Rearranging Kitchen Furniture,1,house_double_floor_lower,rearrangement_with_articulation,2,4,8,0,inside+ open-,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+putting_up_Christmas_decorations_inside,Putting Up Christmas Decorations Inside,1,house_single_floor,rearrangement,4,7,27,1,nextto+ ontop+ touching+ under+,0,4,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+set_up_a_coffee_station_in_your_kitchen,Set Up A Coffee Station In Your Kitchen,1,house_single_floor,rearrangement,2,6,6,0,nextto+ ontop+,0,3,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+putting_dishes_away_after_cleaning,Putting Dishes Away After Cleaning,1,house_single_floor,rearrangement_with_articulation,2,2,18,0,inside+ open-,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+preparing_lunch_box,Preparing Lunch Box,1,house_single_floor,rearrangement_with_articulation,2,5,6,0,inside+ open-,4,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+loading_the_car,Loading The Car,1,house_double_floor_lower,rearrangement,1,3,3,0,inside+,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+carrying_in_groceries,Carrying in Groceries,1,house_double_floor_lower,rearrangement_with_articulation,2,4,6,0,inside+ open-,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bringing_in_wood,Bringing in Wood,1,house_double_floor_lower,rearrangement,1,1,3,0,ontop+,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+moving_boxes_to_storage,Moving Boxes To Storage,1,house_double_floor_lower,rearrangement,1,4,4,0,ontop+,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bringing_water,Bringing Water,1,house_single_floor,rearrangement_with_articulation,2,2,3,0,ontop+ open-,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+tidying_bedroom,Tidying Bedroom,1,house_single_floor,rearrangement,2,3,4,0,nextto+ ontop+,0,1,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+outfit_a_basic_toolbox,Outfit A Basic Toolbox,1,house_single_floor,rearrangement_with_articulation,3,7,7,0,inside+ ontop+ open-,5,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+sorting_vegetables,Sorting Vegetables,1,house_single_floor,rearrangement,1,5,39,0,inside+,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+collecting_childrens_toys,Collecting Children's Toys,1,house_single_floor,rearrangement,1,4,14,0,inside+,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+putting_shoes_on_rack,Putting Shoes On Rack,1,house_double_floor_lower,rearrangement,2,6,10,0,nextto+ touching+-,0,0,0,2,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+boxing_books_up_for_storage,Boxing Books Up for Storage,1,house_double_floor_upper,rearrangement,1,1,6,0,inside+,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+storing_food,Storing Food,1,house_single_floor,rearrangement,1,4,16,0,inside+,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+clearing_food_from_table_into_fridge,Clearing Food from Table into Fridge,1,house_double_floor_lower,rearrangement_with_articulation,2,4,7,0,inside+ open-,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+assembling_gift_baskets,Assembling Gift Baskets,1,house_double_floor_lower,rearrangement,1,4,64,0,inside+,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+sorting_household_items,Sorting Household Items,1,house_single_floor,rearrangement,4,7,8,0,inside+ nextto+ ontop+ under+,1,3,0,2,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+getting_organized_for_work,Getting Organized For Work,1,house_double_floor_upper,rearrangement,3,10,10,0,nextto+ ontop+ under+,0,5,0,4,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+clean_up_your_desk,Clean Up Your Desk,1,house_single_floor,rearrangement_with_articulation,3,8,11,0,inside+ ontop+ open-,4,3,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+setting_the_fire,Setting The Fire,1,house_double_floor_lower,thermal,4,5,8,0,inside+ on_fire+ ontop+ toggled_on-,1,1,0,0,0,0,1,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0
+clean_boxing_gloves,Clean Boxing Gloves,1,house_single_floor,substance_or_cleaning,1,1,2,0,covered-,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+wash_a_baseball_cap,Wash A Baseball Cap,1,house_single_floor,substance_or_cleaning,1,1,2,0,covered-,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+wash_dog_toys,Wash Dog Toys,1,house_single_floor,substance_or_cleaning,1,4,6,0,covered-,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+hanging_pictures,Hanging Pictures,1,house_double_floor_lower,attachment_or_deformable,1,1,2,0,attached+,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+attach_a_camera_to_a_tripod,Attach a Camera to a Tripod,1,house_double_floor_upper,attachment_or_deformable,1,1,1,0,attached+,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+clean_a_patio,Clean a Patio,1,house_double_floor_lower,substance_or_cleaning,1,1,1,0,covered-,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+clean_a_trumpet,Clean a Trumpet,1,house_double_floor_upper,substance_or_cleaning,1,1,1,0,covered-,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+spraying_for_bugs,Spraying For Bugs,1,house_double_floor_lower,substance_or_cleaning,1,1,2,0,covered+,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+spraying_fruit_trees,Spraying Fruit Trees,1,house_double_floor_lower,substance_or_cleaning,1,2,2,0,covered+,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+make_microwave_popcorn,Make Microwave Popcorn,1,house_double_floor_lower,transformation,2,2,2,0,contains+ real+,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+cook_cabbage,Cook Cabbage,1,house_single_floor,transformation,2,4,4,0,contains+ real+,0,0,0,0,0,2,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+chop_an_onion,Chop an Onion,1,house_double_floor_lower,transformation,3,4,4,0,contains+ inside+ real+,2,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+slicing_vegetables,Slicing Vegetables,1,house_single_floor,transformation,2,7,9,0,open- real+-,0,0,1,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+chopping_wood,Chopping Wood,1,house_double_floor_lower,transformation,1,8,8,0,real+,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+cook_hot_dogs,Cook Hot Dogs,1,house_single_floor,thermal,1,1,2,0,cooked+,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+cook_bacon,Cook Bacon,1,house_single_floor,thermal,2,2,7,0,cooked+ open-,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+freeze_pies,Freeze Pies,1,house_single_floor,thermal,3,4,9,0,frozen+ inside+ open-,2,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+canning_food,Canning Food,1,house_single_floor,transformation,5,9,14,0,contains- filled+ inside+ open- real+,1,0,2,0,0,2,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0
+make_pizza,Make Pizza,1,house_double_floor_lower,transformation,2,2,2,0,ontop+ real+,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+freeze_fruit,Freeze Fruit,1,house_single_floor,rearrangement_with_articulation,2,4,11,0,inside+ open-,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+cook_a_brisket,Cook A Brisket,1,house_double_floor_lower,thermal,2,3,3,0,cooked+ ontop+,0,2,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+sorting_bottles_cans_and_paper,Sorting Bottles Cans And Paper,1,house_double_floor_lower,rearrangement,1,12,48,0,inside+-,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+tidying_living_room,Tidying Living Room,1,house_double_floor_upper,rearrangement,2,4,4,0,inside+ ontop+,1,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+putting_away_toys,Putting Away Toys,1,house_single_floor,rearrangement,1,1,16,0,inside+,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+re_shelving_library_books,Re Shelving Library Books,1,house_double_floor_upper,rearrangement,1,1,3,0,inside+,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+make_rose_centerpieces,Make Rose Centerpieces,1,house_double_floor_lower,rearrangement,2,4,4,0,inside+ ontop+,3,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+sweeping_garage,Sweeping Garage,1,house_double_floor_lower,substance_or_cleaning,1,2,2,0,covered-,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+stacking_wood,Stacking Wood,1,house_single_floor,rearrangement,1,6,36,0,touching+,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+organizing_art_supplies,Organizing Art Supplies,1,house_double_floor_upper,rearrangement,2,5,5,0,inside+ ontop+,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+scrubbing_bathroom_floor,Scrubbing Bathroom Floor,1,house_single_floor,substance_or_cleaning,1,1,1,0,covered-,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+bringing_paper_to_recycling,Bringing Paper To Recycling,1,house_double_floor_lower,rearrangement_with_articulation,2,3,3,0,inside+ open-,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+halve_an_egg,Halve An Egg,1,house_single_floor,transformation,3,5,5,0,inside+ ontop+ real+,1,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+installing_smoke_detectors,Installing Smoke Detectors,1,house_double_floor_lower,attachment_or_deformable,1,1,1,0,attached+,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+setting_the_table,Setting The Table,1,house_single_floor,rearrangement,2,4,14,0,nextto+ ontop+,0,2,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+unloading_the_car,Unloading The Car,1,house_double_floor_lower,rearrangement,1,2,2,0,nextto+,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+turning_out_all_lights_before_sleep,Turning Out All Lights Before Sleep,1,house_single_floor,device_toggle,1,2,5,0,toggled_on-,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+boxing_food_after_dinner,Boxing Food After Dinner,1,house_single_floor,rearrangement_with_articulation,3,5,6,0,inside+ ontop+ open-,2,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+cleaning_up_branches_and_twigs,Cleaning Up Branches And Twigs,1,house_double_floor_lower,rearrangement,2,2,5,0,inside+ ontop+,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+vacuuming_floors,Vacuuming Floors,1,house_double_floor_upper,substance_or_cleaning,1,1,1,0,covered-,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+thawing_frozen_food,Thawing Frozen Food,1,house_double_floor_lower,thermal,5,9,13,0,frozen- inside+ ontop+ open- toggled_on+,1,3,2,0,0,0,1,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0
+clean_your_rusty_garden_tools,Clean Your Rusty Garden Tools,1,house_single_floor,substance_or_cleaning,3,5,5,0,covered- inside+ open-,2,0,1,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+cook_a_frozen_pie,Cook A Frozen Pie,1,restaurant_diner,thermal,2,2,2,0,cooked+ ontop+,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+organizing_school_stuff,Organizing School Stuff,1,house_single_floor,rearrangement,2,6,6,0,inside+ ontop+,5,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+carrying_out_garden_furniture,Carrying Out Garden Furniture,1,house_single_floor,rearrangement,1,2,2,0,ontop+,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+put_together_a_basic_pruning_kit,Put Together A Basic Pruning Kit,1,house_double_floor_lower,rearrangement_with_articulation,3,4,4,0,inside+ ontop+ open-,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dispose_of_glass,Dispose Of Glass,1,hotel_suite_large,rearrangement,1,1,4,0,inside+,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+installing_a_modem,Installing A Modem,1,Rs_int,device_toggle,3,4,6,0,nextto+ ontop+ toggled_on+,0,2,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+make_cabinet_doors,Make Cabinet Doors,1,Rs_int,attachment_or_deformable,1,1,1,0,attached+,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+polishing_shoes,Polishing Shoes,1,hotel_suite_large,substance_or_cleaning,3,6,8,0,covered- nextto+ ontop+,0,1,0,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+clean_up_broken_glass,Clean Up Broken Glass,1,restaurant_diner,rearrangement,1,1,3,0,inside+,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+packing_meal_for_delivery,Packing Meal For Delivery,1,restaurant_diner,rearrangement,2,2,12,0,inside+ ontop+,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+store_batteries,Store Batteries,1,Rs_int,rearrangement,1,1,6,0,inside+,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+store_honey,Store Honey,1,Rs_int,rearrangement,1,1,1,0,inside+,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+tidying_bathroom,Tidying Bathroom,1,hotel_suite_large,rearrangement,2,4,4,0,inside+ ontop+,1,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+putting_dirty_dishes_in_sink,Putting Dirty Dishes In Sink,1,restaurant_diner,rearrangement,1,2,4,0,inside+,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+make_gift_bags_for_baby_showers,Make Gift Bags For Baby Showers,1,Rs_int,rearrangement,2,3,10,0,inside+ ontop+,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+collecting_aluminum_cans,Collecting Aluminum Cans,1,hotel_suite_large,rearrangement,1,1,6,0,inside+,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+rearrange_your_room,Rearrange Your Room,1,hotel_suite_large,rearrangement,1,2,5,0,ontop+,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+installing_a_fax_machine,Installing A Fax Machine,1,office_cubicles_right,device_toggle,2,2,3,0,ontop+ toggled_on+,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+composting_waste,Composting Waste,1,Rs_int,rearrangement,1,2,2,0,inside+,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+store_produce,Store Produce,1,restaurant_diner,rearrangement,1,2,8,0,inside+,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+installing_a_scanner,Installing A Scanner,1,office_cubicles_right,device_toggle,2,2,2,0,nextto+ toggled_on+,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+clean_a_keyboard,Clean A Keyboard,1,office_cubicles_right,substance_or_cleaning,1,1,1,0,covered-,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dispose_of_batteries,Dispose Of Batteries,1,office_cubicles_right,rearrangement,2,2,4,0,inside+ ontop+,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+cook_brussels_sprouts,Cook Brussels Sprouts,1,restaurant_diner,transformation,4,5,26,0,cooked+ inside+ open- real+,1,0,2,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+cook_broccolini,Cook Broccolini,1,restaurant_diner,thermal,2,5,11,0,cooked+ ontop+,0,3,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+setup_a_bar_for_a_cocktail_party,Setup A Bar For A Cocktail Party,1,restaurant_diner,rearrangement,3,12,27,0,inside+ nextto+ ontop+,1,5,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+laying_tile_floors,Laying Tile Floors,1,office_cubicles_right,rearrangement,2,5,20,0,nextto+ ontop+,0,1,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+sorting_books_on_shelf,Sorting Books On Shelf,1,house_double_floor_upper,rearrangement,2,10,24,0,inside+ ontop+,3,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,71 @@
+# ---- Data, features, weights and media: these live on the KOA cluster, not on GitHub ----
+*.parquet
+*.feather
+*.arrow
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.zarr/
+*.lmdb
+*.jsonl
+*.mp4
+*.avi
+*.mkv
+*.webm
+*.gif
+*.usd
+*.usda
+*.usdz
+*.sif
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Raw / generated data folders (code and notes inside run folders are still tracked;
+# their bulky outputs are caught by the extension rules above)
+verifier_v2/rollout/runs/**/json/
+verifier_v2/rollout/runs/**/videos/
+**/raw/
+**/rawdata/
+**/features/
+grasp_marker_inventory/evidence/hf_listings/
+
+# Simulator / container runtime copies (thousands of duplicated OmniGibson files)
+**/appdata/
+**/runtime/
+**/cache/
+**/replay-*/
+**/attempt-*/
+
+# Logs and Slurm output
+*.log
+*.out
+*.err
+slurm-*.txt
+**/logs/
+**/slurm_env.txt
+**/nvidia-smi-monitor.csv
+
+# Python / editor / OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+._*
+.vscode/
+.idea/
+wandb/

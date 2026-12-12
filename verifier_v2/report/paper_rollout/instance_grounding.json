@@ -1,0 +1,6 @@
+{
+  "scored_trash_steps_with_multiple_atoms": 43140,
+  "multiple_atom_steps_with_identical_query_and_crop": 43140,
+  "multiple_atom_steps_with_mixed_truth": 7227,
+  "mixed_truth_steps_with_identical_query_crop_and_logit_within_1e_6": 7227
+}

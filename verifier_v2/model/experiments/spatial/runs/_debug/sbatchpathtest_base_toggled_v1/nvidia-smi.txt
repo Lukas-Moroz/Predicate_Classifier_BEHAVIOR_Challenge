@@ -1,0 +1,2 @@
+fake nvidia-smi (CPU dev node test of the sbatch path)
+fake nvidia-smi (CPU dev node test of the sbatch path)

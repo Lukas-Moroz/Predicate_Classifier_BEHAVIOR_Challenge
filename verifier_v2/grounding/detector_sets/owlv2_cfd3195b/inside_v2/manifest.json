@@ -1,0 +1,48 @@
+{
+ "source_samples": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/inside_v2/samples.parquet",
+ "source_sha256": "c35f132610185082cacd3d6ce17ec7e9eb60b890889b992d0c5b0a6be6bed444",
+ "rows_filter": null,
+ "cache": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/cache/owlv2_cfd3195b/inside_v2",
+ "cache_config": {
+  "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "prompts": [
+   "bowl",
+   "cabinet",
+   "carving knife",
+   "fridge",
+   "mango",
+   "microwave",
+   "plate",
+   "pomegranate",
+   "sink",
+   "toy box",
+   "toy figure",
+   "tupperware"
+  ],
+  "frames_sha256": "206b5637e56ed9a1cc078293b3d5dd113b9527c96c1794d58bbd8f185109b514",
+  "n_frames": 24163,
+  "chunk_frames": 1000,
+  "score_floor": 0.01,
+  "top_k": 10,
+  "nms_iou": 0.5,
+  "owl_template": "a photo of a {}",
+  "fp16": false,
+  "samples": {
+   "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/inside_v2/samples.parquet": "c35f132610185082cacd3d6ce17ec7e9eb60b890889b992d0c5b0a6be6bed444"
+  },
+  "rows": null
+ },
+ "tau": 0.01,
+ "pair_rule": "top1",
+ "selection_file": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/dev_sample/eval/summary.json",
+ "n_rows": 56765,
+ "n_no_detection": 969,
+ "n_no_detection_full": 0,
+ "n_detector_missing": 0,
+ "flag_separator": "|",
+ "output_sha256": {
+  "detector_extra.parquet": "7d8e0980bb9459c13a2d73ebe232044546956e9a4cb7db1317b580ebe6314387",
+  "samples.parquet": "32bd5e41ad55a408d4a9dbeb703a62129b81c621e313e037f08bb4d5007d932a"
+ }
+}

@@ -1,0 +1,82 @@
+{
+  "cache_definition": {
+    "encoder_revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+    "image_size": 384,
+    "layout": "uint8 [n,3,384,384] CHW",
+    "max_rows": 0,
+    "n_rows": 62037,
+    "plan_sha256": "cc6ff6bdba7e6593207a81c82ded4ff3e3dc803ef7312e9a286362824d9a913f",
+    "unit_frames": 64
+  },
+  "checks": {
+    "step0_cosine_fp32": {
+      "max_abs_diff": 3.6954879760742188e-06,
+      "mean": 1.0,
+      "min": 0.9999998807907104
+    },
+    "step0_cosine_run_precision": {
+      "max_abs_diff": 0.013536036014556885,
+      "mean": 0.9999960064888,
+      "min": 0.9999768733978271
+    }
+  },
+  "device": "cuda",
+  "eval": {
+    "batch": 64,
+    "img_per_s": 74.63179045861003,
+    "max_reserved_gib_after_eval": 8.3046875,
+    "rows": 256
+  },
+  "gpu": {
+    "capability": [
+      7,
+      5
+    ],
+    "name": "Quadro RTX 5000",
+    "total_gib": 15.568359375
+  },
+  "passed": "2026-12-01 09:08:40",
+  "runtime": {
+    "PIL": "11.3.0",
+    "av": "15.1.0",
+    "cuda_available": true,
+    "cudnn": 90701,
+    "gpu": "Quadro RTX 5000",
+    "hostname": "gn-16-18-00",
+    "huggingface_hub": "0.34.4",
+    "numpy": "1.26.0",
+    "pandas": "2.3.3",
+    "platform": "Linux-5.14.0-687.65.1.el9_8.x86_64-x86_64-with-glibc2.39",
+    "pyarrow": "25.0.1",
+    "python": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+    "safetensors": "0.8.0",
+    "sentencepiece": "0.2.0",
+    "tokenizers": "0.21.1",
+    "torch": "2.7.0+cu128",
+    "torch_cuda_build": "12.8",
+    "transformers": "4.53.2"
+  },
+  "train": {
+    "amp": true,
+    "batch": 32,
+    "img_per_s_median": 83.79971391984137,
+    "losses": [
+      0.637268602848053,
+      0.4393067955970764,
+      0.345581591129303,
+      1.341629981994629,
+      1.12237548828125,
+      0.8416768312454224
+    ],
+    "max_allocated_gib": 6.466752529144287,
+    "max_reserved_gib": 7.35546875,
+    "steps": 6,
+    "steps_with_nonfinite_grad": 2
+  },
+  "trainable": {
+    "backbone_params": 35440128,
+    "head_init_from_baseline": true,
+    "n_frozen_layers": 8,
+    "vision_params": 93176064
+  }
+}

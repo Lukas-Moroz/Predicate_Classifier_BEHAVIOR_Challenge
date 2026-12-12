@@ -1,0 +1,112 @@
+{
+ "n_tasks": 100,
+ "n_scenes": 7,
+ "scenes": {
+  "house_single_floor": 34,
+  "house_double_floor_lower": 32,
+  "house_double_floor_upper": 10,
+  "restaurant_diner": 8,
+  "Rs_int": 6,
+  "hotel_suite_large": 5,
+  "office_cubicles_right": 5
+ },
+ "demo_episodes_total": 20000,
+ "tasks_with_open_skill_annotation": 49,
+ "goal_predicate_tasks": {
+  "inside": 54,
+  "ontop": 40,
+  "open": 22,
+  "nextto": 16,
+  "covered": 13,
+  "real": 9,
+  "toggled_on": 7,
+  "cooked": 6,
+  "contains": 4,
+  "attached": 4,
+  "under": 4,
+  "touching": 3,
+  "frozen": 2,
+  "on_fire": 1,
+  "filled": 1
+ },
+ "label_class_tasks": {
+  "A_joint_state": 28,
+  "A_thermal_state": 9,
+  "B_pose_geometry_offline": 54,
+  "B_pose_geometry_offline?": 16,
+  "C_contact_replay_gpu": 42,
+  "D_particles": 17,
+  "E_attachment_joint": 4,
+  "F_not_visual_existence": 9
+ },
+ "tasks_labelled_any": 33,
+ "labelled_by_predicate": {
+  "open": [
+   2,
+   3,
+   8,
+   11,
+   12,
+   17,
+   24,
+   25,
+   40,
+   41,
+   43,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   62,
+   64,
+   67,
+   70,
+   72,
+   82,
+   83,
+   86,
+   91,
+   95
+  ],
+  "inside": [
+   50,
+   54,
+   62,
+   67,
+   70,
+   85,
+   91
+  ],
+  "toggled_on": [
+   0,
+   70,
+   77,
+   89
+  ],
+  "ontop": [
+   67,
+   70,
+   85
+  ],
+  "nextto": [
+   67,
+   70,
+   85
+  ],
+  "touching": [
+   67,
+   70,
+   85
+  ],
+  "under": [
+   67,
+   70,
+   85
+  ]
+ },
+ "tasks_goal_only_class_A_or_B": 35,
+ "tasks_goal_only_class_ABC": 74
+}

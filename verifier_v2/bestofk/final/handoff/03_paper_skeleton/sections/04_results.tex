@@ -1,0 +1,202 @@
+% ============================================================================================
+% RESULTS AND DISCUSSION  (brief: 04_section_briefs/E_results_and_discussion.md)
+% Rubric: what worked, what did not, and why.
+% Numbers marked "exploratory" come from final/review_answers/ (05_review_answers/ANSWERS.md), not numbers.tex.
+% ============================================================================================
+\section{Results and Discussion}
+\label{sec:results}
+
+\subsection{Selection with simulator-pose crops}
+\label{sec:main}
+\Cref{tab:main} and \cref{fig:arms} give the main result. On all five \pred{inside} tasks the attempt the classifier
+picks is better than a random attempt, and every confidence interval excludes zero. The gains range from \LunchDiff{}
+(lunch box) to \ToysDiff{} (toys) in $q$, which closes \LunchGap{} (lunch box) to \TrashGap{} (trash) of the gap
+to the best attempt. On trash the classifier picks a best attempt in every scene. For comparison, a random pick lands
+on a best attempt in 43--67\% of scenes on these five tasks (exploratory), against \LunchPick{}--\TrashPick{} for the
+classifier. Radio is the exception: the classifier gives every attempt the same estimate, so the Classifier and Random
+arms coincide, and its \RadioPick{} best-pick rate is what ties alone produce.
+
+\begin{table*}[t]
+\centering\small
+\input{tables/main.tex}
+\caption{Best-of-3 with simulator-pose crops (so400m, proposed rule). Each cell is the mean true $q$ of the submitted
+attempt over scenes (number of scenes in parentheses). \emph{Gap closed}: (Classifier$-$Random)/(Perfect$-$Random).
+\emph{Best pick}: share of scenes in which the classifier's pick is an attempt with the highest $q$ (ties split). On
+radio every attempt receives the same estimate, so its best-pick rate only reflects scenes whose attempts tie in $q$.}
+\label{tab:main}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/arms.pdf}
+\caption{Mean true $q$ of the submitted attempt for each selector (best of 3, simulator-pose crops).}
+\label{fig:arms}
+\end{figure}
+
+\subsection{More attempts}
+\label{sec:kcurve}
+For lunch box and trash we ran a fourth attempt per scene and average each arm over every $K$-subset of a scene's
+attempts (\cref{fig:kcurve}). The classifier's advantage over Random grows from \LunchKTwo{} at $K=2$ to \LunchKFour{}
+at $K=4$ on lunch box, and from \TrashKTwo{} to \TrashKFour{} on trash; on toys, sorting and collecting it grows from
+$K=2$ to $K=3$ (\ToysKTwo{} to \ToysKThree{}, \SortKTwo{} to \SortKThree{}, \CollKTwo{} to \CollKThree{}). The $K=3$
+values from this averaging for lunch box and trash (\LunchKThree{} and \TrashKThree{}) are close to the
+first-three-attempts results in \cref{tab:main}, so the main result is not an artifact of which attempts were run
+first. Because scenes differ widely in absolute $q$, the per-arm intervals overlap; the paired difference, which
+removes the scene effect, is shown in \cref{fig:kcurvepaired} (appendix).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/kcurve.pdf}
+\caption{Arms as a function of the number of attempts $K$, averaged over all $K$-subsets of each scene's attempts.}
+\label{fig:kcurve}
+\end{figure}
+
+\subsection{What the classifier contributes}
+\label{sec:controls}
+Oracle localization gives the selector information beyond the image: which frames show the objects and where they are.
+To separate the two, we replace the classifier's call on each frame with two image-free rules on exactly the same
+frames (\cref{tab:controls}).
+
+Visibility alone is much weaker than the classifier, and on lunch box, trash and sorting its interval includes zero,
+so the classifier is not simply detecting that the objects are in view. The geometric rule, however, is never more
+than 0.02 below the classifier and is clearly better on lunch box (\LunchGeom{} versus \LunchDiff{}). With simulator
+poses, projected geometry is nearly sufficient to rank attempts on \pred{inside} goals; the classifier recovers the
+same ranking from pixels, which is what matters when poses are not available. The base encoder gives similar gains
+(\CollBase{} to \ToysBase{}), so the result does not hinge on one encoder. Under the pre-registered end rule the
+classifier's advantage shrinks on every task, and on sorting and collecting it can no longer be distinguished from zero.
+
+\begin{table*}[t]
+\centering\small
+\input{tables/controls.tex}
+\caption{Classifier$-$Random for different selectors on the same frames (best of 3, simulator poses). $^\dagger$:
+the 95\% interval includes zero. The two image-free rules replace the classifier's per-frame call and keep everything
+else fixed.}
+\label{tab:controls}
+\end{table*}
+
+\subsection{Atom-level accuracy}
+\label{sec:atoms}
+\Cref{tab:atoms} compares the end-of-episode call for every goal atom with simulator truth. With simulator crops the
+calls are \CollAccSim{}--\SortAccSim{} accurate on the \pred{inside} tasks, and \TrashAccDet{}--\SortAccDet{} with
+detector crops. The selector inherits whatever the localization step gets wrong. A per-atom breakdown (exploratory)
+explains the three weakest cells; \cref{fig:qualitative} shows examples.
+
+\emph{Lunch box} has recall \LunchRecSim{}, but its five \pred{inside} atoms have recall 0.92--0.96, except the bottle
+of tea (0.50; \cref{tab:lunchatoms}, appendix). Most of the shortfall comes from \pred{not open(fridge)}: only 13 of the 35 fridges that ended closed
+were recognized as closed. This atom never contributes to true $q$ (\cref{sec:method}), so these misses cost the
+selector little; when the classifier does call the fridge closed, the estimate gains credit that true $q$ cannot.
+
+\emph{Collecting children's toys} has high recall (\CollRecSim{}) but low specificity (\CollSpecSim{}). Every scored
+item is checked against both bookcases, and every item that ended up shelved was in the first one. Most false
+positives say that an item is inside the \emph{other} bookcase: atoms naming the second bookcase are never true, yet
+their specificity is as low as 0.27 for one teddy bear. The query text is identical for both bookcases (``the teddy
+bear is inside the bookcase''), and a large, close bookcase can make the padded union crop cover the whole frame
+(\cref{fig:qualitative}e), so the classifier has no way to tell the instances apart. Because $q$ takes the maximum over
+the two options and the correct bookcase is also called, these errors hurt atom accuracy more than selection.
+
+\emph{Radio} never calls the radio on (recall \RadioRecSim{}), even on final frames where it is on and in view
+(\cref{fig:qualitative}b). The classifier's out-of-task balanced accuracy for \pred{toggled\_on} on demonstrations is
+only \ClsToggledBacc{} (\cref{tab:classifier}), and success ends an episode on the step it happens, so a successful
+attempt shows the radio on in a single frame. Every attempt therefore receives the same estimate.
+
+\begin{table}[t]
+\centering\small
+\input{tables/atoms.tex}
+\caption{End-of-episode calls for every goal atom versus simulator truth (primary attempts, so400m, proposed rule).
+An atom that is never visible is called unsatisfied.}
+\label{tab:atoms}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/qualitative.pdf}
+\caption{Examples from the logged rollout frames (exploratory). (a) Simulator-pose crop of
+\pred{inside(half\_apple\_2, packing\_box)}, correctly called satisfied. (b) A radio that is on at the end of the
+attempt, called off. (c) OWLv2 at $\tau=0.01$ ``detects'' both nouns of a lunch-box atom on a frame where the objects
+are not in view. (d) One detector crop serves all three identical soda cans; their true states are 0/1/1 and all three
+are called inside. (e) A toy that is not in the bookcase is called inside; the padded union crop is the whole frame.}
+\label{fig:qualitative}
+\end{figure*}
+
+\subsection{Selection without simulator poses}
+\label{sec:detector}
+We now remove the simulator from the selector: OWLv2 proposes the boxes, and the frames on which an atom counts as
+visible are those where both of its nouns are detected. Simulator state is used only to score the outcome.
+\Cref{tab:detector} and \cref{fig:detector} show the result. At the pre-selected threshold $\tau=0.01$ the gain
+shrinks to between \SortDetP{} (sorting) and \CollDetP{} (collecting), and no interval excludes zero (collecting's
+lower bound is $-0.000$). With simulator crops the same attempts gave \LunchDiff{} to \ToysDiff{}. At the atom level,
+end-of-episode calls fall from \CollAccSim{}--\SortAccSim{} accurate with simulator crops to \TrashAccDet{}--\SortAccDet{}
+with detector crops (\cref{tab:atoms}). At this threshold the detector reports both nouns on almost every frame: on
+79--100\% of the frames it scores, depending on the task, against 5--87\% on which the objects are geometrically in
+view (exploratory; collecting 99.5\% versus 12\%). A classifier-free control that only checks whether both objects
+were detected therefore carries essentially no signal, and the classifier is shown many crops that do not contain the
+objects (\cref{fig:qualitative}c).
+
+In an exploratory sweep chosen after seeing these results ($\tau=0.1, 0.2, 0.3$), stricter thresholds restore part
+of the gain: at $\tau=0.3$ it is \LunchDetC{} on lunch box, \ToysDetC{} on toys, \SortDetC{} on sorting and
+\CollDetC{} on collecting, each with an interval above zero. Two classifier-free controls on the same detector frames
+show where this comes from. On lunch box, ``both objects detected near the end'' does as well as the classifier
+(+0.121 versus \LunchDetC{}), so the restored signal comes from detection. On collecting, the geometric rule on
+detector boxes matches the classifier exactly (+0.131). On toys and sorting the classifier is ahead of both controls
+(toys \ToysDetC{} versus +0.057 and +0.111; sorting \SortDetC{} versus +0.045 and +0.036), but the intervals overlap
+and the threshold was chosen post hoc (intervals in \cref{tab:detcontrols}, appendix). Trash stays near zero at every
+threshold (\TrashDetP{}, \TrashDetA{}, \TrashDetB{}, \TrashDetC{}): its three cans are identical, so one detector crop
+serves all three atoms and cannot tell one can in the bin from three (\cref{fig:qualitative}d); at $\tau=0.3$ both objects of
+a trash atom are detected on only 0.1\% of frames. Under the pre-registered end rule the $\tau=0.3$ gain is no longer
+distinguishable from zero on any task.
+
+\begin{table*}[t]
+\centering\small
+\input{tables/detector.tex}
+\caption{Classifier$-$Random with detector crops (best of 3, so400m, proposed rule), with 95\% bootstrap intervals.
+$\tau=0.01$ was fixed in advance; $\tau=0.3$ and the two classifier-free detector controls (at $\tau=0.3$) are post
+hoc. The simulator-crop column is repeated from \cref{tab:main}.}
+\label{tab:detector}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/detector.pdf}
+\caption{Classifier$-$Random with simulator crops and with detector crops, with 95\% bootstrap intervals.}
+\label{fig:detector}
+\end{figure}
+
+\subsection{Discussion: what worked, what did not, and why}
+\label{sec:discussion}
+\paragraph{What worked.} Given the right image regions, a classifier trained only on demonstrations ranks a policy's
+attempts well enough to close most of the gap to the best attempt on every \pred{inside} task, and the benefit grows
+with the number of attempts. Two properties make this possible. Selection needs only relative scores within a scene,
+so the poor cross-task calibration we saw in earlier experiments does not matter. And whether an item is inside a
+container is usually visible in a crop that contains both, so per-frame calls are accurate (0.74--0.94 with simulator
+crops) whenever the objects are in view near the end.
+
+\paragraph{What did not work, and why.} Four results qualify the claim.
+\begin{itemize}
+  \item \emph{Geometry is as good as the classifier.} With simulator poses, a rule that only checks whether the item's
+        projected box lies inside the container's matches or beats the classifier. Poses already encode
+        \pred{inside}; the classifier's value is that it recovers the same ranking from pixels, not that it adds
+        information beyond the poses.
+  \item \emph{State predicates that are hard to see fail.} On radio the classifier never calls the radio on, so it
+        cannot separate attempts. Its \pred{toggled\_on} accuracy was already poor on demonstrations, and the success
+        state appears on a single final frame.
+  \item \emph{The frame rule matters and was chosen after seeing data.} The robot usually ends an attempt facing away
+        from the container: in a preliminary analysis, lunch-box atoms were visible in the last ten frames only 18\% of
+        the time. Under the pre-registered rule the gain shrinks everywhere and is no longer distinguishable from zero on
+        sorting and collecting.
+  \item \emph{No held-out-task result.} The reserved tasks we tried (shelving books, washing dishes) score $q=0$ on
+        every attempt with this policy, so every selector ties and unseen-task selection could not be tested.
+\end{itemize}
+
+\paragraph{Without simulator poses.} At the detector threshold fixed in advance the gain is no longer distinguishable
+from zero. The detector, not the classifier, is the bottleneck: at $\tau=0.01$ it reports both objects on almost
+every frame, so the selector loses the visibility information that oracle localization supplied and the classifier
+judges many crops that miss the objects; identical cans share one crop; and two bookcases or three cans cannot be
+distinguished by category names. A stricter threshold restores part of the gain, but it was chosen post hoc, and on
+lunch box and collecting a classifier-free detector control does as well.
+
+\paragraph{Limitations.} Our main results use oracle localization from simulator poses. The end rule we report was
+adopted after seeing data, although we report the pre-registered rule alongside it. All six tasks appear in the
+classifier's training demonstrations; only the scenes and the policy's attempts are new. We evaluate one policy, on
+10--20 scenes per task, and two of the six tasks were included because the policy made progress on them. Atoms that
+are true at reset, such as the closed fridge, can earn estimated credit that true $q$ never gives, which adds noise to
+the estimate.

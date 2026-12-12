@@ -1,0 +1,13 @@
+{
+ "source": "train_sets/open_v2",
+ "rows": 389898,
+ "was_unknown": 2446,
+ "relabeled": 2446,
+ "still_unknown": 0,
+ "raw_vs_label_agreement_on_labelled": 1.0,
+ "relabeled_true": 1357,
+ "rule": "label = simulator Open value (label_raw); previously -1 near-threshold rows keep their flags",
+ "sha256": {
+  "samples.parquet": "731487c848fe4061cb844f627c94706ace9c405430700793b61b76d3e7b30def"
+ }
+}

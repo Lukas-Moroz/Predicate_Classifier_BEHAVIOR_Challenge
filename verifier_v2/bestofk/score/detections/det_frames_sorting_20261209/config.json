@@ -1,0 +1,25 @@
+{
+ "snapshot": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "prompts": [
+  "bok choy",
+  "broccoli",
+  "leek",
+  "mixing bowl",
+  "sweet corn",
+  "vidalia onion"
+ ],
+ "frames_sha256": "22a842b7e37a78460c17183fc5c37c5e151a1338a9ac9bf4d19ebd4a216decff",
+ "n_frames": 20910,
+ "chunk_frames": 500,
+ "score_floor": 0.01,
+ "top_k": 10,
+ "nms_iou": 0.5,
+ "owl_template": "a photo of a {}",
+ "fp16": false,
+ "samples": {
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/det_frames_sorting_20261209/samples.parquet": "d5099a65d3165d7071ac60c81c41c24a7cf7597f3cea387b68e33e541873973f"
+ },
+ "rows": null,
+ "source": "rollout_eval/detect_jpeg.py (JPEG frames; video_path=image_path, decode_frame=0)"
+}

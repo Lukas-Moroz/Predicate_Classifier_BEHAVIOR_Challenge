@@ -1,0 +1,95 @@
+% ============================================================================================
+% APPENDIX  (brief: 04_section_briefs/H_appendix_compute.md)
+% Sections C-E hold exploratory material from final/review_answers/ (05_review_answers/ANSWERS.md).
+% ============================================================================================
+\section{Classifier on demonstrations}
+\begin{table}[h]
+\centering\small
+\input{tables/classifier.tex}
+\caption{Out-of-task performance of the so400m classifier on demonstration frames (ten task-grouped folds; the
+threshold is the one used for rollouts). Each threshold is chosen on the same pooled out-of-fold predictions it is
+scored on, so balanced accuracies are mildly optimistic; AUROC does not depend on the threshold.}
+\label{tab:classifier}
+\end{table}
+
+\section{Data handling notes}
+\begin{itemize}
+  \item The rollout logger records only the first ground option of each goal and the number of options. For sorting
+        vegetables and collecting children's toys we rebuild all options from the BDDL goal; with simulator truth the
+        rebuilt options reproduce the evaluator's $q$ on all 60 episodes. An earlier scoring pass that used only the
+        first option was discarded before results were read.
+  \item Training crops use object bounds from the 3D meshes, while rollout crops use the axis-aligned bounding boxes
+        logged by the simulator, so box tightness differs slightly between training and rollouts.
+  \item The crop code contains a rule that marks an \pred{inside} atom as not visible when it is true and its container
+        is closed. Because that rule reads simulator truth, we checked it: it fires on none of the 67{,}462 scored
+        \pred{inside} rows.
+  \item Scoring jobs that failed were renamed, never overwritten, and all submissions are logged.
+\end{itemize}
+
+\section{Additional results (exploratory)}
+\label{app:extra}
+The material in this section was computed after the results were frozen, from the frozen scored outputs, and is
+exploratory.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figs/kcurve_paired.pdf}
+\caption{$K$-curve with 95\% bootstrap bands over scenes. Top row: the three arms. Bottom row: the paired difference
+Classifier$-$Random. The arm means are those of \cref{fig:kcurve}; the bands come from a fresh bootstrap (seed 0), so
+their limits can differ from the frozen values in the third decimal.}
+\label{fig:kcurvepaired}
+\end{figure}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Task & Classifier & Both detected & Detector-box geometry \\
+\midrule
+Lunch box & +0.115 [+0.064, +0.172] & +0.121 [+0.072, +0.175] & +0.089 [+0.033, +0.150] \\
+Toys & +0.144 [+0.074, +0.226] & +0.057 [+0.008, +0.122] & +0.111 [+0.035, +0.201] \\
+Trash & +0.006 [$-$0.033, +0.050]$^\dagger$ & +0.000 [$-$0.039, +0.044]$^\dagger$ & +0.006 [$-$0.033, +0.050]$^\dagger$ \\
+Sorting veg. & +0.064 [+0.013, +0.118] & +0.045 [$-$0.024, +0.132]$^\dagger$ & +0.036 [$-$0.005, +0.082]$^\dagger$ \\
+Collecting toys & +0.131 [+0.067, +0.193] & +0.074 [+0.014, +0.136] & +0.131 [+0.069, +0.195] \\
+\bottomrule
+\end{tabular}
+\caption{Classifier$-$Random at the post hoc detector threshold $\tau=0.3$ for the classifier and the two
+classifier-free detector controls, with 95\% bootstrap intervals. $^\dagger$: the interval includes zero. Radio is
+0 for all three: for a unary atom the controls keep the classifier's call.}
+\label{tab:detcontrols}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lrrrrr}
+\toprule
+Atom & Visible at all & True at end & Recall & Specificity \\
+\midrule
+\pred{inside(club\_sandwich, packing\_box)} & 60 & 26 & 0.96 & 0.71 \\
+\pred{inside(half\_apple\_1, packing\_box)} & 54 & 24 & 0.92 & 0.81 \\
+\pred{inside(half\_apple\_2, packing\_box)} & 53 & 24 & 0.92 & 0.89 \\
+\pred{inside(chocolate\_chip\_cookie, packing\_box)} & 54 & 15 & 0.93 & 0.82 \\
+\pred{inside(bottle\_of\_tea, packing\_box)} & 42 & 8 & 0.50 & 0.87 \\
+\pred{not open(electric\_refrigerator)} & 48 & 35 & 0.37 & 1.00 \\
+\bottomrule
+\end{tabular}
+\caption{Lunch-box goal atoms over the 60 primary attempts (simulator crops, proposed rule). ``Visible at all'':
+attempts in which the atom is visible on at least one frame.}
+\label{tab:lunchatoms}
+\end{table}
+
+\section{Compute and reproducibility}
+All experiments ran on the University of Hawai`i KOA cluster under Slurm. OmniGibson and
+Isaac Sim need particular GPU types, so rollouts ran on the cluster's shared GPU partitions and on a dedicated node with
+ten RTX A4000 GPUs; some nodes failed to render, and their episodes were re-run. Each attempt is one OmniGibson
+episode with the $\pi_{0.5}$ policy served alongside; one toys attempt took 1.9--2.5 hours of wall-clock time. SigLIP
+features for all training crops and rollout frames were extracted on GPUs; classifier fitting, scoring and the
+bootstrap ran on CPUs.
+
+A single pipeline script regenerates every number, table and figure in this report from frozen inputs in three stages
+(oracle scoring, detector scoring, analysis). It copies the code it runs into the results folder with SHA-256
+checksums and writes all reported numbers to one macro file. Sixteen self-checks pass: the evaluator's $q$ is matched
+on all 344 episodes, the rebuilt options reproduce the evaluator on all 60 multi-option episodes, no reserved task
+appears in the training data, every scene has three primary attempts, detector results exist for all four thresholds,
+and the classifier's out-of-fold accuracy reproduces. The detector-scoring stage of the final
+run took 49 minutes on 8 CPU cores.

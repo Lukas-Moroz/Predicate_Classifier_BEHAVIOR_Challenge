@@ -1,0 +1,11 @@
+# Stage 1 v2 outcomes
+
+**Phase 18.** For each matched snapshot/seed and arm, take the phase-19 first nominal timer/stopped boundary. Save the shadow predicate before C or D can apply phase 19's own hold. Primary placement success at this point requires the same tupperware inside the scoped fridge and released from both hands for 60 elapsed ticks. Save the request tick and the nominal reason. This endpoint isolates phase 18's effect from phase 19's gate. An unreached phase stays in the paired intention-to-treat denominator as a failure and is also reported separately.
+
+**Phase 19.** Among reached nominal placement checks that are false and then held, record whether verified placement becomes true during the window and whether it is true at forced expiry. Recovery conditioned on receiving a hold is descriptive. For a paired utility outcome, use short-chain success among all assigned starts. Require a phase-18 opening transition, qualified placement, a phase-20 closing transition, and the released tupperware still inside at the endpoint. Closing alone provides no placement evidence. Report unknown status and an unknown-as-failure sensitivity analysis alongside the primary denominator.
+
+**Validity.** Missing or unreadable truth at an eligible nominal check triggers the ordinary advance in C with an unknown reason. Unknown state clears placement dwell. Record unknowns separately for all arms, reporting reached/known counts by phase. More than 10% unknowns among a phase's reached first nominal checks blocks strong interpretation. Require zero unknowns at restore and on the qualification transitions of the trusted successful shadow demos. Hard technical invalidation includes snapshot/build/input identity mismatch, drift outside signed restore tolerances, wrong artifact, missing action-origin logs, incorrect prompt or timing, and failed fresh-session parity. Preserve technical failure rows separately. Do not silently treat predicate unknown or a missed phase as a technical exclusion.
+
+**Mechanism diagnostics.** Retain handoff truth, hold expiry, nominal wall/control times, actual consumed prompt and first executed action of the new phase. Compute paired contrasts and resample by snapshot or instance cluster as in the approved protocol.
+
+[Controller logging](stage1_controller.py) · [Revised design](../STAGE1_REFRAME.md)

@@ -1,0 +1,24 @@
+{
+ "tynnnw": {
+  "asset_version": "3.9.0",
+  "joints": [
+   {
+    "name": "j_leftdoor",
+    "type": "PhysicsRevoluteJoint",
+    "lower_deg": 0.0,
+    "upper_deg": 109.99996948242188,
+    "lower_rad": 0.0,
+    "upper_rad": 1.9198616445615444
+   },
+   {
+    "name": "j_rightdoor",
+    "type": "PhysicsRevoluteJoint",
+    "lower_deg": 0.0,
+    "upper_deg": 110.00003814697266,
+    "lower_rad": 0.0,
+    "upper_rad": 1.919862842984035
+   }
+  ],
+  "openable_joint_ids": null
+ }
+}

@@ -1,0 +1,15 @@
+task,task_id,scene,goal_predicates,labelled,reason
+11,putting_dishes_away_after_cleaning,house_single_floor,inside|open,open=open_v2:8ep:test_heldout_task,reserved (existing)
+23,boxing_books_up_for_storage,house_double_floor_upper,inside,,scene stratum house_double_floor_upper (1 of 7 candidates)
+52,sorting_bottles_cans_and_paper,house_double_floor_lower,inside,,scene stratum house_double_floor_lower (1 of 16 candidates)
+76,dispose_of_glass,hotel_suite_large,inside,,whole unseen scene hotel_suite_large
+79,polishing_shoes,hotel_suite_large,ontop|nextto|covered,,whole unseen scene hotel_suite_large
+82,store_batteries,Rs_int,inside,open=open_v2:6ep:test_heldout_task,reserved (existing)
+83,store_honey,Rs_int,inside,open=open_v2:6ep:test_heldout_task,reserved (existing)
+84,tidying_bathroom,hotel_suite_large,inside|ontop,,whole unseen scene hotel_suite_large
+85,putting_dirty_dishes_in_sink,restaurant_diner,inside,inside=inside_v2:4ep:test_heldout_task|nextto=ontop_v2:4ep:test_heldout_task|ontop=ontop_v2:4ep:test_heldout_task|touching=ontop_v2:4ep:test_heldout_task|under=ontop_v2:4ep:test_heldout_task,reserved (existing)
+86,make_gift_bags_for_baby_showers,Rs_int,inside|ontop,open=open_v2:6ep:test_heldout_task,reserved (existing)
+87,collecting_aluminum_cans,hotel_suite_large,inside,,whole unseen scene hotel_suite_large
+88,rearrange_your_room,hotel_suite_large,ontop,,whole unseen scene hotel_suite_large
+89,installing_a_fax_machine,office_cubicles_right,ontop|toggled_on,toggled_on=toggled_v1:6ep:test_heldout_task,reserved (existing)
+96,cook_broccolini,restaurant_diner,ontop|cooked,,thermal stratum cooked (1 of 1)

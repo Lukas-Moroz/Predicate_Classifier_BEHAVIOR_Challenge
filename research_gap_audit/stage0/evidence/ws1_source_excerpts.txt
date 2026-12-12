@@ -1,0 +1,751 @@
+# generated 2026-11-30T00:47:28Z by collect_ws1_evidence.sh
+## local HG-DAgger snapshot (no .git): oldest AutoPhaseOracle, identical to commit 61d2a1adb's rule
+    44	def _phase_picking_up_trash(q: float, held: set[str]) -> str:
+    45	    """picking_up_trash: fetch the ashcan, then repeat {go to a can, pick it up, drop it in}, then set the ashcan down.
+    46	    q counts deposited cans (3 goals), and the grippers say where in a cycle we are."""
+    47	    n_done = int(round(max(q, 0.0) * 3))
+    48	    has_can = any("soda" in h or h == "can" for h in held)
+    49	    has_ashcan = any("ashcan" in h or "trash" in h for h in held)
+    50	    if has_can:
+    51	        return "place the can of soda in the trash can"
+    52	    if not has_ashcan and n_done == 0:
+    53	        return "move to the trash can"
+    54	    if not has_ashcan:
+    55	        # carrying nothing mid-task: the ashcan was put down, go back for it
+    56	        return "move to the trash can"
+    57	    if n_done >= 3:
+    58	        return "place the trash can on the floors"
+    59	    return "move to the can of soda"
+    60	
+    61	
+    62	RULES = {"picking_up_trash": _phase_picking_up_trash}
+   149	    def forward(self, obs: dict, *args, **kwargs):
+   150	        phase = ""
+   151	        if self.rule is not None:
+   152	            try:
+   153	                phase = self.rule(self._q_now(), _held_categories(self.evaluator.robot))
+   154	            except Exception as e:                      # never let the oracle break a rollout
+   155	                if self._last is None:
+   156	                    print(f"[auto-phase] rule failed ({e}); falling back to task-only", flush=True)
+   157	                phase = ""
+   158	        obs["subtask"] = phase
+   159	        if phase != self._last:
+   160	            self.trace.append((time.time(), self.step, phase))
+   161	            if self.verbose:
+   162	                print(f"[auto-phase] step {self.step}: phase -> {phase!r}", flush=True)
+   163	            self._last = phase
+   164	        self.step += 1
+   165	        return self.base.forward(obs, *args, **kwargs)
+=================== f93a3459e567b681eca90ab22337807a42af37f0:challenge_experiments/quest_teleop/auto_phase_oracle.py lines 81-150
+    81	class FixedPhase:
+    82	    """Policy wrapper for the demo-phase probe: obs["subtask"] is a label set once per rollout (set_label), i.e. the
+    83	    phase the human was in when the snapshot was taken -- the CORRECT label, or a deliberately wrong one."""
+    84	
+    85	    def __init__(self, base_policy, checker=None, shadow=None, replanner=None):
+    86	        self.base = base_policy
+    87	        self.checker = checker      # phase_checker.PhaseChecker: logs completion; drives the sequence when advance=True
+    88	        self.shadow = shadow        # a second checker on the ANNOTATED phase when the policy is fed a different label
+    89	        self.replanner = replanner  # StateReplanner: the label is re-derived from the state every step
+    90	        self.label = ""
+    91	        self.step = 0
+    92	        self.trace = []
+    93	        self.sequence = []          # remaining (label, done_dist) after the current one
+    94	        self.advance = False
+    95	
+    96	    def set_label(self, label: str, sequence=None, advance: bool = False, done_dist=None, shadow_label=None, shadow_done_dist=None) -> None:
+    97	        """sequence: [(label, done_dist), ...] to hand over one by one as the checker reports completion (advance=True:
+    98	        the oracle-sequencer arm) or just for the record (advance=False: fixed label, completion logged only)."""
+    99	        self.label = label or ""
+   100	        self.sequence = list(sequence or [])
+   101	        self.advance = advance
+   102	        self.trace = [(time.time(), 0, self.label)]
+   103	        if self.checker is not None:
+   104	            self.checker.records = []
+   105	            self.checker.begin(self.label, 0, done_dist)
+   106	        if self.shadow is not None and shadow_label:
+   107	            self.shadow.records = []
+   108	            self.shadow.baseline_held = None
+   109	            self.shadow.begin(shadow_label, 0, shadow_done_dist)
+   110	        print(f"[fixed-phase] label -> {self.label!r}" + (f" (+{len(self.sequence)} queued, advance={advance})" if self.sequence else ""), flush=True)
+   111	
+   112	    def reset(self):
+   113	        if hasattr(self.base, "reset"):
+   114	            self.base.reset()
+   115	        self.step = 0
+   116	
+   117	    def forward(self, obs: dict, *args, **kwargs):
+   118	        if self.replanner is not None:
+   119	            lab, dd = self.replanner.label()
+   120	            if lab and lab != self.label:
+   121	                if self.checker is not None:
+   122	                    self.checker.check(self.step)
+   123	                    self.checker.begin(lab, self.step, dd)
+   124	                self.label = lab; self.trace.append((time.time(), self.step, lab))
+   125	                print(f"[replan] step {self.step}: label -> {lab!r}", flush=True)
+   126	            elif self.checker is not None:
+   127	                self.checker.check(self.step)
+   128	        elif self.checker is not None and self.checker.check(self.step) and self.advance and self.sequence:
+   129	            self.label, dd = self.sequence.pop(0)
+   130	            self.trace.append((time.time(), self.step, self.label))
+   131	            self.checker.begin(self.label, self.step, dd)
+   132	            print(f"[fixed-phase] step {self.step}: label -> {self.label!r} ({len(self.sequence)} left)", flush=True)
+   133	        if self.shadow is not None and self.shadow.cur is not None:
+   134	            self.shadow.check(self.step)
+   135	        obs["subtask"] = self.label
+   136	        self.step += 1
+   137	        return self.base.forward(obs, *args, **kwargs)
+   138	
+   139	    def summary(self) -> list[dict]:
+   140	        return [{"t": t, "step": s, "phase": p} for t, s, p in self.trace]
+   141	
+   142	    def check_summary(self) -> list[dict]:
+   143	        return self.checker.summary() if self.checker is not None else []
+   144	
+   145	    def shadow_summary(self) -> list[dict]:
+   146	        return self.shadow.summary() if self.shadow is not None else []
+   147	
+   148	    def __getattr__(self, name):
+   149	        return getattr(self.base, name)
+   150	
+=================== f93a3459e567b681eca90ab22337807a42af37f0:challenge_experiments/quest_teleop/auto_phase_oracle.py lines 152-225
+   152	class StateReplanner:
+   153	    """A re-planning oracle for the demo-phase probe: the label is derived from the CURRENT privileged state every step
+   154	    (item in hand -> place; container/item within reach -> pick up; else move to), so a drop or a missed grasp gets the
+   155	    right next instruction instead of a stale one. This is what "perfect planner" should mean; the demo-sequence
+   156	    oracle (FixedPhase advance=True) only replays the human's plan and cannot recover from the follower's own failures.
+   157	    Tasks: picking_up_trash (fetch the trash can, then cans -> trash can) and collecting_aluminum_cans (cans -> ice
+   158	    bucket). Returns (label, done_dist) so the checker can score the phase it names."""
+   159	    ITEM = "can_of_soda"; ITEM_TXT = "can of soda"
+   160	    CONTAINER = {"picking_up_trash": ("trash_can", "trash can", True), "collecting_aluminum_cans": ("ice_bucket", "ice bucket", False)}
+   161	    R_ITEM, R_CONT = 1.2, 1.4
+   162	
+   163	    def __init__(self, checker, task: str):
+   164	        self.c, self.task = checker, task
+   165	        self.cont_cat, self.cont_txt, self.carry_container = self.CONTAINER.get(task, (None, None, False))
+   166	
+   167	    def _cat(self, o):
+   168	        return getattr(o, "category", "") or ""
+   169	
+   170	    def _held(self):
+   171	        return {self._cat(o) for o in self.c._held()}
+   172	
+   173	    def _items_remaining(self):
+   174	        objs = self.c._objects(self.ITEM_TXT); conts = self.c._objects(self.cont_txt) if self.cont_txt else []
+   175	        out = []
+   176	        for o in objs:
+   177	            try:
+   178	                p = o.get_position_orientation()[0]
+   179	            except Exception:
+   180	                continue
+   181	            inside = any(((p[:2] - q.get_position_orientation()[0][:2]) ** 2).sum().sqrt() < 0.3 for q in conts)
+   182	            if not inside:
+   183	                out.append(o)
+   184	        return out
+   185	
+   186	    def _support(self, objs):
+   187	        try:
+   188	            z = min(float(o.get_position_orientation()[0][2]) for o in objs)
+   189	            return "bed" if z > 0.3 else "floors"
+   190	        except Exception:
+   191	            return "floors"
+   192	
+   193	    def label(self):
+   194	        lab, dd = self._label()
+   195	        # handover discipline: a "move to X" in force stays until the CHECKER says it is done (base stopped inside the
+   196	        # radius), unless the state has changed for another reason (something new in hand). Otherwise the re-planner
+   197	        # would hand "pick up" over at the radius, which is exactly the early handover the base-stop rule removes.
+   198	        cur = getattr(self.c, "cur", None)
+   199	        if cur is not None and cur["done_step"] is None and lab and lab != cur["label"]:
+   200	            forward = (cur["skill"] == "move to" and (lab.startswith("pick up") or lab.startswith("place"))) or \
+   201	                      (cur["skill"] == "pick up" and (lab.startswith("place") or lab == f"move to the {self.cont_txt}"))
+   202	            if forward:
+   203	                return cur["label"], cur["done_dist"]      # a FORWARD step waits for the checker (persisted grasp / base stop); a regress (drop) does not
+   204	        return lab, dd
+   205	
+   206	    def _label(self):
+   207	        held = self._held()
+   208	        if self.cont_cat is None:
+   209	            return None, None
+   210	        if self.ITEM in held:
+   211	            if self.carry_container and self.cont_cat in held:
+   212	                return f"place the {self.ITEM_TXT} in the {self.cont_txt}", None     # the container is in the other hand: always in reach
+   213	            d = self.c.target_dist(self.cont_txt)
+   214	            return (f"place the {self.ITEM_TXT} in the {self.cont_txt}", None) if d <= self.R_CONT else (f"move to the {self.cont_txt}", self.R_CONT)
+   215	        items = self._items_remaining()
+   216	        if self.carry_container and self.cont_cat not in held:
+   217	            if not items:
+   218	                return f"place the {self.cont_txt} on the floors", None
+   219	            d = self.c.target_dist(self.cont_txt)
+   220	            return (f"pick up the {self.cont_txt} from the floors", None) if d <= self.R_CONT else (f"move to the {self.cont_txt}", self.R_CONT)
+   221	        if not items:
+   222	            return (f"place the {self.cont_txt} on the floors", None) if self.cont_cat in held else (f"move to the {self.cont_txt}", self.R_CONT)
+   223	        d = self.c.target_dist(None, items)
+   224	        return (f"pick up the {self.ITEM_TXT} from the {self._support(items)}", None) if d <= self.R_ITEM else (f"move to the {self.ITEM_TXT}", self.R_ITEM)
+   225	
+=================== f93a3459e567b681eca90ab22337807a42af37f0:challenge_experiments/quest_teleop/auto_phase_oracle.py lines 263-279
+   263	    def forward(self, obs: dict, *args, **kwargs):
+   264	        phase = ""
+   265	        if self.rule is not None:
+   266	            try:
+   267	                phase = self.rule(self._q_now(), _held_categories(self.evaluator.robot))
+   268	            except Exception as e:                      # never let the oracle break a rollout
+   269	                if self._last is None:
+   270	                    print(f"[auto-phase] rule failed ({e}); falling back to task-only", flush=True)
+   271	                phase = ""
+   272	        obs["subtask"] = phase
+   273	        if phase != self._last:
+   274	            self.trace.append((time.time(), self.step, phase))
+   275	            if self.verbose:
+   276	                print(f"[auto-phase] step {self.step}: phase -> {phase!r}", flush=True)
+   277	            self._last = phase
+   278	        self.step += 1
+   279	        return self.base.forward(obs, *args, **kwargs)
+=================== f93a3459e567b681eca90ab22337807a42af37f0:challenge_experiments/quest_teleop/phase_checker.py lines 1-47
+     1	"""Phase-completion checker for the demo-phase probe, from privileged sim state (a MEASUREMENT, never a component --
+     2	see auto_phase_oracle.py for why that is legitimate).
+     3	
+     4	The probe's q-gain score cannot see a "move to" or "pick up" phase complete: q only moves when an object lands in its
+     5	goal, so a policy that does exactly what the instruction says and then waits scores zero, while one that ignores the
+     6	instruction and plays out the memorised task scores. This checker says WHEN each phase completed, so a rollout can be
+     7	scored on phase completion (and time to complete), and so a sequencer can hand the policy the NEXT annotated label the
+     8	moment the current one is done -- the oracle upper bound for a planner-plus-follower design.
+     9	
+    10	Per skill (label grammar = the demo annotations' cot_subtask_description):
+    11	    move to the X            robot base within DONE_DIST of the nearest X. DONE_DIST comes from the demo itself when a
+    12	                             phase_targets.json is next to the snapshot (how close the human was when the annotators
+    13	                             ended the phase, + margin), else 2.0 m.
+    14	    pick up the X from the Y an X is in either gripper: assisted-grasp constraint, OR (the 2025 raw recordings carry no
+    15	                             AG state, and a policy can hold without one) an X within GRIP_M of a gripper link and
+    16	                             lifted LIFT_M above where it was when the phase began.
+    17	    place the X in/on the Y  q increased since the phase began; for "on the floors" (no goal predicate) the X that was
+    18	                             held is released (neither test above) and stays released for RELEASE_STEPS.
+    19	    anything else            q increased since the phase began.
+    20	Targets resolve by category (the label's noun phrase with spaces -> underscores), falling back to a name-substring
+    21	match. Unresolvable targets (e.g. "the dirt", a particle system) never complete; the summary says so."""
+    22	from __future__ import annotations
+    23	
+    24	import json
+    25	import math
+    26	import os
+    27	import re
+    28	import os
+    29	
+    30	DEFAULT_DONE_DIST = 2.0
+    31	RELEASE_STEPS = 30
+    32	# what the annotators call a substance vs the BDDL system names the scene uses (sweeping_garage: "the dirt" = dust + sand)
+    33	SUBSTANCE_SYNONYMS = {"dirt": ("dirt", "dust", "sand", "soil", "debris", "mud"), "dust": ("dust", "dirt"), "water": ("water",),
+    34	                      "crumbs": ("crumbs", "crumb"), "stain": ("stain",)}
+    35	GRIP_M = 0.25          # object centre within this of a gripper link = in hand (kinematic hold, no AG constraint)
+    36	# move-to completion = the BASE STOPS inside the radius (demos: annotators cut move-to 0.3 s after the last base motion;
+    37	# the wrist is already over the target because the human drives the base with the arm pre-posed). B1K_MOVE_STOP_S=0
+    38	# restores the plain radius rule (the first sequencer arms).
+    39	MOVE_STOP_S = float(os.environ.get("B1K_MOVE_STOP_S", "0.5"))
+    40	MOVE_STOP_SPEED = 0.05  # m/s
+    41	HOLD_STEPS = int(os.environ.get("B1K_GRASP_HOLD_STEPS", "15"))   # a grasp counts once it has persisted this many sim steps (0.5 s at 30 Hz)
+    42	# All dwell timers below are in SIM STEPS via the `step` argument of check(), never in invocation counts, so a caller that
+    43	# checks every k steps (the Astra wrapper checks every 15) sees the same seconds.
+    44	LIFT_M = 0.05          # ... and raised this much above its height at phase begin
+    45	_PLACE = re.compile(r"^(place|put) the (.+?) (in|on|into|onto|inside) the (.+)$")
+    46	_PICK = re.compile(r"^(pick up|grab|take) the (.+?)(?: from the (.+))?$")
+    47	_MOVE = re.compile(r"^(move to|go to|walk to|navigate to) the (.+)$")
+=================== f93a3459e567b681eca90ab22337807a42af37f0:challenge_experiments/quest_teleop/phase_checker.py lines 212-267
+   212	    def check(self, step: int) -> bool:
+   213	        c = self.cur
+   214	        if c is None or c["done_step"] is not None:
+   215	            return c is not None and c["done_step"] is not None
+   216	        done = False
+   217	        try:
+   218	            if c["skill"] == "move to":
+   219	                cat = (c["target"] or "").replace(" ", "_")
+   220	                if c["_objs"]:
+   221	                    d = self.target_dist(None, c["_objs"])
+   222	                    c["min_dist"] = d if c["min_dist"] is None else min(c["min_dist"], d)
+   223	                    inside = d <= c["done_dist"]
+   224	                    if inside and c["reach_step"] is None:
+   225	                        c["reach_step"] = step                       # first time inside the radius (the old rule's event)
+   226	                    if MOVE_STOP_S > 0:
+   227	                        if inside and self._base_speed() < MOVE_STOP_SPEED:
+   228	                            c["_stopped_since"] = step if c["_stopped_since"] is None else c["_stopped_since"]
+   229	                        else:
+   230	                            c["_stopped_since"] = None
+   231	                        arrived = c["_stopped_since"] is not None and step - c["_stopped_since"] >= int(MOVE_STOP_S * 30)
+   232	                    else:
+   233	                        arrived = inside
+   234	                    # arrived (base stopped inside the radius), or already grabbed a new one (which implies reaching it)
+   235	                    done = arrived or self._in_hand(cat, c["_objs"], c["_z0"], self.baseline_held)
+   236	            elif c["skill"] == "pick up":
+   237	                cat = (c["target"] or "").replace(" ", "_")
+   238	                holding = self._in_hand(cat, c["_objs"], c["_z0"], self.baseline_held)
+   239	                if holding:
+   240	                    if c["_held_since"] is None:
+   241	                        c["_held_since"] = step; c["event_step"] = step          # the physical event; done needs it to persist
+   242	                else:
+   243	                    c["_held_since"] = None
+   244	                done = c["_held_since"] is not None and step - c["_held_since"] >= HOLD_STEPS
+   245	                if c["_objs"]:
+   246	                    d = self.target_dist(None, c["_objs"])
+   247	                    c["min_dist"] = d if c["min_dist"] is None else min(c["min_dist"], d)
+   248	            else:
+   249	                done = self._q() > c["q0"] + 1e-6
+   250	                if not done and c["skill"] == "place" and (c["dest"] or "").startswith("floor"):
+   251	                    cat = (c["target"] or "").replace(" ", "_")
+   252	                    still = self._in_hand(cat, c["_objs"], {})
+   253	                    c["_released_since"] = None if still else (step if c["_released_since"] is None else c["_released_since"])
+   254	                    done = c["_released_since"] is not None and step - c["_released_since"] >= RELEASE_STEPS
+   255	        except Exception as e:                        # never let the checker break a rollout
+   256	            if self.verbose:
+   257	                print(f"[phase-check] check failed at step {step}: {e}", flush=True)
+   258	            return False
+   259	        if done:
+   260	            c["done_step"] = step
+   261	            if c["skill"] != "move to":
+   262	                self.baseline_held = self._held_names()
+   263	                c["baseline_after"] = sorted(self.baseline_held)
+   264	            if self.verbose:
+   265	                print(f"[phase-check] DONE {c['label']!r} at step {step} (+{step - c['begin_step']} steps, "
+   266	                      f"{(step - c['begin_step']) / 30:.1f}s)", flush=True)
+   267	        return done
+=================== f93a3459e567b681eca90ab22337807a42af37f0:challenge_experiments/quest_teleop/phase_oracle.py lines 97-107
+    97	    # ---- the policy call -----------------------------------------------------------------------
+    98	    def forward(self, obs: dict, *args, **kwargs):
+    99	        with self._lock:
+   100	            phase = self.current
+   101	            self.step += 1
+   102	            if not self.trace or self.trace[-1][2] != phase:
+   103	                self.trace.append((time.time(), self.step, phase))
+   104	        obs["subtask"] = phase or ""
+   105	        out = self.base.forward(obs, *args, **kwargs)
+   106	        self.last_policy_info = getattr(self.base, "last_policy_info", None)
+   107	        return out
+=================== f93a3459e567b681eca90ab22337807a42af37f0:OmniGibson/omnigibson/eval/eval.py lines 87-92
+    87	    parser.add_argument(
+    88	        "--max-steps",
+    89	        type=int,
+    90	        default=None,
+    91	        help="Episode timeout in steps. Default (None) = 1.5x mean human-demo length.",
+    92	    )
+=================== f93a3459e567b681eca90ab22337807a42af37f0:OmniGibson/omnigibson/eval/eval.py lines 219-225
+   219	    parser.add_argument("--resume_labels", choices=["none", "annotated", "wrong", "sequence", "replan"], default="none",
+   220	                        help="demo-phase probe: feed the resume entry's label to the policy as obs['subtask'] (annotated), "
+   221	                             "or the label of a later entry with a DIFFERENT skill (wrong), or the entry's label followed by "
+   222	                             "the later entries of the same snapshot dir, handed over as a privileged phase checker sees each "
+   223	                             "one complete (sequence: the oracle-sequencer upper bound); serve with --subtask_source oracle. "
+   224	                             "none ignores the labels (task-only serving). Every mode but none also records per-phase "
+   225	                             "completion (phase_checks) from the checker.")
+=================== f93a3459e567b681eca90ab22337807a42af37f0:OmniGibson/omnigibson/eval/eval.py lines 978-991
+   978	                    if args.resume_labels != "none":
+   979	                        from auto_phase_oracle import FixedPhase, wrong_labels, StateReplanner
+   980	                        from phase_checker import PhaseChecker, load_done_dists
+   981	                        annotated_labels = list(resume_labels)
+   982	                        if args.resume_labels == "wrong":
+   983	                            resume_labels = wrong_labels(resume_labels)
+   984	                        _chk = PhaseChecker(evaluator)
+   985	                        oracle = FixedPhase(evaluator.policy, checker=_chk,
+   986	                                            shadow=PhaseChecker(evaluator, verbose=False) if args.resume_labels == "wrong" else None,
+   987	                                            replanner=StateReplanner(_chk, args.task_name) if args.resume_labels == "replan" else None)
+   988	                        evaluator.policy = oracle
+   989	                        resume_dirs = [os.path.dirname(_p) if _p.endswith(".pt") else _p for _s, _p in resume_entries]
+   990	                        resume_done_dists = {d: load_done_dists(d) for d in set(resume_dirs)}
+   991	                        logger.info(f"[fixed-phase] {args.resume_labels} labels for {len(resume_labels)} entries; serve with --subtask_source oracle")
+=================== f93a3459e567b681eca90ab22337807a42af37f0:OmniGibson/omnigibson/eval/eval.py lines 1154-1186
+  1154	                            resume_step, resume_path = resume_entries[rollout_id % len(resume_entries)]
+  1155	                            logger.info(f"[rewind] rollout {rollout_id}: resuming from step {resume_step}: {resume_path}")
+  1156	                            if args.resume_labels != "none":
+  1157	                                _i = rollout_id % len(resume_labels)
+  1158	                                phase_label = resume_labels[_i]
+  1159	                                _dd = resume_done_dists[resume_dirs[_i]]
+  1160	                                _seq = [(resume_labels[j], _dd.get(resume_entries[j][0])) for j in range(_i + 1, len(resume_labels))
+  1161	                                        if resume_dirs[j] == resume_dirs[_i]]
+  1162	                                # the checker's q0 / held set / object heights must come from the RESTORED state, so the
+  1163	                                # label (and the checker's begin) is applied after rewind.restore below
+  1164	                                def _set_label(_i=_i, _seq=_seq, _dd=_dd, _lab=phase_label):
+  1165	                                    dd = _dd.get(resume_step)
+  1166	                                    if args.resume_labels == "replan":          # state-derived: only meaningful after the restore
+  1167	                                        _l, _r = oracle.replanner.label(); _lab = _l or _lab; dd = _r; _seq = []
+  1168	                                    oracle.set_label(_lab, sequence=_seq, advance=(args.resume_labels == "sequence"), done_dist=dd,
+  1169	                                                     shadow_label=annotated_labels[_i] if args.resume_labels == "wrong" else None, shadow_done_dist=_dd.get(resume_step))
+  1170	                                    return _lab
+  1171	                        q_at_resume = None
+  1172	                        if args.resume_from or args.resume_list or (plan is not None and resume_path):
+  1173	                            rewind.restore(evaluator, resume_path, do_regrasp=args.resume_regrasp)
+  1174	                            # q of the RESTORED state, so a short-horizon probe reports an exact delta-q rather than one read
+  1175	                            # off the source rollout's 150-step q(t) samples
+  1176	                            try:
+  1177	                                # TaskMetric only fills q_score at episode end; its per-step reader is _current_q
+  1178	                                for _metric in evaluator.metrics:
+  1179	                                    if hasattr(_metric, "_current_q"):
+  1180	                                        q_at_resume = float(_metric._current_q())
+  1181	                                logger.info(f"[rewind] q at resume: {q_at_resume}")
+  1182	                            except Exception as _e:
+  1183	                                logger.warning(f"[rewind] could not read q at resume: {_e}")
+  1184	                            if args.resume_list and args.resume_labels != "none":
+  1185	                                phase_label = _set_label()
+  1186	                        if gate is not None and args.dagger_start_human:
+=================== f93a3459e567b681eca90ab22337807a42af37f0:OmniGibson/omnigibson/eval/eval.py lines 1203-1215
+  1203	                        while not (terminated or truncated):
+  1204	                            if _trace is not None and steps > 0:
+  1205	                                try:
+  1206	                                    import numpy as _np
+  1207	                                    _a = _np.asarray(evaluator.robot_action, dtype=_np.float32).ravel()
+  1208	                                    _p = next((v for k, v in evaluator.obs.items() if "proprio" in str(k)), None) if isinstance(evaluator.obs, dict) else None
+  1209	                                    _trace.append((_a, _np.asarray(_p, dtype=_np.float32).ravel() if _p is not None else _np.zeros(0, _np.float32)))
+  1210	                                except Exception:
+  1211	                                    pass
+  1212	                            try:
+  1213	                                terminated, truncated = evaluator.step()
+  1214	                            except Exception as error:
+  1215	                                if astra is None or not isinstance(error, PlannerStop):
+=================== f93a3459e567b681eca90ab22337807a42af37f0:OmniGibson/omnigibson/eval/eval.py lines 1284-1303
+  1284	                            result["resumed_from"], result["resume_step"] = resume_path, resume_step
+  1285	                            result["q_at_resume"] = q_at_resume
+  1286	                            if args.resume_list and args.resume_labels != "none":
+  1287	                                result["phase_label"], result["phase_label_mode"] = phase_label, args.resume_labels
+  1288	                            if args.resume_list:
+  1289	                                # what the grippers hold at the end: the pick-up phases' success signal (no q change)
+  1290	                                try:
+  1291	                                    result["held_at_end"] = rewind.held_objects(evaluator.robot)
+  1292	                                except Exception:
+  1293	                                    pass
+  1294	                        if plan is not None:
+  1295	                            result.update({"source_dir": plan["dir"], "source_q": plan["q_source"], "source_stall_step": plan["stall_step"],
+  1296	                                           "operator": args.operator, "recovery_dir": plan["out"]})
+  1297	                        if oracle is not None:
+  1298	                            result["oracle_phase_trace"] = oracle.summary()
+  1299	                            if hasattr(oracle, "check_summary"):
+  1300	                                result["phase_checks"] = oracle.check_summary()
+  1301	                                if getattr(oracle, "shadow", None) is not None:
+  1302	                                    # completion of the ANNOTATED phase while the policy was fed the wrong label
+  1303	                                    result["phase_checks_annotated"] = oracle.shadow_summary()
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/astra_phase/skill_detectors.py lines 1-27
+     1	"""Reusable, measurement-only phase completion detectors.
+     2	
+     3	A Contract binds an unchanged corpus instruction to explicit simulator entities
+     4	and endpoint conditions. It never parses a noun into an arbitrary scene object,
+     5	uses task-Q as a completion proxy, or supplies motion targets to a policy.
+     6	Missing measurements are unknown, not false. Timeouts mean budget exhaustion,
+     7	not proof of an irreversible physical failure.
+     8	
+     9	All timing is simulation time. Keep one Detector alive across policy handoffs
+    10	so the last-unheld height and observed grasp events survive a teacher switch.
+    11	"""
+    12	from dataclasses import asdict, dataclass, field
+    13	import json
+    14	import math
+    15	from typing import Any
+    16	
+    17	VERSION = 'shared_skill_detectors_v1'
+    18	PICKUP_DWELL_S = .5  # Simulation seconds after the pickup endpoint qualifies.
+    19	SKILL_FAMILIES = {
+    20	    'move to': 'navigation', 'pick up from': 'pickup',
+    21	    **{s: 'placement' for s in ('place in', 'place on', 'place on next to', 'place in next to', 'insert')},
+    22	    **{s: 'articulation' for s in ('open door', 'close door', 'open drawer', 'close drawer', 'open lid', 'close lid')},
+    23	    'turn on switch': 'toggle', 'turn off switch': 'toggle', 'hand over': 'handover',
+    24	    **{s: 'pose' for s in ('push to', 'turn to', 'tip over', 'lift')},
+    25	    'sweep surface': 'cleaning', 'wipe hard': 'cleaning',
+    26	    'pour': 'transfer', 'chop': 'transformation', 'attach': 'attachment',
+    27	}
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/astra_phase/skill_detectors.py lines 163-172
+   163	@dataclass(frozen=True)
+   164	class Contract:
+   165	    skill: str
+   166	    phase: str
+   167	    candidates: tuple[Candidate, ...]
+   168	    guards: tuple[Condition, ...] = ()
+   169	    minimum_completed: int = 1
+   170	    dwell_s: float = 2.0
+   171	    timeout_s: float = 60.0
+   172	    max_observation_gap_s: float = .2
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/astra_phase/skill_detectors.py lines 338-363
+   338	                    lift_observed_in_current_grasp=self.lift_observed[key])
+   339	        elapsed = now - self.start_s
+   340	        if len(completed) >= c.minimum_completed and guard is True and elapsed <= c.timeout_s + 1e-9:
+   341	            status = 'succeeded'
+   342	        elif missing or guard is None:
+   343	            status = 'unknown'
+   344	        elif len(self.eligible) < c.minimum_completed:
+   345	            status = 'already_satisfied' if len(self.already_satisfied) >= c.minimum_completed else 'not_applicable'
+   346	        elif elapsed >= c.timeout_s and any(
+   347	                self.since[name] is not None and self.since[name] <= self.start_s + c.timeout_s + 1e-9
+   348	                and item['qualifies'] and item['dwell_s'] + 1e-9 < c.dwell_s
+   349	                for name, item in evidence.items()):
+   350	            status = 'completion_pending'
+   351	        elif elapsed >= c.timeout_s:
+   352	            status = 'timed_out'
+   353	        else:
+   354	            status = 'in_progress'
+   355	        self.last_result = {
+   356	            'version': VERSION, 'skill': c.skill, 'phase': c.phase, 'status': status,
+   357	            'success': status == 'succeeded', 'elapsed_s': elapsed,
+   358	            'timeout_is_failure_label': status == 'timed_out',
+   359	            'eligible_candidates': [v.name for v in self.eligible], 'completed_candidates': completed,
+   360	            'already_satisfied': self.already_satisfied, 'unknown_candidates': missing,
+   361	            'guards_satisfied': guard, 'observation_gap': gap, 'evidence': evidence,
+   362	            'measurement_errors': observation.errors,
+   363	        }
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/astra_phase/skill_detectors.py lines 371-416
+   371	def pickup(phase, objects, *, source_conditions=None, lift_m=.03, lift_mode='grasp_event',
+   372	           endpoint_mode='lift_and_hold', **options):
+   373	    """Observe a lift, then maintain the grasp through dwell even if the arm lowers.
+   374	
+   375	    Source conditions apply at phase start only. Release, unknown measurements or
+   376	    an observation gap invalidate remembered lift evidence. Old serialized
+   377	    contracts retain continuous_height unless explicitly migrated. A reviewed
+   378	    supported_grasp endpoint requires a new sustained grasp without lifting the
+   379	    object off its support, e.g. acquiring a floor vacuum for use.
+   380	    """
+   381	    if endpoint_mode not in ('lift_and_hold', 'supported_grasp'):
+   382	        raise ValueError('Unsupported pickup endpoint mode')
+   383	    options.setdefault('dwell_s', PICKUP_DWELL_S)
+   384	    candidates = tuple(Candidate(obj, (fact('held', obj),),
+   385	        (fact('held', obj, desired=False),) + tuple((source_conditions or {}).get(obj, ())),
+   386	        lift_subject=obj if endpoint_mode == 'lift_and_hold' else None,
+   387	        lift_m=lift_m, lift_mode=lift_mode) for obj in objects)
+   388	    return Contract('pick up from', phase, candidates, **options)
+   389	
+   390	
+   391	def placement(skill, phase, endpoints, **options):
+   392	    """endpoints maps eligible object -> exact relation conjunction, including pair assignments.
+   393	
+   394	    The target must have been held during this attempt and be released. An object
+   395	    that falls near the destination or an unrelated Q increase cannot pass.
+   396	    """
+   397	    if SKILL_FAMILIES.get(skill) != 'placement' or any(not terms for terms in endpoints.values()):
+   398	        raise ValueError('Placement/insertion needs explicit destination conditions')
+   399	    return Contract(skill, phase, tuple(Candidate(obj,
+   400	        tuple(terms) + (fact('held', obj, desired=False),), must_observe=(fact('held', obj),))
+   401	        for obj, terms in endpoints.items()), **options)
+   402	
+   403	
+   404	def articulation(skill, phase, obj, joint, *, closed_position, open_position, fraction, **options):
+   405	    """Named joint and calibrated endpoints, including joints with negative opening direction."""
+   406	    if SKILL_FAMILIES.get(skill) != 'articulation' or not 0 <= fraction <= 1:
+   407	        raise ValueError('Invalid articulation skill/fraction')
+   408	    span = open_position - closed_position
+   409	    if not math.isfinite(span) or abs(span) < 1e-8:
+   410	        raise ValueError('Articulation calibration requires distinct finite endpoints')
+   411	    increasing = span > 0
+   412	    opening = skill.startswith('open ')
+   413	    op = 'ge' if increasing == opening else 'le'
+   414	    term = Condition(Signal('joint_position', obj, detail=joint), op, closed_position + fraction*span)
+   415	    return Contract(skill, phase, (Candidate(f'{obj}/{joint}', (term,)),), **options)
+   416	
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/astra_phase/skill_detectors.py lines 506-513
+   506	def navigation(phase, obj, *, radius_m, stop_speed_m_s=.05, **options):
+   507	    if radius_m <= 0 or stop_speed_m_s < 0:
+   508	        raise ValueError('Invalid navigation tolerances')
+   509	    options.setdefault('dwell_s', .5)
+   510	    return Contract('move to', phase, (Candidate(obj, (
+   511	        Condition(Signal('base_distance_xy', obj), 'le', radius_m),
+   512	        Condition(Signal('base_speed_xy', 'robot'), 'le', stop_speed_m_s),
+   513	        fact('held', obj, desired=False))),), **options)
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/astra_phase/skill_detector_omnigibson.py lines 1-21
+     1	"""Read-only OmniGibson adapter for the reusable phase detectors.
+     2	
+     3	Instantiate after the simulator starts. Entity names are exact BDDL scope keys
+     4	or exact scene names; ambiguity, unsupported states and read errors remain
+     5	unknown. Assisted-grasp state is used only when that grasping mode is enabled.
+     6	No getter in this module changes an object, robot controller, or policy packet.
+     7	"""
+     8	import math
+     9	
+    10	import numpy as np
+    11	
+    12	from .skill_detectors import Contract, Detector, Observation
+    13	from .slicing_lineage import matches_identity
+    14	
+    15	STATE_CLASSES = {
+    16	    'inside': 'Inside', 'ontop': 'OnTop', 'nextto': 'NextTo', 'touching': 'Touching',
+    17	    'attached_to': 'AttachedTo', 'covered': 'Covered', 'contains': 'Contains',
+    18	    'filled': 'Filled', 'open': 'Open', 'toggled_on': 'ToggledOn',
+    19	    'cooked': 'Cooked', 'frozen': 'Frozen',
+    20	}
+    21	
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/astra_phase/skill_detector_omnigibson.py lines 112-125
+   112	        if kind == 'held':
+   113	            # A silent empty dict on read error would incorrectly certify release.
+   114	            mode = getattr(robot, 'grasping_mode', None)
+   115	            if mode not in ('assisted', 'sticky'):
+   116	                raise NotImplementedError(f'No secure-grasp reader for mode {mode!r}')
+   117	            held = getattr(robot, '_ag_obj_in_hand', None)
+   118	            if not isinstance(held, dict) or not held:
+   119	                raise LookupError('Assisted-grasp state unavailable')
+   120	            if signal.reference is not None:
+   121	                if signal.reference not in held:
+   122	                    raise LookupError(f'Unknown arm: {signal.reference}')
+   123	                return held[signal.reference] is obj
+   124	            return any(value is obj for value in held.values())
+   125	        if kind == 'joint_position':
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/astra_phase/skill_detector_omnigibson.py lines 171-176
+   171	            state_class = self.state_classes[kind]
+   172	            if state_class not in obj.states:
+   173	                raise NotImplementedError(f'{kind} unavailable on {obj.name}')
+   174	            args = () if signal.reference is None else (self.entity(signal.reference),)
+   175	            return bool(obj.states[state_class].get_value(*args))
+   176	        raise NotImplementedError(f'Unsupported measurement {kind!r}')
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/phase_detector_47/WRITEUP.md lines 5-5
+     5	Trained also on the team's harvest recoveries and served through the plan tracker with the timer's deadline as fallback, the per-task phase classifier labels 84.4 % of seconds correctly on real 2x rollouts of two policy checkpoints, about 4 points above Yosub's models. Most of the edge over the plain timer is timing: a timer whose deadline matches each skill's 2x pace reaches 84.5 % on the second checkpoint with no classifier, and Christian's duration gate 85.3-85.4 % there with any of the weights. In closed loop no rollout earned partial credit with either planner, and with oracle phase labels the follower had 0 successes in 394 rollouts, so today the follower, not the phase label, limits the score.
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/phase_detector_47/WRITEUP.md lines 55-63
+    55	## Closed loop (29)
+    56	
+    57	The classifier planner runs cleanly inside the real submission, but no rollout earned any partial credit with either planner, so the test could not rank them.
+    58	
+    59	- **Setup (b3iq):** Kanta's submission image `b1k-serve:pt50-follower-9531db4` (follower `c_gp1k_999`) with the stock evaluator v3.9.3-post2. Arm A is the image unchanged: timer plus hold rule. Arm B is the same image with the classifier planner mounted in (`openpi-comet-b1k` `feat/47-classifier-planner`, `363d138`): recovery-trained models, tracker 4 of 5, timer deadline as fallback.
+    60	- **Checks before any rollout:** the image's code equals its commit (112/112 files); SigLIP inside the image matches the embeddings the models were scored on (cosine ≥ 0.99997); 14.1 ms per sample at the evaluator's 720/480 frames; the planner reproduces the offline rule on 2,646 of 2,646 seconds, and voting after the server's 2-step warm-up costs nothing (−0.10 [−0.63, 0.44]). Codex reviewed the setup: its blocker and three of its four majors were fixed; the fourth (the deadline counts sampled seconds) was kept on purpose, to match the offline evaluation.
+    61	- **Result:** sweeping_garage, vacuuming_floors and installing_a_modem on public-test instances 301 and 302, both arms: Q = 0 and no success in all 12 rollouts. No crashes, vote errors or missing images; peak GPU memory 28.4 GB of 32.
+    62	- **What differs:** when the follower fails a phase, arm B rolls the label back after about 5 s (all 5 votes name the previous phase), so the follower retries it; the timer moves on. On sweeping_garage arm B rolled back 12 times in two episodes, 9 of them to "pick up the broom".
+    63	- **Why it stopped (11:30 HST):** at Q = 0 the remaining 7 tasks could not separate the arms, and the team's final planner is the timer with the gate's lower bound, not arm B.
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/phase_detector_47/experiments/06-rollout-pace-at-2x.md lines 34-37
+    34	## Data
+    35	
+    36	`gs://behavior-26/fleet/e2e/c_gp1k_999/` (2026-10-14): end-to-end oracle-sequencer run of the shipped follower `c_gp1k_999` at `--time_warp 2`, `--subtask_source prompt`. Each rollout starts at a held-out demo's step 0 (instances 295–300, 2 per new task, 100 demos) and is given the demo's phase labels in order; each label advances when the reviewed skill detector confirms it. Budget 1.5× the human length. `bundle/plan/*.phases.json` (demo phases), `out/c_gp1k_999/*/json/*.json` (198 rollout results).
+    37	
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/phase_detector_47/experiments/06-rollout-pace-at-2x.md lines 51-63
+    51	## Result
+    52	
+    53	198 rollout files, 394 phases completed by the checker or detector, from 88 demos of 48 tasks (excluded: 65 phases that timed out, 3 already satisfied or not applicable). Result file: `results/rollout_pace.json`.
+    54	
+    55	| Phase type | n | Rollout ÷ demo duration: median (IQR) |
+    56	|---|---:|---|
+    57	| All completed | 394 | **0.62** (0.29–1.42) |
+    58	| move to | 244 | **0.46** (0.09–0.75) |
+    59	| pick up | 108 | **2.24** (0.77–6.20) |
+    60	| place | 23 | 0.64 (0.21–1.71) |
+    61	| other | 19 | 1.90 (1.06–8.04) |
+    62	
+    63	66 % of completed phases are shorter than in the demo. Median phase: 17.0 s in the demo, 11.2 s in the rollout.
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/phase_detector_47/experiments/29-closed-loop-ab.md lines 37-47
+    37	## Setup (2026-10-16, Pavel: "let's set it up now ... double check each step")
+    38	
+    39	Harness: **the submission image with the stock evaluator**, as the organisers run it, on b3iq (the only machine ready:
+    40	Isaac Sim 5.1 env `~/behavior/venv`, data, image; Igor ran this path on 2026-10-15). Not the oracle e2e harness: there the
+    41	phase label came from privileged detectors on the client side.
+    42	
+    43	- **Arm A:** `b1k-serve:pt50-follower-9531db4` unchanged (Kanta's submission build, pushed as
+    44	  `ghcr.io/haw-ai-i/b1k-submission:pt50-follower-9531db4`; follower `c_gp1k_999`; timer pace 1.0 + hold rule).
+    45	- **Arm B:** the same image with `openpi-comet-b1k` branch `feat/47-classifier-planner` (`2cdf673` = `9531db4` + the
+    46	  patch) mounted over `/opt/openpi-comet`, the 50 phase models and the SigLIP weights mounted read-only, and
+    47	  `--plan-mode classifier --phase-models /phase_models --plan-vote 4,5`.
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/phase_detector_47/experiments/29-closed-loop-ab.md lines 70-73
+    70	What the A/B can show, from the scouts (2026-10-16): the oracle-labelled e2e runs of both checkpoints had **0 successes in
+    71	394 rollouts and mean Q 0.010–0.017**, and a teammate's planner A/B (another classifier, 11 tasks × 2 instances) had 0
+    72	successes in both arms, "within noise". A success / Q-score A/B is therefore unlikely to separate the arms at any size we
+    73	can afford; phases completed (privileged checker as an observer) would be the sensitive metric but needs the e2e harness.
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/phase_detector_47/experiments/29-closed-loop-ab.md lines 84-91
+    84	| B (classifier) | success no, q 0.0, 6,710 steps | success no, q 0.0, 6,710 steps | 5 classifier advances, 10 deadline advances, 12 rollbacks |
+    85	| A (timer + hold) | success no, q 0.0, 6,710 steps | success no, q 0.0, 6,710 steps | 2 hold, 4 timer |
+    86	
+    87	Peak GPU memory (server + sim, 2 envs): 28.4 GB on the 32 GB RTX 5090. No vote errors, no missing images.
+    88	Closed-loop behaviour arm B shows and offline scoring could not: when the follower fails to pick up the broom, the
+    89	deadline moves the label to "move to the dirt", the classifier sees the pick-up still going on and **rolls back** after 5 s
+    90	(all 5 votes name the previous phase), the deadline moves it on again 29 s later, and so on. In effect arm B makes the
+    91	follower **retry a failed phase**; the timer moves on to phases that cannot succeed without the broom.
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/phase_detector_47/results/rollout_pace.json lines 1-20
+     1	{
+     2	 "rollout_files": 198,
+     3	 "phase_check_status": {
+     4	  "null": 341,
+     5	  "in_progress": 293,
+     6	  "succeeded": 22,
+     7	  "already_satisfied": 2,
+     8	  "not_applicable": 1
+     9	 },
+    10	 "completed_by": {
+    11	  "checker": 372,
+    12	  "timer": 65,
+    13	  "detector": 22,
+    14	  "already_satisfied": 2,
+    15	  "not_applicable": 1
+    16	 },
+    17	 "overall": {
+    18	  "n": 394,
+    19	  "median": 0.62,
+    20	  "q1": 0.286,
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/phase_detector_47/notes/working-log.md lines 27-28
+    27	- **Submission** (Igor, 05986c1): `PhasePlanner` = fixed phase sequence per new task (`scripts/new50_phase_plans.json`),
+    28	  advanced by timer (p90 demo duration x pace) or a 1 s proprio hold. No learned model. Untuned, not validated closed loop.
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/BEHAVIOR_2026_NOTES.md lines 2163-2170
+  2163	**Phase checker + oracle sequencer (quest_teleop/phase_checker.py, eval.py --resume_labels sequence):** completion
+  2164	from privileged state per skill -- move to: base_footprint within the radius the HUMAN reached when the annotators
+  2165	ended that phase + 0.5 m (phase_targets.py -> <snap_dir>/phase_targets.json; human end distances 0.4-1.2 m); pick
+  2166	up: object of that category in an AG constraint; place / everything else: q increase (place-on-floors: released
+  2167	30 steps). "sequence" hands the next annotated label over the moment the current one completes -- the upper bound
+  2168	for planner + follower. Every labelled arm now records phase_checks (begin/done step, min distance). R1Pro is a
+  2169	holonomic-base robot: its root link never moves (the base rides on six virtual joints), so base position must be
+  2170	read from base_footprint_link (live) or root pose o joints[:3] (snapshot); the first calibration pass measured
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/BEHAVIOR_2026_NOTES.md lines 2199-2205
+  2199	**Oracle sequencer (privileged completion -> next annotated label), 120 s, vs pt50 task-only at 120 s (n=48):**
+  2200	pt50 +0.215; 20k seq +0.073 (-0.142 [-0.215, -0.070], 5/22); 35k seq +0.104 (-0.115 [-0.171, -0.058], 4/21).
+  2201	By task: collecting 35k +0.125 vs pt50 +0.167; trash +0.097 vs +0.292; sweeping 0 vs 0. The sequencer chains
+  2202	(1.9-2.0 phases per start from move/pick starts), so with a PERFECT planner the follower gets ~half of pt50's gain:
+  2203	the bottleneck is per-phase competence of the follower (pick -> place from its own grasp), not planning. That is
+  2204	the number a VLM planner has to beat, and it cannot beat it by planning alone.
+  2205	Speed, same machine, pt50 1x vs 2x on nine tasks (n=31): 0.208 vs 0.285, +0.077 [-0.040, +0.194], 11/6;
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/BEHAVIOR_2026_NOTES.md lines 2257-2268
+  2257	## 2026-10-01 (early) -- the 2x2 is complete: handover rule matters, re-planning does not rescue the follower
+  2258	
+  2259	44 trash+collecting demo-phase starts, 120 s, 35k follower; pt50 task-only +0.235.
+  2260	| | radius handover | base-stop handover |
+  2261	| sequencer (replay the human's plan) | +0.110 | +0.148 |
+  2262	| re-planner (label from privileged state every step) | (trash cells invalid) | +0.121 |
+  2263	Base-stop re-plan vs base-stop sequencer, paired: -0.027 [-0.069, +0.016] (5/10); vs pt50 -0.114 [-0.188, -0.039].
+  2264	Per task: trash seq +0.167 / replan +0.139 / pt50 +0.292; collecting +0.125 / +0.100 / +0.167. So re-issuing "pick up"
+  2265	after a drop or a miss does NOT rescue the follower (12/25 re-issued pick-ups complete, median 33 s): it cannot execute
+  2266	"pick up the can from the floors" from the post-failure states, which the demos never contain -- the same thing Yosub
+  2267	saw prompting navigate -> pick -> place by hand after a drop. That is a DATA-coverage failure (the DAgger recoveries:
+  2268	pt50's drops and misses followed by a human re-grasp), not a planning one; pt50 re-grasps on its own because, being
+=================== c901766885f89fb45953addb52d473617fedc7b4:challenge_experiments/astra_phase/README.md lines 690-697
+   690	(670199, plate_233), after release and a full 2 s of OnTop support. The earlier deposited plate cannot count
+   691	again. This review has 425 confirmed manipulation phases, 118 unbound, 11 endpoint-only-afterward,
+   692	four no-endpoint and one recording-end censoring case. Its 75,462 recorded samples across all 441 bound
+   693	contracts match the live adapter's decisions; source measurements are unchanged, and video forward/backward
+   694	seeking plus HTTP Range responses pass. Eight cases are marked changed against v5, the user's completed
+   695	review baseline. Archived reviews and their browser-local notes remain available; these engineering checks
+   696	do not mark the updated cases human-approved.
+   697	
+=================== f15b93a9e3b5769845332f8e8203c29bcedfe53e:challenge_experiments/phase_done/README.md lines 8-18
+     8	- Headline (validation, all 50 new tasks): on held-out follower rollouts, the model switches within -1..+5 s of the
+     9	  true completion on **73%** of successful attempts (the current "robot stopped" rule: 24%), and wrongly switches on
+    10	  **34%** of stuck attempts (current rule: 64%). Details and caveats below.
+    11	
+    12	## Why a separate "done" model
+    13	
+    14	The submission's planner for task ids 50-99 (`openpi-comet-b1k`, `src/openpi/shared/phase_planner.py`) feeds the
+    15	follower `c_gp1k_999` one phase label at a time from a fixed per-task sequence (`new50_phase_plans.json`). It moves
+    16	to the next phase on a timer (the phase's demo p90 duration) or when the robot has moved and then stayed still for 1 s.
+    17	The stop is the follower's own "I think I'm done" signal (it is trained to hold at the end of a phase), but a robot that
+    18	is stuck after a missed grasp also stops, and the two look the same in proprioception.
+=================== f15b93a9e3b5769845332f8e8203c29bcedfe53e:challenge_experiments/phase_done/README.md lines 34-34
+    34	| Follower rollouts | Our follower (`instr100_35k_54999`, time_warp 2) attempting one phase from a mid-demo snapshot with a fixed budget, run with the privileged detector in shadow mode; the failed ones are where the harvest cases come from | `fleet/rollouts/{pilot2_20261007,new50_25ep_20261008,new50_25ep_retry_20261009,new50_main_20261008}/out/<dir>/recordings/<n>/` (`trajectory/trajectory.hdf5`: 224x224 JPEG per step for 3 cameras, proprio; `detector.jsonl.gz`) | 3,777 sampled of 15,233 usable: about 80 per task, half that succeeded, half that got stuck, round-robin over phases (`make_jobs.py`, seed 20261016) |
+=================== f15b93a9e3b5769845332f8e8203c29bcedfe53e:challenge_experiments/phase_done/README.md lines 51-54
+    51	- **Rollouts** (privileged detector `shared_skill_detectors_v1`, logged every 3 steps): done at t if the detector's latest
+    52	  record at or before t reports success (so a later drop turns it back to not done); the 1 s before the first success is
+    53	  left out. Attempts keep running to their budget after success, so "done" includes the follower holding afterwards.
+    54	  An attempt that never succeeds is not done throughout: the stuck examples.
+=================== f15b93a9e3b5769845332f8e8203c29bcedfe53e:challenge_experiments/phase_done/README.md lines 105-116
+   105	When the model would switch, on 784 validation rollouts (fires = done in 2 consecutive seconds; the current rule is
+   106	`PhasePlanner`'s hold advance replayed on the same rollouts' proprioception, with the phase's demo p10 as minimum dwell):
+   107	
+   108	| | This model | Current "robot stopped" rule |
+   109	|---|---|---|
+   110	| Successful attempts (381): fires within -1..+5 s of the detector's success | 278 (73%) | 91 (24%) |
+   111	| ... early / late / never | 43 / 31 / 29 | 60 / 110 / 120 |
+   112	| Median delay after success | 1.0 s | 3.5 s |
+   113	| Stuck attempts (403): fires anyway (a stuck phase would be handed over) | 138 (34%) | 256 (64%) |
+   114	
+   115	Per-task numbers are in `results/SUMMARY.txt`; full per-task reports (sample counts, alphas, every metric for all
+   116	six variants, per-rollout firing times) and per-sample scores are in the bucket under `results/`.
+=================== f15b93a9e3b5769845332f8e8203c29bcedfe53e:challenge_experiments/phase_done/results/SUMMARY.txt lines 46-50
+    46	   rollout_success  n   48752  bal_acc 0.994  tpr 0.996  tnr 0.992
+    47	
+    48	== event level on validation rollouts (first firing, 2 consecutive 1 Hz samples for the model)
+    49	src/phase+fallback: successful attempts 381: on time (-1..+5 s) 278, early 43, late 31, never 29; median delay 1.0 s
+    50	   failed attempts 403: fired anyway (would hand over a stuck phase) 138
+=================== survey note (machine-readable record of the GCS listing), fleet/e2e/follower item
+gs://behavior-26/fleet/e2e/follower/
+End-to-end oracle-sequencer eval rollouts of the arm named 'follower'. bundle/vm_e2e.sh maps this arm to checkpoint instr100_35k_54999 (ck_of: follower -> instr100_35k_54999), not c_gp1k_999. It uses the same 100 jobs as c_gp1k_999: all 100 job folder names match exactly (heldout instances i295-i300, 2 jobs per task). Each job starts at the demo's step 0 with 2 envs. Labels are advanced by the reviewed skill detectors (--resume_labels detector_sequence) under the official 1.5x human-length budget (budget_steps). Runs were 2026-10-15, image b1k-sim:2026-v393, launched by e2e_resume.py on 12 VM slices.
+out/follower/<task>__<group>__i<inst>__heldout/{videos/<task>_<inst>_<k>.mp4, json/<task>_<inst>_<k>.json}, k=0..1. The MP4 is 672x448 h264 at 30 fps with the same tiling as c_gp1k_999 (left wrist top-left, right wrist bottom-left, head on the right; checked on one extracted frame). Frames equal sim steps: the sample has 3618 frames and steps=3618. Result JSON keys: task, instance_id, rollout_id, steps, success, q_score, time{simulator_steps, simulator_time, normalized_time}, resumed_from, phase_label_mode='detector_sequence', oracle_phase_trace[{t (wall clock), step, phase}], phase_checks[{idx, label, skill, begin_step, done_step, how (checker|detector|timer|not_applicable|null), bound, reason, status}], e2e{phases_total, budget_steps, phases_done_detector, phases_done_checker, phases_timer, phases_advanced, stalled_on}, held_at_end. bundle/plan/<job>.phases.json gives the human demo's phase segmentation (phases[{idx, label, skill, start, end}] in demo frames, demo_frames, budget_steps). bundle/plan/<job>.list gives the resume snapshot plus the starting label. logs/sliceN/ holds per-job worker logs and the server log.
+=================== absence checks (all remote branches)
+pattern 'detector_sequence': files outside the survey note = 0
+pattern 'vm_e2e': files outside the survey note = 0
+pattern 'e2e_resume': files outside the survey note = 0
+gcloud on PATH: none; gsutil: none

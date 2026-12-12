@@ -1,0 +1,122 @@
+{
+ "2": {
+  "name": "putting_away_Halloween_decorations",
+  "scene": "house_double_floor_lower"
+ },
+ "3": {
+  "name": "cleaning_up_plates_and_food",
+  "scene": "house_double_floor_lower"
+ },
+ "8": {
+  "name": "rearranging_kitchen_furniture",
+  "scene": "house_double_floor_lower"
+ },
+ "11": {
+  "name": "putting_dishes_away_after_cleaning",
+  "scene": "house_single_floor"
+ },
+ "12": {
+  "name": "preparing_lunch_box",
+  "scene": "house_single_floor"
+ },
+ "17": {
+  "name": "bringing_water",
+  "scene": "house_single_floor"
+ },
+ "24": {
+  "name": "storing_food",
+  "scene": "house_single_floor"
+ },
+ "25": {
+  "name": "clearing_food_from_table_into_fridge",
+  "scene": "house_double_floor_lower"
+ },
+ "40": {
+  "name": "make_microwave_popcorn",
+  "scene": "house_double_floor_lower"
+ },
+ "41": {
+  "name": "cook_cabbage",
+  "scene": "house_single_floor"
+ },
+ "43": {
+  "name": "slicing_vegetables",
+  "scene": "house_single_floor"
+ },
+ "45": {
+  "name": "cook_hot_dogs",
+  "scene": "house_single_floor"
+ },
+ "46": {
+  "name": "cook_bacon",
+  "scene": "house_single_floor"
+ },
+ "47": {
+  "name": "freeze_pies",
+  "scene": "house_single_floor"
+ },
+ "48": {
+  "name": "canning_food",
+  "scene": "house_single_floor"
+ },
+ "49": {
+  "name": "make_pizza",
+  "scene": "house_double_floor_lower"
+ },
+ "50": {
+  "name": "freeze_fruit",
+  "scene": "house_single_floor"
+ },
+ "51": {
+  "name": "cook_a_brisket",
+  "scene": "house_double_floor_lower"
+ },
+ "62": {
+  "name": "halve_an_egg",
+  "scene": "house_single_floor"
+ },
+ "64": {
+  "name": "setting_the_table",
+  "scene": "house_single_floor"
+ },
+ "67": {
+  "name": "boxing_food_after_dinner",
+  "scene": "house_single_floor"
+ },
+ "70": {
+  "name": "thawing_frozen_food",
+  "scene": "house_double_floor_lower"
+ },
+ "72": {
+  "name": "cook_a_frozen_pie",
+  "scene": "restaurant_diner"
+ },
+ "82": {
+  "name": "store_batteries",
+  "scene": "Rs_int"
+ },
+ "83": {
+  "name": "store_honey",
+  "scene": "Rs_int"
+ },
+ "86": {
+  "name": "make_gift_bags_for_baby_showers",
+  "scene": "Rs_int"
+ },
+ "91": {
+  "name": "store_produce",
+  "scene": "restaurant_diner"
+ },
+ "95": {
+  "name": "cook_brussels_sprouts",
+  "scene": "restaurant_diner"
+ },
+ "14": {
+  "name": "carrying_in_groceries",
+  "scene": "house_double_floor_lower"
+ },
+ "33": {
+  "name": "wash_dog_toys",
+  "scene": "house_single_floor"
+ }
+}

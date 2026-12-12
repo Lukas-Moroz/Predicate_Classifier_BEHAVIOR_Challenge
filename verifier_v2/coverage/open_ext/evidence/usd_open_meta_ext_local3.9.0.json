@@ -1,0 +1,66 @@
+{
+ "ynwamu": {
+  "asset": "/mnt/lustre/koa/scratch/lmoroz/og/data/behavior-1k-assets/objects/washer/ynwamu/usd/ynwamu.encrypted.usd",
+  "encrypted_md5": "00873460dbe57af3d54a75e7a04ceea1",
+  "metadata_keys": [
+   "link_bounding_boxes",
+   "link_tags",
+   "meta_links",
+   "object_parts",
+   "orientations"
+  ],
+  "openable_joint_ids": null,
+  "openable_both_sides": null,
+  "joints": [
+   {
+    "path": "/ynwamu/joints/j_door",
+    "name": "j_door",
+    "type": "PhysicsRevoluteJoint",
+    "physics:lowerLimit": 0.0,
+    "physics:upperLimit": 115.00003814697266,
+    "physics:axis": "Z",
+    "physics:localRot0": [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    "physics:localRot1": [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    "body0": [
+     "/ynwamu/base_link"
+    ],
+    "body1": [
+     "/ynwamu/door"
+    ],
+    "body0_xform": {
+     "xformOp:orient": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "xformOp:scale": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "xformOp:translate": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "body0_xform_order": [
+     "xformOp:translate",
+     "xformOp:orient",
+     "xformOp:scale"
+    ]
+   }
+  ]
+ }
+}

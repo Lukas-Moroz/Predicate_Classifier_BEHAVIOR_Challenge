@@ -1,0 +1,388 @@
+{
+ "rows": 56765,
+ "item_held": 18118,
+ "container_held": 239,
+ "item_held_and_label1": 1993,
+ "held_at_opening_candidates(label0,item_held,margin in[-5cm,0])": 833,
+ "candidates_by_task": {
+  "50": 130,
+  "54": 136,
+  "62": 102,
+  "67": 57,
+  "70": 138,
+  "85": 175,
+  "91": 95
+ },
+ "candidates_by_split": {
+  "test_episode": 86,
+  "test_heldout_task": 175,
+  "train": 494,
+  "val": 78
+ },
+ "episodes": {
+  "500010": {
+   "raw": "data_relational/raw/rawdata/task-0050/episode_00500010.hdf5",
+   "rows": 635,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.575
+  },
+  "500030": {
+   "raw": "data_relational/raw/rawdata/task-0050/episode_00500030.hdf5",
+   "rows": 814,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.511
+  },
+  "500040": {
+   "raw": "data_relational/raw/rawdata/task-0050/episode_00500040.hdf5",
+   "rows": 610,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.528
+  },
+  "500060": {
+   "raw": "data_relational/raw/rawdata/task-0050/episode_00500060.hdf5",
+   "rows": 812,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.548
+  },
+  "500070": {
+   "raw": "data_relational/raw/rawdata/task-0050/episode_00500070.hdf5",
+   "rows": 564,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.466
+  },
+  "500080": {
+   "raw": "data_relational/raw/rawdata/task-0050/episode_00500080.hdf5",
+   "rows": 732,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.501
+  },
+  "500110": {
+   "raw": "data_relational/raw/rawdata/task-0050/episode_00500110.hdf5",
+   "rows": 616,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.477
+  },
+  "500130": {
+   "raw": "data_relational/raw/rawdata/task-0050/episode_00500130.hdf5",
+   "rows": 519,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.435
+  },
+  "540010": {
+   "raw": "data_relational/raw/rawdata/task-0054/episode_00540010.hdf5",
+   "rows": 609,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.752
+  },
+  "540030": {
+   "raw": "data_relational/raw/rawdata/task-0054/episode_00540030.hdf5",
+   "rows": 573,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.599
+  },
+  "540040": {
+   "raw": "data_relational/raw/rawdata/task-0054/episode_00540040.hdf5",
+   "rows": 508,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.715
+  },
+  "540050": {
+   "raw": "data_relational/raw/rawdata/task-0054/episode_00540050.hdf5",
+   "rows": 422,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.727
+  },
+  "540060": {
+   "raw": "data_relational/raw/rawdata/task-0054/episode_00540060.hdf5",
+   "rows": 678,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.743
+  },
+  "540080": {
+   "raw": "data_relational/raw/rawdata/task-0054/episode_00540080.hdf5",
+   "rows": 568,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.71
+  },
+  "540100": {
+   "raw": "data_relational/raw/rawdata/task-0054/episode_00540100.hdf5",
+   "rows": 616,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.75
+  },
+  "540130": {
+   "raw": "data_relational/raw/rawdata/task-0054/episode_00540130.hdf5",
+   "rows": 594,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.682
+  },
+  "620010": {
+   "raw": "data_relational/raw/rawdata/task-0062/episode_00620010.hdf5",
+   "rows": 281,
+   "unresolved_uuid": 71,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.754
+  },
+  "620030": {
+   "raw": "data_relational/raw/rawdata/task-0062/episode_00620030.hdf5",
+   "rows": 302,
+   "unresolved_uuid": 78,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.675
+  },
+  "620040": {
+   "raw": "data_relational/raw/rawdata/task-0062/episode_00620040.hdf5",
+   "rows": 284,
+   "unresolved_uuid": 74,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.676
+  },
+  "620050": {
+   "raw": "data_relational/raw/rawdata/task-0062/episode_00620050.hdf5",
+   "rows": 235,
+   "unresolved_uuid": 76,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.698
+  },
+  "620080": {
+   "raw": "data_relational/raw/rawdata/task-0062/episode_00620080.hdf5",
+   "rows": 311,
+   "unresolved_uuid": 108,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.688
+  },
+  "620100": {
+   "raw": "data_relational/raw/rawdata/task-0062/episode_00620100.hdf5",
+   "rows": 287,
+   "unresolved_uuid": 77,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.634
+  },
+  "620130": {
+   "raw": "data_relational/raw/rawdata/task-0062/episode_00620130.hdf5",
+   "rows": 382,
+   "unresolved_uuid": 118,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.641
+  },
+  "620140": {
+   "raw": "data_relational/raw/rawdata/task-0062/episode_00620140.hdf5",
+   "rows": 238,
+   "unresolved_uuid": 10,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.605
+  },
+  "670010": {
+   "raw": "data/raw/rawdata/task-0067/episode_00670010.hdf5",
+   "rows": 296,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.568
+  },
+  "670020": {
+   "raw": "data/raw/rawdata/task-0067/episode_00670020.hdf5",
+   "rows": 259,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.614
+  },
+  "670030": {
+   "raw": "data/raw/rawdata/task-0067/episode_00670030.hdf5",
+   "rows": 321,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.589
+  },
+  "670040": {
+   "raw": "data/raw/rawdata/task-0067/episode_00670040.hdf5",
+   "rows": 324,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.583
+  },
+  "670050": {
+   "raw": "data/raw/rawdata/task-0067/episode_00670050.hdf5",
+   "rows": 275,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.498
+  },
+  "670070": {
+   "raw": "data/raw/rawdata/task-0067/episode_00670070.hdf5",
+   "rows": 309,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.712
+  },
+  "670080": {
+   "raw": "data/raw/rawdata/task-0067/episode_00670080.hdf5",
+   "rows": 244,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.553
+  },
+  "670100": {
+   "raw": "data/raw/rawdata/task-0067/episode_00670100.hdf5",
+   "rows": 259,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.533
+  },
+  "700050": {
+   "raw": "data/raw/rawdata/task-0070/episode_00700050.hdf5",
+   "rows": 604,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.619
+  },
+  "700060": {
+   "raw": "data/raw/rawdata/task-0070/episode_00700060.hdf5",
+   "rows": 497,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.543
+  },
+  "700070": {
+   "raw": "data/raw/rawdata/task-0070/episode_00700070.hdf5",
+   "rows": 379,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.599
+  },
+  "700110": {
+   "raw": "data/raw/rawdata/task-0070/episode_00700110.hdf5",
+   "rows": 396,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.609
+  },
+  "700120": {
+   "raw": "data/raw/rawdata/task-0070/episode_00700120.hdf5",
+   "rows": 347,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.62
+  },
+  "700140": {
+   "raw": "data/raw/rawdata/task-0070/episode_00700140.hdf5",
+   "rows": 767,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.604
+  },
+  "700150": {
+   "raw": "data/raw/rawdata/task-0070/episode_00700150.hdf5",
+   "rows": 540,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.613
+  },
+  "700160": {
+   "raw": "data/raw/rawdata/task-0070/episode_00700160.hdf5",
+   "rows": 338,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.604
+  },
+  "850010": {
+   "raw": "data_relational/raw/rawdata/task-0085/episode_00850010.hdf5",
+   "rows": 324,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.96
+  },
+  "850050": {
+   "raw": "data_relational/raw/rawdata/task-0085/episode_00850050.hdf5",
+   "rows": 497,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.956
+  },
+  "850060": {
+   "raw": "data_relational/raw/rawdata/task-0085/episode_00850060.hdf5",
+   "rows": 448,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.931
+  },
+  "850070": {
+   "raw": "data_relational/raw/rawdata/task-0085/episode_00850070.hdf5",
+   "rows": 416,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.923
+  },
+  "910010": {
+   "raw": "data_relational/raw/rawdata/task-0091/episode_00910010.hdf5",
+   "rows": 490,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.557
+  },
+  "910030": {
+   "raw": "data_relational/raw/rawdata/task-0091/episode_00910030.hdf5",
+   "rows": 489,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.521
+  },
+  "910040": {
+   "raw": "data_relational/raw/rawdata/task-0091/episode_00910040.hdf5",
+   "rows": 434,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.629
+  },
+  "910060": {
+   "raw": "data_relational/raw/rawdata/task-0091/episode_00910060.hdf5",
+   "rows": 487,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.634
+  },
+  "910080": {
+   "raw": "data_relational/raw/rawdata/task-0091/episode_00910080.hdf5",
+   "rows": 402,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.674
+  },
+  "910090": {
+   "raw": "data_relational/raw/rawdata/task-0091/episode_00910090.hdf5",
+   "rows": 485,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.577
+  },
+  "910110": {
+   "raw": "data_relational/raw/rawdata/task-0091/episode_00910110.hdf5",
+   "rows": 645,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.625
+  },
+  "910120": {
+   "raw": "data_relational/raw/rawdata/task-0091/episode_00910120.hdf5",
+   "rows": 701,
+   "unresolved_uuid": 0,
+   "robot_missing_rows": 0,
+   "any_held_frac": 0.672
+  }
+ }
+}

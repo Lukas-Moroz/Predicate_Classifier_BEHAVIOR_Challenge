@@ -1,0 +1,15 @@
+{
+ "source_table": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/det_frames_b2_20261207",
+ "cache": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/detections/det_frames_b2_20261207",
+ "tau": 0.01,
+ "pair_rule": "top1",
+ "n_rows": 146178,
+ "n_no_detection": 6882,
+ "n_detector_missing": 0,
+ "sha256": {
+  "detector_extra.parquet": "897d9032b52be7cffa5627992968f520f97180a9ae5f9749ae3078f0eb98a626",
+  "episodes.parquet": "7fa42528385430df26ace81a1c3f18fe5433ce6ebf741186a3699621a1d735fd",
+  "samples.parquet": "13f371869b556137049498234d6cbb4a0930df3baa0b6933ccdccb126105828d",
+  "samples_extra.parquet": "cb8aa4d6a460139072b9bb8bbe8a084f0fef7f329febde5697c6e7decd05693c"
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "arrays": {
+    "global": "global.npy float32 (N, D)",
+    "grid2x2": "grid2x2.npy float16 (N, 4, Dv)",
+    "grid4x4": "grid4x4.npy float16 (N, 16, Dv)"
+  },
+  "chunk_units": 4,
+  "data_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/train_sets/toggled_v1/samples.parquet",
+  "data_sha256": "6ef453ca3378100345f6c7af9f3ff8b0ae3fc3abaa8790d9fefe85885c58fb60",
+  "dims": {
+    "D": 768,
+    "Dv": 768,
+    "patch_grid": 24
+  },
+  "encoder": {
+    "model_id": "google/siglip-base-patch16-384",
+    "revision": "41aec1c83b32e0a6fca20ad88ba058aa5b5ea394",
+    "sha256": {
+      ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "README.md": "a1ea3e03026b4071058bee78858cc252da335bd6461ce6faab2514d2fad01af8",
+      "config.json": "bd23a8a92607ff1ebdd84b625772246d9b0160d0a7f4b63bde2bd3ae1baa21de",
+      "model.safetensors": "f273e98edc393ec5ffea71518b0c9ab4b0e8dd2be43affb22d49ff659fb28605",
+      "preprocessor_config.json": "f59da2f87c3cd079bd4f8f3037e81b277c60c498e279a8020331f67a5a3157e8",
+      "special_tokens_map.json": "2b6a1ff67a27e0df9ac0c7d93250fc0d87431c7b366b3d5669217104f9088a26",
+      "spiece.model": "1e5036bed065526c3c212dfbe288752391797c4bb1a284aa18c9a0b23fcaf8ec",
+      "tokenizer.json": "c6e405cb7c670d56636a9402c81023a55bc6c3c53d89cf02b92f5c5005bfe920",
+      "tokenizer_config.json": "d6423dae508cc3a129d22ea443841c111832a1a73125b8f25ea8736951698bcb"
+    }
+  },
+  "encoder_tag": "siglip-base-p16-384",
+  "format_version": 1,
+  "fp16_autocast": false,
+  "grids": [
+    2,
+    4
+  ],
+  "n_chunks": 1,
+  "n_units": 4,
+  "sample_ids_sha256": "db670668cae5d7c94c77f3fd435ca38e731490e67a2422a081d562b197890314",
+  "selection": {
+    "max_per_split": 0,
+    "rows_in_table": 9905,
+    "rows_selected": 40,
+    "seed": 0,
+    "stride": 1,
+    "subset": 40
+  },
+  "tiny_random": false,
+  "unit_frames": 512
+}

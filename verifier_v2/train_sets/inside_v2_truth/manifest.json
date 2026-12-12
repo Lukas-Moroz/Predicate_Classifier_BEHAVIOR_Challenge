@@ -1,0 +1,13 @@
+{
+ "source": "train_sets/inside_v2",
+ "rows": 56765,
+ "was_unknown": 23240,
+ "relabeled": 23240,
+ "still_unknown": 0,
+ "raw_vs_label_agreement_on_labelled": 1.0,
+ "relabeled_true": 7252,
+ "rule": "label = simulator Inside value (label_geometry, offline geometry == replay-verified); not_visible etc. stay flags",
+ "sha256": {
+  "samples.parquet": "37ca2320ccfbd24f3f259e78fb182aae88e14c1e0a83762627d0abb6a8027beb"
+ }
+}

@@ -1,0 +1,24 @@
+{
+	"data": {
+		"attributes": {
+			"labels": {
+				"org.label-schema.build-arch": "amd64",
+				"org.label-schema.build-date": "Wednesday_30_September_2026_7:3:21_UTC",
+				"org.label-schema.schema-version": "1.0",
+				"org.label-schema.usage.apptainer.version": "1.4.5-2.el9",
+				"org.label-schema.usage.singularity.deffile.bootstrap": "docker",
+				"org.label-schema.usage.singularity.deffile.from": "stanfordvl/behavior:3.9.3",
+				"org.opencontainers.image.created": "2026-09-23T23:11:38.941Z",
+				"org.opencontainers.image.description": "BEHAVIOR-1K: a platform for accelerating Embodied AI research. Join our Discord for support: https://discord.gg/bccR5vGFEx",
+				"org.opencontainers.image.licenses": "MIT",
+				"org.opencontainers.image.ref.name": "ubuntu",
+				"org.opencontainers.image.revision": "6cbf70b075816096e9be53958780769f3264d25d",
+				"org.opencontainers.image.source": "https://github.com/StanfordVL/BEHAVIOR-1K",
+				"org.opencontainers.image.title": "BEHAVIOR-1K",
+				"org.opencontainers.image.url": "https://github.com/StanfordVL/BEHAVIOR-1K",
+				"org.opencontainers.image.version": "3.9.3"
+			}
+		}
+	},
+	"type": "container"
+}

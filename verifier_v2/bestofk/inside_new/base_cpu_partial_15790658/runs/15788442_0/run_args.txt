@@ -1,0 +1,12 @@
+MODE=extract
+DEVICE=cuda
+SAMPLES=/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/inside_new/pool/samples.parquet
+SUBSET=0
+EXTRACT_ARGS=
+BATCH=64
+WORKERS=6
+THREADS=8
+DETERMINISM=strict
+BOOTSTRAP=1000
+EPOCHS=config
+FEATURE_DIR=/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/inside_new/base/features/4c150fbce7836cc4

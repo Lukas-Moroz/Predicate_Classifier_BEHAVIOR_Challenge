@@ -1,0 +1,1051 @@
+[
+ {
+  "n_frames": 6536,
+  "n_labelled": 6536,
+  "n_visible_scored": 0,
+  "visible_fraction": 0.0,
+  "n_pos": 0,
+  "n_neg": 0,
+  "threshold_logit": -0.4298761487007141,
+  "accuracy": NaN,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": NaN,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": false,
+  "logit_mean_neg": NaN,
+  "transitions_per_frame": [],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   }
+  },
+  "run": "clearing_food_from_table_into_fridge_pilot",
+  "episode": "clearing_food_from_table_into_fridge_301_0",
+  "predicate": "inside",
+  "args": "tupperware_73,fridge_petcxr_0",
+  "task_id": 25,
+  "task_name": "clearing_food_from_table_into_fridge",
+  "instance_id": 301,
+  "episode_success": 0.0,
+  "last_step": 19603.0,
+  "training_status": "task 25 not in INSIDE data (tupperware+fridge appears only in task 67)"
+ },
+ {
+  "n_frames": 6536,
+  "n_labelled": 6536,
+  "n_visible_scored": 0,
+  "visible_fraction": 0.0,
+  "n_pos": 0,
+  "n_neg": 0,
+  "threshold_logit": -0.4298761487007141,
+  "accuracy": NaN,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": NaN,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": false,
+  "logit_mean_neg": NaN,
+  "transitions_per_frame": [],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   }
+  },
+  "run": "clearing_food_from_table_into_fridge_pilot",
+  "episode": "clearing_food_from_table_into_fridge_301_0",
+  "predicate": "inside",
+  "args": "tupperware_74,fridge_petcxr_0",
+  "task_id": 25,
+  "task_name": "clearing_food_from_table_into_fridge",
+  "instance_id": 301,
+  "episode_success": 0.0,
+  "last_step": 19603.0,
+  "training_status": "task 25 not in INSIDE data (tupperware+fridge appears only in task 67)"
+ },
+ {
+  "n_frames": 6536,
+  "n_labelled": 6536,
+  "n_visible_scored": 0,
+  "visible_fraction": 0.0,
+  "n_pos": 0,
+  "n_neg": 0,
+  "threshold_logit": -5.616735458374023,
+  "accuracy": NaN,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": NaN,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": false,
+  "logit_mean_neg": NaN,
+  "transitions_per_frame": [],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   }
+  },
+  "run": "clearing_food_from_table_into_fridge_pilot",
+  "episode": "clearing_food_from_table_into_fridge_301_0",
+  "predicate": "open",
+  "args": "fridge_petcxr_0",
+  "task_id": 25,
+  "task_name": "clearing_food_from_table_into_fridge",
+  "instance_id": 301,
+  "episode_success": 0.0,
+  "last_step": 19603.0,
+  "training_status": "TRAINED task (OPEN training task 25, demos; new instance)"
+ },
+ {
+  "n_frames": 2635,
+  "n_labelled": 2635,
+  "n_visible_scored": 24,
+  "visible_fraction": 0.009108159392789373,
+  "n_pos": 0,
+  "n_neg": 24,
+  "threshold_logit": -0.4298761487007141,
+  "accuracy": 1.0,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": 0.0,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": false,
+  "logit_mean_neg": -1.939799999197324,
+  "transitions_per_frame": [],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   }
+  },
+  "run": "picking_up_trash_sel1",
+  "episode": "picking_up_trash_309_0",
+  "predicate": "inside",
+  "args": "can_of_soda_113,trash_can_116",
+  "task_id": 1,
+  "task_name": "picking_up_trash",
+  "instance_id": 309,
+  "episode_success": 0.0,
+  "last_step": 7902.0,
+  "training_status": "NEVER SEEN (task 1 not in INSIDE data; can_of_soda/trash_can categories unseen)"
+ },
+ {
+  "n_frames": 2635,
+  "n_labelled": 2635,
+  "n_visible_scored": 24,
+  "visible_fraction": 0.009108159392789373,
+  "n_pos": 0,
+  "n_neg": 24,
+  "threshold_logit": -0.4298761487007141,
+  "accuracy": 1.0,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": 0.0,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": false,
+  "logit_mean_neg": -1.4643848439057667,
+  "transitions_per_frame": [],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   }
+  },
+  "run": "picking_up_trash_sel1",
+  "episode": "picking_up_trash_309_0",
+  "predicate": "inside",
+  "args": "can_of_soda_114,trash_can_116",
+  "task_id": 1,
+  "task_name": "picking_up_trash",
+  "instance_id": 309,
+  "episode_success": 0.0,
+  "last_step": 7902.0,
+  "training_status": "NEVER SEEN (task 1 not in INSIDE data; can_of_soda/trash_can categories unseen)"
+ },
+ {
+  "n_frames": 2635,
+  "n_labelled": 2635,
+  "n_visible_scored": 0,
+  "visible_fraction": 0.0,
+  "n_pos": 0,
+  "n_neg": 0,
+  "threshold_logit": -0.4298761487007141,
+  "accuracy": NaN,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": NaN,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": false,
+  "logit_mean_neg": NaN,
+  "transitions_per_frame": [],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   }
+  },
+  "run": "picking_up_trash_sel1",
+  "episode": "picking_up_trash_309_0",
+  "predicate": "inside",
+  "args": "can_of_soda_115,trash_can_116",
+  "task_id": 1,
+  "task_name": "picking_up_trash",
+  "instance_id": 309,
+  "episode_success": 0.0,
+  "last_step": 7902.0,
+  "training_status": "NEVER SEEN (task 1 not in INSIDE data; can_of_soda/trash_can categories unseen)"
+ },
+ {
+  "n_frames": 1076,
+  "n_labelled": 1076,
+  "n_visible_scored": 24,
+  "visible_fraction": 0.022304832713754646,
+  "n_pos": 0,
+  "n_neg": 24,
+  "threshold_logit": -11.834922790527344,
+  "accuracy": 0.0,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": 1.0,
+  "n_fp": 24,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 24,
+  "truth_ever_on": false,
+  "logit_mean_neg": -6.462865153948466,
+  "transitions_per_frame": [],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 0.9795539033457249,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.020446096654275093,
+    "n_fp_frames": 22,
+    "false_completion": true,
+    "first_on_step": 3162,
+    "on_fraction": 0.020446096654275093,
+    "transitions": []
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 0.9776951672862454,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.022304832713754646,
+    "n_fp_frames": 24,
+    "false_completion": true,
+    "first_on_step": 3156,
+    "on_fraction": 0.022304832713754646,
+    "transitions": []
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 0.9814126394052045,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.01858736059479554,
+    "n_fp_frames": 20,
+    "false_completion": true,
+    "first_on_step": 3168,
+    "on_fraction": 0.01858736059479554,
+    "transitions": []
+   }
+  },
+  "run": "turning_on_radio_sel1",
+  "episode": "turning_on_radio_305_0",
+  "predicate": "toggled_on",
+  "args": "radio_89",
+  "task_id": 0,
+  "task_name": "turning_on_radio",
+  "instance_id": 305,
+  "episode_success": 0.0,
+  "last_step": 3225.0,
+  "training_status": "TRAINED task (toggled_on training task 0, demos only; new rollout instance/viewpoints)"
+ },
+ {
+  "n_frames": 483,
+  "n_labelled": 483,
+  "n_visible_scored": 24,
+  "visible_fraction": 0.049689440993788817,
+  "n_pos": 1,
+  "n_neg": 23,
+  "threshold_logit": -11.834922790527344,
+  "accuracy": 0.041666666666666664,
+  "balanced_accuracy": 0.5,
+  "tpr": 1.0,
+  "fpr": 1.0,
+  "n_fp": 23,
+  "n_tp": 1,
+  "auroc": 0.782608695652174,
+  "max_fp_run_frames": 23,
+  "truth_ever_on": true,
+  "logit_mean_neg": -6.558148674342943,
+  "pos_frame_neg_exceed_frac": [
+   0.21739130434782608
+  ],
+  "transitions_per_frame": [
+   {
+    "kind": "on",
+    "frame_index": 482,
+    "step": 1445,
+    "stretch_frames": 1,
+    "state_before_transition": 1,
+    "already_new_value_before": true,
+    "delay_frames": 0,
+    "delay_steps": 0,
+    "detected": true
+   }
+  ],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 0.9565217391304348,
+    "balanced_accuracy_all_frames": 0.9782157676348548,
+    "fp_frame_rate": 0.043568464730290454,
+    "n_fp_frames": 21,
+    "false_completion": false,
+    "first_on_step": 1383,
+    "on_fraction": 0.045548654244306416,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 482,
+      "step": 1445,
+      "stretch_frames": 1,
+      "state_before_transition": 1,
+      "already_new_value_before": true,
+      "delay_frames": 0,
+      "delay_steps": 0,
+      "detected": true
+     }
+    ]
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 0.9523809523809523,
+    "balanced_accuracy_all_frames": 0.9761410788381742,
+    "fp_frame_rate": 0.04771784232365145,
+    "n_fp_frames": 23,
+    "false_completion": false,
+    "first_on_step": 1377,
+    "on_fraction": 0.049689440993788817,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 482,
+      "step": 1445,
+      "stretch_frames": 1,
+      "state_before_transition": 1,
+      "already_new_value_before": true,
+      "delay_frames": 0,
+      "delay_steps": 0,
+      "detected": true
+     }
+    ]
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 0.9606625258799172,
+    "balanced_accuracy_all_frames": 0.9802904564315353,
+    "fp_frame_rate": 0.03941908713692946,
+    "n_fp_frames": 19,
+    "false_completion": false,
+    "first_on_step": 1389,
+    "on_fraction": 0.041407867494824016,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 482,
+      "step": 1445,
+      "stretch_frames": 1,
+      "state_before_transition": 1,
+      "already_new_value_before": true,
+      "delay_frames": 0,
+      "delay_steps": 0,
+      "detected": true
+     }
+    ]
+   }
+  },
+  "run": "turning_on_radio_sel1",
+  "episode": "turning_on_radio_306_0",
+  "predicate": "toggled_on",
+  "args": "radio_89",
+  "task_id": 0,
+  "task_name": "turning_on_radio",
+  "instance_id": 306,
+  "episode_success": 1.0,
+  "last_step": 1445.0,
+  "training_status": "TRAINED task (toggled_on training task 0, demos only; new rollout instance/viewpoints)"
+ },
+ {
+  "n_frames": 387,
+  "n_labelled": 387,
+  "n_visible_scored": 0,
+  "visible_fraction": 0.0,
+  "n_pos": 0,
+  "n_neg": 0,
+  "threshold_logit": -11.834922790527344,
+  "accuracy": NaN,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": NaN,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": true,
+  "logit_mean_neg": NaN,
+  "transitions_per_frame": [
+   {
+    "kind": "on",
+    "frame_index": 386,
+    "step": 1157,
+    "stretch_frames": 1,
+    "state_before_transition": null,
+    "already_new_value_before": null,
+    "delay_frames": null,
+    "delay_steps": null,
+    "detected": false
+   }
+  ],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 0.9974160206718347,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 386,
+      "step": 1157,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 0.9974160206718347,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 386,
+      "step": 1157,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 0.9974160206718347,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 386,
+      "step": 1157,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   }
+  },
+  "run": "turning_on_radio_sel1",
+  "episode": "turning_on_radio_308_0",
+  "predicate": "toggled_on",
+  "args": "radio_89",
+  "task_id": 0,
+  "task_name": "turning_on_radio",
+  "instance_id": 308,
+  "episode_success": 1.0,
+  "last_step": 1157.0,
+  "training_status": "TRAINED task (toggled_on training task 0, demos only; new rollout instance/viewpoints)"
+ },
+ {
+  "n_frames": 392,
+  "n_labelled": 392,
+  "n_visible_scored": 0,
+  "visible_fraction": 0.0,
+  "n_pos": 0,
+  "n_neg": 0,
+  "threshold_logit": -11.834922790527344,
+  "accuracy": NaN,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": NaN,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": true,
+  "logit_mean_neg": NaN,
+  "transitions_per_frame": [
+   {
+    "kind": "on",
+    "frame_index": 391,
+    "step": 1171,
+    "stretch_frames": 1,
+    "state_before_transition": null,
+    "already_new_value_before": null,
+    "delay_frames": null,
+    "delay_steps": null,
+    "detected": false
+   }
+  ],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 0.9974489795918368,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 391,
+      "step": 1171,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 0.9974489795918368,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 391,
+      "step": 1171,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 0.9974489795918368,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 391,
+      "step": 1171,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   }
+  },
+  "run": "turning_on_radio_sel1",
+  "episode": "turning_on_radio_310_0",
+  "predicate": "toggled_on",
+  "args": "radio_89",
+  "task_id": 0,
+  "task_name": "turning_on_radio",
+  "instance_id": 310,
+  "episode_success": 1.0,
+  "last_step": 1171.0,
+  "training_status": "TRAINED task (toggled_on training task 0, demos only; new rollout instance/viewpoints)"
+ },
+ {
+  "n_frames": 548,
+  "n_labelled": 548,
+  "n_visible_scored": 0,
+  "visible_fraction": 0.0,
+  "n_pos": 0,
+  "n_neg": 0,
+  "threshold_logit": -11.834922790527344,
+  "accuracy": NaN,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": NaN,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": true,
+  "logit_mean_neg": NaN,
+  "transitions_per_frame": [
+   {
+    "kind": "on",
+    "frame_index": 547,
+    "step": 1641,
+    "stretch_frames": 1,
+    "state_before_transition": null,
+    "already_new_value_before": null,
+    "delay_frames": null,
+    "delay_steps": null,
+    "detected": false
+   }
+  ],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 0.9981751824817519,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 547,
+      "step": 1641,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 0.9981751824817519,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 547,
+      "step": 1641,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 0.9981751824817519,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 547,
+      "step": 1641,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   }
+  },
+  "run": "turning_on_radio_sel2",
+  "episode": "turning_on_radio_306_0",
+  "predicate": "toggled_on",
+  "args": "radio_89",
+  "task_id": 0,
+  "task_name": "turning_on_radio",
+  "instance_id": 306,
+  "episode_success": 1.0,
+  "last_step": 1641.0,
+  "training_status": "TRAINED task (toggled_on training task 0, demos only; new rollout instance/viewpoints)"
+ },
+ {
+  "n_frames": 625,
+  "n_labelled": 625,
+  "n_visible_scored": 0,
+  "visible_fraction": 0.0,
+  "n_pos": 0,
+  "n_neg": 0,
+  "threshold_logit": -11.834922790527344,
+  "accuracy": NaN,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": NaN,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": true,
+  "logit_mean_neg": NaN,
+  "transitions_per_frame": [
+   {
+    "kind": "on",
+    "frame_index": 624,
+    "step": 1870,
+    "stretch_frames": 1,
+    "state_before_transition": null,
+    "already_new_value_before": null,
+    "delay_frames": null,
+    "delay_steps": null,
+    "detected": false
+   }
+  ],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 0.9984,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 624,
+      "step": 1870,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 0.9984,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 624,
+      "step": 1870,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 0.9984,
+    "balanced_accuracy_all_frames": 0.5,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": [
+     {
+      "kind": "on",
+      "frame_index": 624,
+      "step": 1870,
+      "stretch_frames": 1,
+      "state_before_transition": 0,
+      "already_new_value_before": false,
+      "delay_frames": null,
+      "delay_steps": null,
+      "detected": false
+     }
+    ]
+   }
+  },
+  "run": "turning_on_radio_sel2",
+  "episode": "turning_on_radio_308_0",
+  "predicate": "toggled_on",
+  "args": "radio_89",
+  "task_id": 0,
+  "task_name": "turning_on_radio",
+  "instance_id": 308,
+  "episode_success": 1.0,
+  "last_step": 1870.0,
+  "training_status": "TRAINED task (toggled_on training task 0, demos only; new rollout instance/viewpoints)"
+ },
+ {
+  "n_frames": 1076,
+  "n_labelled": 1076,
+  "n_visible_scored": 0,
+  "visible_fraction": 0.0,
+  "n_pos": 0,
+  "n_neg": 0,
+  "threshold_logit": -11.834922790527344,
+  "accuracy": NaN,
+  "balanced_accuracy": NaN,
+  "tpr": NaN,
+  "fpr": NaN,
+  "n_fp": 0,
+  "n_tp": 0,
+  "auroc": NaN,
+  "max_fp_run_frames": 0,
+  "truth_ever_on": false,
+  "logit_mean_neg": NaN,
+  "transitions_per_frame": [],
+  "latch": {
+   "3:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "1:0.0": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   },
+   "5:0.5": {
+    "accuracy_all_frames": 1.0,
+    "balanced_accuracy_all_frames": NaN,
+    "fp_frame_rate": 0.0,
+    "n_fp_frames": 0,
+    "false_completion": false,
+    "first_on_step": null,
+    "on_fraction": 0.0,
+    "transitions": []
+   }
+  },
+  "run": "turning_on_radio_sel2",
+  "episode": "turning_on_radio_310_0",
+  "predicate": "toggled_on",
+  "args": "radio_89",
+  "task_id": 0,
+  "task_name": "turning_on_radio",
+  "instance_id": 310,
+  "episode_success": 0.0,
+  "last_step": 3225.0,
+  "training_status": "TRAINED task (toggled_on training task 0, demos only; new rollout instance/viewpoints)"
+ }
+]
