@@ -8,6 +8,8 @@ Hawaiʻi at Mānoa, Fall 2026). The project trains a lightweight visual classifi
 uses the classifier to choose among K = 3 attempts of a π0.5 policy on six household tasks, without the simulator's
 success signal.
 
+**Final report:** [`ECE605_Final_Report.pdf`](ECE605_Final_Report.pdf)
+
 ## Main result (frozen 2026-12-09)
 
 Best of 3, object crops from simulator poses, SigLIP so400m encoder. *Random* is the expected q of a random attempt,
